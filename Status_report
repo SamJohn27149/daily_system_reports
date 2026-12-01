@@ -1,6 +1,6 @@
 
 ********************************************************************************
-                   Status report produced on 25/11/2026 19:54                   
+                   Status report produced on 01/12/2026 19:54                   
 ********************************************************************************
 
 
@@ -15,33 +15,30 @@ TIN_LME       2026-11-04 23:00:01
 ZINC_LME      2026-11-05 01:00:02
 ALUMINIUM_LME 2026-11-05 02:00:01
 COPPER_LME    2026-11-05 02:00:01
-NICKEL_LME    2026-11-05 02:00:02
 LEAD_LME      2026-11-05 02:00:02
+NICKEL_LME    2026-11-05 02:00:02
 
 Delayed optimal positions: No delays
 Instruments at trade limit: No constraints
 Instruments at position limit: No constraints
 
-=========================================================
-         Overrides in database consider deleting         
-=========================================================
+======================================================
+       Overrides in database consider deleting        
+======================================================
 
-                                                 override
-COPPER-mini      Override Reduce only because in database
-GASOILINE_micro  Override Reduce only because in database
-WHEAT_mini       Override Reduce only because in database
-CORN_mini        Override Reduce only because in database
-COAL-GEORDIE     Override Reduce only because in database
-FTSE100          Override Reduce only because in database
-SPI200           Override Reduce only because in database
-JGB              Override Reduce only because in database
-US10             Override Reduce only because in database
-CAD2             Override Reduce only because in database
-LUMBER-new       Override Reduce only because in database
-IG               Override Reduce only because in database
-HIGHYIELD        Override Reduce only because in database
+                                              override
+WHEAT_mini    Override Reduce only because in database
+FTSE100       Override Reduce only because in database
+SPI200        Override Reduce only because in database
+JGB           Override Reduce only because in database
+LUMBER-new    Override Reduce only because in database
+IG            Override Reduce only because in database
+HIGHYIELD     Override Reduce only because in database
+SOYBEAN_mini  Override Reduce only because in database
+DX            Override Reduce only because in database
+OJ            Override Reduce only because in database
 
-Locked instruments (position mismatch): []
+Locked instruments (position mismatch): ['CAD10', 'PALLAD']
 
 ==============================================
 Status of adjusted price / FX price collection
@@ -52,236 +49,236 @@ TIN_LME         2026-11-04 23:00:01
 ZINC_LME        2026-11-05 01:00:02
 ALUMINIUM_LME   2026-11-05 02:00:01
 COPPER_LME      2026-11-05 02:00:01
-NICKEL_LME      2026-11-05 02:00:02
 LEAD_LME        2026-11-05 02:00:02
-COAL-GEORDIE    2026-11-24 23:00:00
-COCOA_LDN       2026-11-24 23:00:00
-EU-TRAVEL       2026-11-24 23:00:00
-EU-TECH         2026-11-24 23:00:00
-EU-RETAIL       2026-11-24 23:00:00
-GAS-PEN         2026-11-24 23:00:00
-OMX             2026-11-24 23:00:00
-CZK             2026-11-24 23:00:00
-EU-MID          2026-11-24 23:00:00
-DJSTX-SMALL     2026-11-24 23:00:00
-EU-CONSTRUCTION 2026-11-24 23:00:00
-KRWUSD          2026-11-24 23:00:00
-COAL            2026-11-24 23:00:00
-EU-CHEM         2026-11-24 23:00:00
-GASOILINE_micro 2026-11-24 23:00:00
-EU-DIV30        2026-11-24 23:00:00
-EU-DJ-OIL       2026-11-24 23:00:00
-EU-DJ-TECH      2026-11-24 23:00:00
-EU-DJ-TELECOM   2026-11-24 23:00:00
-EU-DJ-UTIL      2026-11-24 23:00:00
-EU-FOOD         2026-11-24 23:00:00
-EU-HOUSE        2026-11-24 23:00:00
-GBPCHF          2026-11-24 23:00:00
-CNH-onshore     2026-11-24 23:00:00
-EU-MEDIA        2026-11-24 23:00:00
-MSCIWORLD       2026-11-24 23:00:00
-BOVESPA         2026-11-24 23:00:00
-MSCIEMASIA      2026-11-24 23:00:00
-EUROSTX-SMALL   2026-11-24 23:00:00
-SMI-MID         2026-11-24 23:00:00
-EUROSTX-LARGE   2026-11-24 23:00:00
-SWISSLEAD       2026-11-24 23:00:00
-WHEAT_ICE       2026-11-24 23:00:00
-EUA             2026-11-24 23:00:00
-STEEL           2026-11-24 23:00:00
-AUDJPY          2026-11-24 23:00:00
-VNKI            2026-11-24 23:00:00
-BONO            2026-11-24 23:00:00
-SGD_mini        2026-11-24 23:00:00
-CHFJPY          2026-11-24 23:00:00
-SUGAR16         2026-11-24 23:00:00
-HOUSE-US        2026-11-24 23:00:00
-CH10            2026-11-24 23:00:00
-EU-OIL          2026-11-25 01:00:00
-ROBUSTA*        2026-11-25 01:00:00
-EU-BASIC        2026-11-25 01:00:00
-EU-AUTO*        2026-11-25 01:00:00
-EU-INSURE       2026-11-25 01:00:00
-EU-HEALTH       2026-11-25 01:00:00
-PLN             2026-11-25 01:00:00
-SUGAR_WHITE*    2026-11-25 01:00:00
-IRS             2026-11-25 01:00:00
-SARONA          2026-11-25 01:00:00
-EURCAD          2026-11-25 01:00:00
-EU-REALESTATE   2026-11-25 01:00:00
-ALUMINIUM       2026-11-25 01:00:00
-MILKWET         2026-11-25 01:00:00
-COCOA           2026-11-25 02:00:00
-OJ              2026-11-25 02:00:00
-COFFEE          2026-11-25 02:00:00
-FEEDCOW         2026-11-25 03:00:00
-LIVECOW         2026-11-25 03:00:00
-LEANHOG*        2026-11-25 03:00:00
-MILLWHEAT       2026-11-25 03:00:00
-EU-UTILS        2026-11-25 03:00:00
-GBPJPY          2026-11-25 03:00:00
-CORN_mini       2026-11-25 03:00:00
-CORN*           2026-11-25 03:00:00
-INR             2026-11-25 03:00:00
-REDWHEAT*       2026-11-25 03:00:00
-RICE            2026-11-25 03:00:00
-SOYOIL          2026-11-25 03:00:00
-BBCOMM          2026-11-25 03:00:00
-SOYMEAL         2026-11-25 03:00:00
-SOYBEAN_mini    2026-11-25 03:00:00
-OATIES          2026-11-25 03:00:00
-WHEAT*          2026-11-25 03:00:00
-SOYBEAN         2026-11-25 03:00:00
-WHEAT_mini      2026-11-25 03:00:00
-GICS            2026-11-25 04:00:00
-US-STAPLES      2026-11-25 04:00:00
-US-INDUSTRY     2026-11-25 04:00:00
-US-MATERIAL     2026-11-25 04:00:00
-US-PROPERTY*    2026-11-25 04:00:00
-IBEX            2026-11-25 04:00:00
-IG              2026-11-25 04:00:00
-US-HEALTH       2026-11-25 04:00:00
-US-UTILS        2026-11-25 04:00:00
-HIGHYIELD       2026-11-25 04:00:00
-EURAUD          2026-11-25 04:00:00
-US-FINANCE      2026-11-25 04:00:00
-NOK             2026-11-25 04:00:00
-V2X*            2026-11-25 04:00:00
-R1000           2026-11-25 04:00:00
-FTSE250*        2026-11-25 04:00:00
-COPPER-mini     2026-11-25 04:00:00
-MILK            2026-11-25 05:00:00
-SP400           2026-11-25 05:00:00
-SOFR            2026-11-25 05:00:00
-SILVER*         2026-11-25 05:00:00
-SEK             2026-11-25 05:00:00
-RUSSELL_mini    2026-11-25 05:00:00
-RUSSELL*        2026-11-25 05:00:00
-US-ENERGY       2026-11-25 05:00:00
-US-DISCRETE     2026-11-25 05:00:00
-PALLAD*         2026-11-25 05:00:00
-JPY             2026-11-25 05:00:00
-NZD*            2026-11-25 05:00:00
-JPY_mini        2026-11-25 05:00:00
-NASDAQ_micro    2026-11-25 05:00:00
-NASDAQ          2026-11-25 05:00:00
-MXP             2026-11-25 05:00:00
-MILKDRY         2026-11-25 05:00:00
-LUMBER-new      2026-11-25 05:00:00
-PLAT*           2026-11-25 05:00:00
-US10            2026-11-25 05:00:00
-SP500_micro     2026-11-25 05:00:00
-US-REALESTATE   2026-11-25 05:00:00
-HEATOIL         2026-11-25 05:00:00
-DOW*            2026-11-25 05:00:00
-US30*           2026-11-25 05:00:00
-CRUDE_W_mini    2026-11-25 05:00:00
-CRUDE_W_micro   2026-11-25 05:00:00
-CRUDE_W         2026-11-25 05:00:00
-COPPER-micro    2026-11-25 05:00:00
-COPPER          2026-11-25 05:00:00
-US5             2026-11-25 05:00:00
-CHF_micro       2026-11-25 05:00:00
-CHF*            2026-11-25 05:00:00
-US3             2026-11-25 05:00:00
-CHEESE          2026-11-25 05:00:00
-VIX             2026-11-25 05:00:00
-VIX_mini*       2026-11-25 05:00:00
-CAD             2026-11-25 05:00:00
-BUTTER          2026-11-25 05:00:00
-WHEY            2026-11-25 05:00:00
-YENEUR*         2026-11-25 05:00:00
-ZAR             2026-11-25 05:00:00
-BRE*            2026-11-25 05:00:00
-BITCOIN         2026-11-25 05:00:00
-AUD_micro       2026-11-25 05:00:00
-AUD             2026-11-25 05:00:00
-CAD_micro       2026-11-25 05:00:00
-ETHEREUM        2026-11-25 05:00:00
-DOW_mini        2026-11-25 05:00:00
-FED             2026-11-25 05:00:00
-GBP_micro       2026-11-25 05:00:00
-US20            2026-11-25 05:00:00
-GASOILINE       2026-11-25 05:00:00
-GAS-LAST        2026-11-25 05:00:00
-US-TECH         2026-11-25 05:00:00
-SP500           2026-11-25 05:00:00
-GBPEUR          2026-11-25 05:00:00
-FANG            2026-11-25 05:00:00
-GAS_US          2026-11-25 05:00:00
-GBP*            2026-11-25 05:00:00
-EUR_mini        2026-11-25 05:00:00
-EUR_micro       2026-11-25 05:00:00
-US10U           2026-11-25 05:00:00
-US2             2026-11-25 05:00:00
-GOLD-mini       2026-11-25 05:00:00
-EURCHF          2026-11-25 05:00:00
-EUR             2026-11-25 05:00:00
-GOLD_micro      2026-11-25 05:00:00
-GOLD            2026-11-25 05:00:00
-GAS_US_mini     2026-11-25 05:00:00
-NIKKEI          2026-11-25 14:00:00
-GILT            2026-11-25 14:00:00
-SONIA3          2026-11-25 14:00:00
-TOPIX           2026-11-25 14:00:00
-CANOLA          2026-11-25 14:00:00
-SGX             2026-11-25 14:00:00
-GASOILINE_ICE   2026-11-25 14:00:00
-COTTON2*        2026-11-25 14:00:00
-CRUDE_ICE       2026-11-25 14:00:00
-MUMMY           2026-11-25 14:00:00
-NIKKEI400       2026-11-25 14:00:00
-JP-REALESTATE   2026-11-25 14:00:00
-SPI200          2026-11-25 15:00:00
-AEX             2026-11-25 15:00:00
-HANGENT_mini    2026-11-25 15:00:00
-SHATZ           2026-11-25 15:00:00
-EU-BANKS        2026-11-25 15:00:00
-DX*             2026-11-25 15:00:00
-DAX*            2026-11-25 15:00:00
-SMI             2026-11-25 15:00:00
-CHINAA-CON      2026-11-25 15:00:00
-CAD5            2026-11-25 15:00:00
-CAD2            2026-11-25 15:00:00
-CAD10*          2026-11-25 15:00:00
-CAC             2026-11-25 15:00:00
-BUXL            2026-11-25 15:00:00
-BUND            2026-11-25 15:00:00
-BTP3            2026-11-25 15:00:00
-BTP             2026-11-25 15:00:00
-BRENT_W         2026-11-25 15:00:00
-BOBL            2026-11-25 15:00:00
-EURO600         2026-11-25 15:00:00
-EUROSTX         2026-11-25 15:00:00
-CNH             2026-11-25 15:00:00
-FTSECHINAA      2026-11-25 15:00:00
-RUBBER*         2026-11-25 15:00:00
-OAT*            2026-11-25 15:00:00
-FTSE100         2026-11-25 15:00:00
-MSCIEAFA        2026-11-25 15:00:00
-JGB-SGX-mini*   2026-11-25 15:00:00
-JGB             2026-11-25 15:00:00
-IRON            2026-11-25 15:00:00
-MSCISING        2026-11-25 15:00:00
-HANG_mini       2026-11-25 15:00:00
-HANGTECH*       2026-11-25 15:00:00
-HANGENT         2026-11-25 15:00:00
-HANG            2026-11-25 15:00:00
-GASOIL          2026-11-25 15:00:00
-FTSETAIWAN*     2026-11-25 15:00:00
-HEATOIL-ICE     2026-11-25 15:00:00
-CADUSD          2026-11-25 23:00:00
-CNHUSD          2026-11-25 23:00:00
-AUDUSD          2026-11-25 23:00:00
-CHFUSD          2026-11-25 23:00:00
-SGDUSD          2026-11-25 23:00:00
-JPYUSD          2026-11-25 23:00:00
-HKDUSD          2026-11-25 23:00:00
-SEKUSD          2026-11-25 23:00:00
-MXPUSD          2026-11-25 23:00:00
-GBPUSD          2026-11-25 23:00:00
-EURUSD          2026-11-25 23:00:00
-KRWUSD          2026-11-25 23:00:00
+NICKEL_LME      2026-11-05 02:00:02
+BRE             2026-11-28 23:00:00
+IRS             2026-11-30 23:00:00
+EU-TRAVEL       2026-11-30 23:00:00
+EU-UTILS        2026-11-30 23:00:00
+EU-CHEM         2026-11-30 23:00:00
+CZK             2026-11-30 23:00:00
+EUROSTX-LARGE   2026-11-30 23:00:00
+SWISSLEAD       2026-11-30 23:00:00
+COCOA_LDN       2026-11-30 23:00:00
+EUA             2026-11-30 23:00:00
+EU-RETAIL       2026-11-30 23:00:00
+EU-REALESTATE   2026-11-30 23:00:00
+OMX             2026-11-30 23:00:00
+COAL            2026-11-30 23:00:00
+EU-BASIC        2026-11-30 23:00:00
+EU-MEDIA        2026-11-30 23:00:00
+EU-CONSTRUCTION 2026-11-30 23:00:00
+EU-INSURE       2026-11-30 23:00:00
+EU-DJ-OIL       2026-11-30 23:00:00
+EU-DJ-TECH      2026-11-30 23:00:00
+EU-DJ-TELECOM   2026-11-30 23:00:00
+EU-DJ-UTIL      2026-11-30 23:00:00
+EU-FOOD         2026-11-30 23:00:00
+GASOILINE_micro 2026-11-30 23:00:00
+CNH-onshore     2026-11-30 23:00:00
+COAL-GEORDIE    2026-11-30 23:00:00
+EU-HOUSE        2026-11-30 23:00:00
+HOUSE-US        2026-11-30 23:00:00
+WHEAT_mini      2026-11-30 23:00:00
+FTSE250*        2026-11-30 23:00:00
+CH10            2026-11-30 23:00:00
+SMI-MID         2026-11-30 23:00:00
+BOVESPA         2026-11-30 23:00:00
+SGD_mini        2026-11-30 23:00:00
+BONO            2026-11-30 23:00:00
+MSCIWORLD       2026-11-30 23:00:00
+GAS-PEN         2026-11-30 23:00:00
+AUDJPY          2026-11-30 23:00:00
+ALUMINIUM       2026-11-30 23:00:00
+MSCIEMASIA      2026-11-30 23:00:00
+EUROSTX-SMALL   2026-11-30 23:00:00
+EU-AUTO*        2026-12-01 01:00:00
+BUTTER          2026-12-01 01:00:00
+WHEAT_ICE       2026-12-01 01:00:00
+IG              2026-12-01 01:00:00
+STEEL           2026-12-01 01:00:00
+SUGAR16         2026-12-01 01:00:00
+SARONA          2026-12-01 01:00:00
+SUGAR_WHITE*    2026-12-01 01:00:00
+EURAUD          2026-12-01 01:00:00
+EU-HEALTH       2026-12-01 01:00:00
+ROBUSTA*        2026-12-01 01:00:00
+EU-TECH         2026-12-01 02:00:00
+OJ              2026-12-01 02:00:00
+EU-MID          2026-12-01 02:00:00
+COFFEE          2026-12-01 02:00:00
+COCOA           2026-12-01 02:00:00
+LEANHOG*        2026-12-01 03:00:00
+MILKDRY         2026-12-01 03:00:00
+GBPCHF          2026-12-01 03:00:00
+FEEDCOW         2026-12-01 03:00:00
+LIVECOW         2026-12-01 03:00:00
+MILLWHEAT       2026-12-01 03:00:00
+DJSTX-SMALL     2026-12-01 03:00:00
+CORN_mini       2026-12-01 03:00:00
+WHEY            2026-12-01 03:00:00
+SOYBEAN         2026-12-01 03:00:00
+SOYBEAN_mini    2026-12-01 03:00:00
+SOYMEAL*        2026-12-01 03:00:00
+CORN*           2026-12-01 03:00:00
+CHFJPY          2026-12-01 03:00:00
+RICE            2026-12-01 03:00:00
+WHEAT*          2026-12-01 03:00:00
+BBCOMM          2026-12-01 03:00:00
+PLN             2026-12-01 03:00:00
+PALLAD*         2026-12-01 03:00:00
+OATIES          2026-12-01 03:00:00
+SOYOIL          2026-12-01 03:00:00
+REDWHEAT*       2026-12-01 03:00:00
+GAS_US_mini     2026-12-01 04:00:00
+MILKWET         2026-12-01 04:00:00
+US-MATERIAL     2026-12-01 04:00:00
+HIGHYIELD       2026-12-01 04:00:00
+KRWUSD          2026-12-01 04:00:00
+IBEX            2026-12-01 04:00:00
+EU-DIV30        2026-12-01 04:00:00
+COPPER-mini     2026-12-01 04:00:00
+GBPJPY          2026-12-01 04:00:00
+US-ENERGY       2026-12-01 04:00:00
+EURCAD          2026-12-01 04:00:00
+R1000           2026-12-01 04:00:00
+NOK             2026-12-01 04:00:00
+GICS            2026-12-01 04:00:00
+US-PROPERTY     2026-12-01 04:00:00
+JPY             2026-12-01 05:00:00
+JPY_mini        2026-12-01 05:00:00
+INR             2026-12-01 05:00:00
+US10            2026-12-01 05:00:00
+MILK            2026-12-01 05:00:00
+US-DISCRETE     2026-12-01 05:00:00
+MXP             2026-12-01 05:00:00
+NASDAQ          2026-12-01 05:00:00
+NASDAQ_micro    2026-12-01 05:00:00
+NZD*            2026-12-01 05:00:00
+PLAT*           2026-12-01 05:00:00
+RUSSELL*        2026-12-01 05:00:00
+RUSSELL_mini    2026-12-01 05:00:00
+SEK             2026-12-01 05:00:00
+SILVER          2026-12-01 05:00:00
+SOFR            2026-12-01 05:00:00
+SP400           2026-12-01 05:00:00
+LUMBER-new      2026-12-01 05:00:00
+US-FINANCE      2026-12-01 05:00:00
+SP500_micro     2026-12-01 05:00:00
+US-HEALTH       2026-12-01 05:00:00
+US10U*          2026-12-01 05:00:00
+US2             2026-12-01 05:00:00
+EURCHF          2026-12-01 05:00:00
+EUR             2026-12-01 05:00:00
+HEATOIL         2026-12-01 05:00:00
+US20            2026-12-01 05:00:00
+US3             2026-12-01 05:00:00
+ETHEREUM        2026-12-01 05:00:00
+US30            2026-12-01 05:00:00
+DOW_mini        2026-12-01 05:00:00
+DOW*            2026-12-01 05:00:00
+US5             2026-12-01 05:00:00
+CRUDE_W_mini    2026-12-01 05:00:00
+CRUDE_W_micro   2026-12-01 05:00:00
+CRUDE_W         2026-12-01 05:00:00
+VIX_mini*       2026-12-01 05:00:00
+COPPER-micro    2026-12-01 05:00:00
+COPPER          2026-12-01 05:00:00
+VIX             2026-12-01 05:00:00
+CHF_micro       2026-12-01 05:00:00
+CHF*            2026-12-01 05:00:00
+CHEESE          2026-12-01 05:00:00
+EUR_micro       2026-12-01 05:00:00
+CAD*            2026-12-01 05:00:00
+EUR_mini        2026-12-01 05:00:00
+US-INDUSTRY     2026-12-01 05:00:00
+US-REALESTATE   2026-12-01 05:00:00
+GOLD_micro      2026-12-01 05:00:00
+GOLD-mini       2026-12-01 05:00:00
+GOLD            2026-12-01 05:00:00
+AUD             2026-12-01 05:00:00
+AUD_micro       2026-12-01 05:00:00
+GBP_micro       2026-12-01 05:00:00
+BITCOIN         2026-12-01 05:00:00
+ZAR             2026-12-01 05:00:00
+GBP*            2026-12-01 05:00:00
+GBPEUR          2026-12-01 05:00:00
+YENEUR*         2026-12-01 05:00:00
+GASOILINE       2026-12-01 05:00:00
+US-STAPLES      2026-12-01 05:00:00
+GAS-LAST        2026-12-01 05:00:00
+US-TECH         2026-12-01 05:00:00
+US-UTILS        2026-12-01 05:00:00
+SP500           2026-12-01 05:00:00
+FED             2026-12-01 05:00:00
+GAS_US          2026-12-01 05:00:00
+CAD_micro       2026-12-01 05:00:00
+FANG            2026-12-01 10:00:00
+V2X             2026-12-01 11:00:00
+CAD10*          2026-12-01 13:00:00
+SONIA3          2026-12-01 14:00:00
+VNKI            2026-12-01 14:00:00
+NIKKEI400       2026-12-01 14:00:00
+COTTON2*        2026-12-01 14:00:00
+CRUDE_ICE       2026-12-01 14:00:00
+NIKKEI          2026-12-01 14:00:00
+MUMMY           2026-12-01 14:00:00
+TOPIX           2026-12-01 14:00:00
+GASOILINE_ICE   2026-12-01 14:00:00
+JP-REALESTATE   2026-12-01 14:00:00
+JGB-SGX-mini*   2026-12-01 14:00:00
+GILT            2026-12-01 14:00:00
+IRON            2026-12-01 14:00:00
+CANOLA          2026-12-01 14:00:00
+AEX             2026-12-01 15:00:00
+HANGENT_mini    2026-12-01 15:00:00
+SMI             2026-12-01 15:00:00
+EU-OIL          2026-12-01 15:00:00
+EU-BANKS        2026-12-01 15:00:00
+DX              2026-12-01 15:00:00
+SPI200          2026-12-01 15:00:00
+CNH             2026-12-01 15:00:00
+CHINAA-CON      2026-12-01 15:00:00
+CAD5            2026-12-01 15:00:00
+CAD2            2026-12-01 15:00:00
+CAC             2026-12-01 15:00:00
+BUXL            2026-12-01 15:00:00
+BUND*           2026-12-01 15:00:00
+BTP3            2026-12-01 15:00:00
+BTP             2026-12-01 15:00:00
+BRENT_W         2026-12-01 15:00:00
+BOBL            2026-12-01 15:00:00
+EURO600         2026-12-01 15:00:00
+EUROSTX         2026-12-01 15:00:00
+DAX*            2026-12-01 15:00:00
+FTSECHINAA*     2026-12-01 15:00:00
+SHATZ           2026-12-01 15:00:00
+SGX             2026-12-01 15:00:00
+FTSE100         2026-12-01 15:00:00
+OAT             2026-12-01 15:00:00
+MSCISING        2026-12-01 15:00:00
+MSCIEAFA        2026-12-01 15:00:00
+JGB             2026-12-01 15:00:00
+RUBBER*         2026-12-01 15:00:00
+HANG_mini       2026-12-01 15:00:00
+HANGTECH*       2026-12-01 15:00:00
+HANGENT         2026-12-01 15:00:00
+HANG            2026-12-01 15:00:00
+GASOIL          2026-12-01 15:00:00
+FTSETAIWAN*     2026-12-01 15:00:00
+HEATOIL-ICE     2026-12-01 15:00:00
+CADUSD          2026-12-01 23:00:00
+CNHUSD          2026-12-01 23:00:00
+AUDUSD          2026-12-01 23:00:00
+CHFUSD          2026-12-01 23:00:00
+SGDUSD          2026-12-01 23:00:00
+JPYUSD          2026-12-01 23:00:00
+HKDUSD          2026-12-01 23:00:00
+SEKUSD          2026-12-01 23:00:00
+MXPUSD          2026-12-01 23:00:00
+GBPUSD          2026-12-01 23:00:00
+EURUSD          2026-12-01 23:00:00
+KRWUSD          2026-12-01 23:00:00
 
 
 ========================================================
@@ -289,177 +286,177 @@ KRWUSD          2026-11-25 23:00:00
 ========================================================
 
                                              last_update
-jensen_system/BUND            2026-11-25 19:46:47.281224
-jensen_system/EURO600         2026-11-25 19:46:47.281316
-jensen_system/WHEY            2026-11-25 19:46:47.281398
-jensen_system/PALLAD          2026-11-25 19:46:47.281477
-jensen_system/AUD_micro       2026-11-25 19:46:47.281556
-jensen_system/EU-REALESTATE   2026-11-25 19:46:47.281635
-jensen_system/JGB             2026-11-25 19:46:47.281714
-jensen_system/EU-UTILS        2026-11-25 19:46:47.281795
-jensen_system/NIKKEI400       2026-11-25 19:46:47.281874
-jensen_system/SEK             2026-11-25 19:46:47.281952
-jensen_system/ALUMINIUM_LME   2026-11-25 19:46:47.282031
-jensen_system/GBPCHF          2026-11-25 19:46:47.282110
-jensen_system/RICE            2026-11-25 19:46:47.282189
-jensen_system/HIGHYIELD       2026-11-25 19:46:47.282271
-jensen_system/IBEX            2026-11-25 19:46:47.282349
-jensen_system/EU-MEDIA        2026-11-25 19:46:47.282428
-jensen_system/US-INDUSTRY     2026-11-25 19:46:47.282507
-jensen_system/CNH             2026-11-25 19:46:47.282586
-jensen_system/EURCHF          2026-11-25 19:46:47.282666
-jensen_system/WHEAT           2026-11-25 19:46:47.282745
-jensen_system/FEEDCOW         2026-11-25 19:46:47.282823
-jensen_system/EUR_micro       2026-11-25 19:46:47.282901
-jensen_system/JPY             2026-11-25 19:46:47.282980
-jensen_system/SHATZ           2026-11-25 19:46:47.283059
-jensen_system/REDWHEAT        2026-11-25 19:46:47.283136
-jensen_system/CORN            2026-11-25 19:46:47.283215
-jensen_system/US2             2026-11-25 19:46:47.283295
-jensen_system/INR             2026-11-25 19:46:47.283373
-jensen_system/HANGTECH        2026-11-25 19:46:47.283452
-jensen_system/FTSE250         2026-11-25 19:46:47.283530
-jensen_system/BITCOIN         2026-11-25 19:46:47.283608
-jensen_system/EU-HOUSE        2026-11-25 19:46:47.283685
-jensen_system/MXP             2026-11-25 19:46:47.283764
-jensen_system/EUROSTX-LARGE   2026-11-25 19:46:47.283842
-jensen_system/LEAD_LME        2026-11-25 19:46:47.283919
-jensen_system/ETHEREUM        2026-11-25 19:46:47.283996
-jensen_system/CANOLA          2026-11-25 19:46:47.284073
-jensen_system/US-STAPLES      2026-11-25 19:46:47.284150
-jensen_system/OAT             2026-11-25 19:46:47.284228
-jensen_system/EU-DJ-UTIL      2026-11-25 19:46:47.284304
-jensen_system/US5             2026-11-25 19:46:47.284385
-jensen_system/CAC             2026-11-25 19:46:47.284462
-jensen_system/SARONA          2026-11-25 19:46:47.284541
-jensen_system/COPPER-micro    2026-11-25 19:46:47.284618
-jensen_system/DOW             2026-11-25 19:46:47.284696
-jensen_system/US-DISCRETE     2026-11-25 19:46:47.284775
-jensen_system/OATIES          2026-11-25 19:46:47.284852
-jensen_system/V2X             2026-11-25 19:46:47.284931
-jensen_system/GAS_US          2026-11-25 19:46:47.285009
-jensen_system/EU-RETAIL       2026-11-25 19:46:47.285088
-jensen_system/SGX             2026-11-25 19:46:47.285166
-jensen_system/DJSTX-SMALL     2026-11-25 19:46:47.285243
-jensen_system/OMX             2026-11-25 19:46:47.285320
-jensen_system/NICKEL_LME      2026-11-25 19:46:47.285402
-jensen_system/SMI-MID         2026-11-25 19:46:47.285481
-jensen_system/COFFEE          2026-11-25 19:46:47.285559
-jensen_system/VIX_mini        2026-11-25 19:46:47.285638
-jensen_system/FED             2026-11-25 19:46:47.285716
-jensen_system/MILKWET         2026-11-25 19:46:47.285795
-jensen_system/GILT            2026-11-25 19:46:47.285873
-jensen_system/IG              2026-11-25 19:46:47.285951
-jensen_system/US-TECH         2026-11-25 19:46:47.286028
-jensen_system/EU-OIL          2026-11-25 19:46:47.286106
-jensen_system/US-UTILS        2026-11-25 19:46:47.286184
-jensen_system/NIKKEI          2026-11-25 19:46:47.286263
-jensen_system/US-PROPERTY     2026-11-25 19:46:47.286341
-jensen_system/AEX             2026-11-25 19:46:47.286420
-jensen_system/CAD2            2026-11-25 19:46:47.286500
-jensen_system/US-HEALTH       2026-11-25 19:46:47.286578
-jensen_system/FTSECHINAA      2026-11-25 19:46:47.286656
-jensen_system/US-ENERGY       2026-11-25 19:46:47.286734
-jensen_system/GOLD_micro      2026-11-25 19:46:47.286813
-jensen_system/GBP             2026-11-25 19:46:47.286890
-jensen_system/EU-INSURE       2026-11-25 19:46:47.286967
-jensen_system/SOYBEAN_mini    2026-11-25 19:46:47.287044
-jensen_system/CHFJPY          2026-11-25 19:46:47.287120
-jensen_system/MILLWHEAT       2026-11-25 19:46:47.287197
-jensen_system/BOVESPA         2026-11-25 19:46:47.287275
-jensen_system/BONO            2026-11-25 19:46:47.287353
-jensen_system/CNH-onshore     2026-11-25 19:46:47.287430
-jensen_system/RUSSELL         2026-11-25 19:46:47.287511
-jensen_system/BTP3            2026-11-25 19:46:47.287590
-jensen_system/BUXL            2026-11-25 19:46:47.287668
-jensen_system/SGD_mini        2026-11-25 19:46:47.287747
-jensen_system/EU-AUTO         2026-11-25 19:46:47.287825
-jensen_system/MSCIEMASIA      2026-11-25 19:46:47.287903
-jensen_system/GBPEUR          2026-11-25 19:46:47.287980
-jensen_system/SOFR            2026-11-25 19:46:47.288057
-jensen_system/MUMMY           2026-11-25 19:46:47.288134
-jensen_system/PLAT            2026-11-25 19:46:47.288212
-jensen_system/CAD5            2026-11-25 19:46:47.288289
-jensen_system/SP400           2026-11-25 19:46:47.288366
-jensen_system/US-REALESTATE   2026-11-25 19:46:47.288443
-jensen_system/CRUDE_W_micro   2026-11-25 19:46:47.288522
-jensen_system/SWISSLEAD       2026-11-25 19:46:47.288603
-jensen_system/RUBBER          2026-11-25 19:46:47.288682
-jensen_system/JP-REALESTATE   2026-11-25 19:46:47.288760
-jensen_system/EUROSTX-SMALL   2026-11-25 19:46:47.288838
-jensen_system/CHF             2026-11-25 19:46:47.288916
-jensen_system/LEANHOG         2026-11-25 19:46:47.288993
-jensen_system/NOK             2026-11-25 19:46:47.289071
-jensen_system/EUA             2026-11-25 19:46:47.289149
-jensen_system/MSCISING        2026-11-25 19:46:47.289226
-jensen_system/SPI200          2026-11-25 19:46:47.289303
-jensen_system/US-MATERIAL     2026-11-25 19:46:47.289380
-jensen_system/AUDJPY          2026-11-25 19:46:47.289458
-jensen_system/EU-TRAVEL       2026-11-25 19:46:47.289535
-jensen_system/IRS             2026-11-25 19:46:47.289615
-jensen_system/NZD             2026-11-25 19:46:47.289693
-jensen_system/EU-BASIC        2026-11-25 19:46:47.289772
-jensen_system/BTP             2026-11-25 19:46:47.289849
-jensen_system/BRE             2026-11-25 19:46:47.289926
-jensen_system/YENEUR          2026-11-25 19:46:47.290002
-jensen_system/CHEESE          2026-11-25 19:46:47.290079
-jensen_system/EURCAD          2026-11-25 19:46:47.290155
-jensen_system/FTSETAIWAN      2026-11-25 19:46:47.290232
-jensen_system/DX              2026-11-25 19:46:47.290308
-jensen_system/CH10            2026-11-25 19:46:47.290386
-jensen_system/CAD10           2026-11-25 19:46:47.290462
-jensen_system/CAD             2026-11-25 19:46:47.290538
-jensen_system/LIVECOW         2026-11-25 19:46:47.290615
-jensen_system/MILKDRY         2026-11-25 19:46:47.290696
-jensen_system/FTSE100         2026-11-25 19:46:47.290774
-jensen_system/STEEL           2026-11-25 19:46:47.290851
-jensen_system/BBCOMM          2026-11-25 19:46:47.290928
-jensen_system/SILVER          2026-11-25 19:46:47.291005
-jensen_system/US20            2026-11-25 19:46:47.291084
-jensen_system/EU-CHEM         2026-11-25 19:46:47.291160
-jensen_system/JGB-SGX-mini    2026-11-25 19:46:47.291237
-jensen_system/EU-DIV30        2026-11-25 19:46:47.291314
-jensen_system/IRON            2026-11-25 19:46:47.291392
-jensen_system/DAX             2026-11-25 19:46:47.291469
-jensen_system/GICS            2026-11-25 19:46:47.291548
-jensen_system/US30            2026-11-25 19:46:47.291628
-jensen_system/SONIA3          2026-11-25 19:46:47.291708
-jensen_system/BOBL            2026-11-25 19:46:47.291788
-jensen_system/R1000           2026-11-25 19:46:47.291865
-jensen_system/CHINAA-CON      2026-11-25 19:46:47.291941
-jensen_system/EU-TECH         2026-11-25 19:46:47.292018
-jensen_system/VNKI            2026-11-25 19:46:47.292095
-jensen_system/EU-DJ-OIL       2026-11-25 19:46:47.292171
-jensen_system/EU-HEALTH       2026-11-25 19:46:47.292248
-jensen_system/US10U           2026-11-25 19:46:47.292325
-jensen_system/SOYMEAL         2026-11-25 19:46:47.292402
-jensen_system/ZAR             2026-11-25 19:46:47.292479
-jensen_system/EU-MID          2026-11-25 19:46:47.292556
-jensen_system/BRENT_W         2026-11-25 19:46:47.292632
-jensen_system/SUGAR_WHITE     2026-11-25 19:46:47.292708
-jensen_system/US-FINANCE      2026-11-25 19:46:47.292787
-jensen_system/EU-CONSTRUCTION 2026-11-25 19:46:47.292865
-jensen_system/GBPJPY          2026-11-25 19:46:47.292944
-jensen_system/US3             2026-11-25 19:46:47.293022
-jensen_system/MILK            2026-11-25 19:46:47.293101
-jensen_system/CZK             2026-11-25 19:46:47.293178
-jensen_system/US10            2026-11-25 19:46:47.293255
-jensen_system/LUMBER-new      2026-11-25 19:46:47.293333
-jensen_system/SP500_micro     2026-11-25 19:46:47.293411
-jensen_system/FANG            2026-11-25 19:46:47.293489
-jensen_system/PLN             2026-11-25 19:46:47.293568
-jensen_system/EU-DJ-TELECOM   2026-11-25 19:46:47.293646
-jensen_system/ZINC_LME        2026-11-25 19:46:47.293725
-jensen_system/EUROSTX         2026-11-25 19:46:47.293804
-jensen_system/COTTON2         2026-11-25 19:46:47.293882
-jensen_system/EURAUD          2026-11-25 19:46:47.293959
-jensen_system/SOYOIL          2026-11-25 19:46:47.294036
-jensen_system/SMI             2026-11-25 19:46:47.294114
-jensen_system/EU-DJ-TECH      2026-11-25 19:46:47.294193
-jensen_system/TIN_LME         2026-11-25 19:46:47.294271
-jensen_system/TOPIX           2026-11-25 19:46:47.294348
-jensen_system/EU-FOOD         2026-11-25 19:46:47.294425
-jensen_system/ROBUSTA         2026-11-25 19:46:47.294503
+jensen_system/CANOLA          2026-12-01 19:46:47.153432
+jensen_system/US-HEALTH       2026-12-01 19:46:47.153522
+jensen_system/BUND            2026-12-01 19:46:47.153602
+jensen_system/MSCIEMASIA      2026-12-01 19:46:47.153680
+jensen_system/EUROSTX         2026-12-01 19:46:47.153760
+jensen_system/US10            2026-12-01 19:46:47.153840
+jensen_system/US3             2026-12-01 19:46:47.153916
+jensen_system/CAD5            2026-12-01 19:46:47.153992
+jensen_system/BOVESPA         2026-12-01 19:46:47.154068
+jensen_system/RUSSELL         2026-12-01 19:46:47.154144
+jensen_system/TIN_LME         2026-12-01 19:46:47.154219
+jensen_system/IBEX            2026-12-01 19:46:47.154296
+jensen_system/EURCHF          2026-12-01 19:46:47.154373
+jensen_system/NIKKEI          2026-12-01 19:46:47.154450
+jensen_system/BONO            2026-12-01 19:46:47.154529
+jensen_system/US-FINANCE      2026-12-01 19:46:47.154605
+jensen_system/SMI-MID         2026-12-01 19:46:47.154681
+jensen_system/COTTON2         2026-12-01 19:46:47.154763
+jensen_system/CRUDE_W_micro   2026-12-01 19:46:47.154839
+jensen_system/EU-OIL          2026-12-01 19:46:47.154914
+jensen_system/CORN            2026-12-01 19:46:47.154989
+jensen_system/WHEY            2026-12-01 19:46:47.155064
+jensen_system/ZINC_LME        2026-12-01 19:46:47.155139
+jensen_system/HANGTECH        2026-12-01 19:46:47.155214
+jensen_system/ROBUSTA         2026-12-01 19:46:47.155289
+jensen_system/US-INDUSTRY     2026-12-01 19:46:47.155364
+jensen_system/TOPIX           2026-12-01 19:46:47.155438
+jensen_system/CAD10           2026-12-01 19:46:47.155512
+jensen_system/US2             2026-12-01 19:46:47.155587
+jensen_system/OATIES          2026-12-01 19:46:47.155662
+jensen_system/EUA             2026-12-01 19:46:47.155737
+jensen_system/GBPCHF          2026-12-01 19:46:47.155818
+jensen_system/CNH             2026-12-01 19:46:47.155894
+jensen_system/ZAR             2026-12-01 19:46:47.155970
+jensen_system/BOBL            2026-12-01 19:46:47.156045
+jensen_system/LEANHOG         2026-12-01 19:46:47.156121
+jensen_system/NOK             2026-12-01 19:46:47.156196
+jensen_system/MILKDRY         2026-12-01 19:46:47.156272
+jensen_system/US30            2026-12-01 19:46:47.156347
+jensen_system/SARONA          2026-12-01 19:46:47.156423
+jensen_system/IRON            2026-12-01 19:46:47.156498
+jensen_system/BITCOIN         2026-12-01 19:46:47.156577
+jensen_system/GAS_US          2026-12-01 19:46:47.156653
+jensen_system/FTSE100         2026-12-01 19:46:47.156729
+jensen_system/RUBBER          2026-12-01 19:46:47.156806
+jensen_system/SEK             2026-12-01 19:46:47.156885
+jensen_system/EU-CONSTRUCTION 2026-12-01 19:46:47.156961
+jensen_system/SMI             2026-12-01 19:46:47.157037
+jensen_system/SONIA3          2026-12-01 19:46:47.157113
+jensen_system/US-TECH         2026-12-01 19:46:47.157188
+jensen_system/YENEUR          2026-12-01 19:46:47.157265
+jensen_system/PLAT            2026-12-01 19:46:47.157340
+jensen_system/DAX             2026-12-01 19:46:47.157416
+jensen_system/EUROSTX-LARGE   2026-12-01 19:46:47.157492
+jensen_system/COFFEE          2026-12-01 19:46:47.157568
+jensen_system/EU-AUTO         2026-12-01 19:46:47.157643
+jensen_system/SILVER          2026-12-01 19:46:47.157720
+jensen_system/FEEDCOW         2026-12-01 19:46:47.157798
+jensen_system/COPPER-micro    2026-12-01 19:46:47.157877
+jensen_system/US5             2026-12-01 19:46:47.157954
+jensen_system/EU-HOUSE        2026-12-01 19:46:47.158032
+jensen_system/EU-DJ-OIL       2026-12-01 19:46:47.158108
+jensen_system/NIKKEI400       2026-12-01 19:46:47.158184
+jensen_system/EU-MEDIA        2026-12-01 19:46:47.158260
+jensen_system/US-UTILS        2026-12-01 19:46:47.158336
+jensen_system/CAD             2026-12-01 19:46:47.158413
+jensen_system/EU-FOOD         2026-12-01 19:46:47.158490
+jensen_system/CHFJPY          2026-12-01 19:46:47.158566
+jensen_system/US-STAPLES      2026-12-01 19:46:47.158644
+jensen_system/US10U           2026-12-01 19:46:47.158720
+jensen_system/EU-DIV30        2026-12-01 19:46:47.158798
+jensen_system/BUXL            2026-12-01 19:46:47.158874
+jensen_system/ETHEREUM        2026-12-01 19:46:47.158949
+jensen_system/GOLD_micro      2026-12-01 19:46:47.159025
+jensen_system/SWISSLEAD       2026-12-01 19:46:47.159100
+jensen_system/FTSETAIWAN      2026-12-01 19:46:47.159175
+jensen_system/CH10            2026-12-01 19:46:47.159251
+jensen_system/LEAD_LME        2026-12-01 19:46:47.159326
+jensen_system/US-MATERIAL     2026-12-01 19:46:47.159401
+jensen_system/CHEESE          2026-12-01 19:46:47.159476
+jensen_system/FTSE250         2026-12-01 19:46:47.159551
+jensen_system/EURCAD          2026-12-01 19:46:47.159626
+jensen_system/MILK            2026-12-01 19:46:47.159703
+jensen_system/VIX_mini        2026-12-01 19:46:47.159782
+jensen_system/AEX             2026-12-01 19:46:47.159857
+jensen_system/GBP             2026-12-01 19:46:47.159932
+jensen_system/EU-REALESTATE   2026-12-01 19:46:47.160007
+jensen_system/HIGHYIELD       2026-12-01 19:46:47.160083
+jensen_system/DOW             2026-12-01 19:46:47.160157
+jensen_system/EU-DJ-TECH      2026-12-01 19:46:47.160232
+jensen_system/NZD             2026-12-01 19:46:47.160307
+jensen_system/LUMBER-new      2026-12-01 19:46:47.160383
+jensen_system/EU-BASIC        2026-12-01 19:46:47.160458
+jensen_system/R1000           2026-12-01 19:46:47.160534
+jensen_system/EURAUD          2026-12-01 19:46:47.160610
+jensen_system/GBPJPY          2026-12-01 19:46:47.160685
+jensen_system/MILKWET         2026-12-01 19:46:47.160764
+jensen_system/EU-INSURE       2026-12-01 19:46:47.160840
+jensen_system/SOFR            2026-12-01 19:46:47.160915
+jensen_system/IRS             2026-12-01 19:46:47.160989
+jensen_system/BTP3            2026-12-01 19:46:47.161064
+jensen_system/AUDJPY          2026-12-01 19:46:47.161140
+jensen_system/PLN             2026-12-01 19:46:47.161216
+jensen_system/PALLAD          2026-12-01 19:46:47.161292
+jensen_system/EUROSTX-SMALL   2026-12-01 19:46:47.161368
+jensen_system/INR             2026-12-01 19:46:47.161443
+jensen_system/CAD2            2026-12-01 19:46:47.161519
+jensen_system/US-PROPERTY     2026-12-01 19:46:47.161594
+jensen_system/EU-CHEM         2026-12-01 19:46:47.161668
+jensen_system/SP400           2026-12-01 19:46:47.161745
+jensen_system/GBPEUR          2026-12-01 19:46:47.161824
+jensen_system/NICKEL_LME      2026-12-01 19:46:47.161899
+jensen_system/OMX             2026-12-01 19:46:47.161975
+jensen_system/US20            2026-12-01 19:46:47.162050
+jensen_system/EU-TRAVEL       2026-12-01 19:46:47.162125
+jensen_system/BBCOMM          2026-12-01 19:46:47.162200
+jensen_system/V2X             2026-12-01 19:46:47.162275
+jensen_system/CHF             2026-12-01 19:46:47.162350
+jensen_system/JP-REALESTATE   2026-12-01 19:46:47.162425
+jensen_system/STEEL           2026-12-01 19:46:47.162501
+jensen_system/OAT             2026-12-01 19:46:47.162577
+jensen_system/EU-RETAIL       2026-12-01 19:46:47.162651
+jensen_system/REDWHEAT        2026-12-01 19:46:47.162726
+jensen_system/FED             2026-12-01 19:46:47.162802
+jensen_system/EU-DJ-UTIL      2026-12-01 19:46:47.162881
+jensen_system/WHEAT           2026-12-01 19:46:47.162956
+jensen_system/CAC             2026-12-01 19:46:47.163031
+jensen_system/SPI200          2026-12-01 19:46:47.163106
+jensen_system/JGB             2026-12-01 19:46:47.163182
+jensen_system/VNKI            2026-12-01 19:46:47.163259
+jensen_system/EU-DJ-TELECOM   2026-12-01 19:46:47.163335
+jensen_system/BRE             2026-12-01 19:46:47.163411
+jensen_system/US-REALESTATE   2026-12-01 19:46:47.163487
+jensen_system/BRENT_W         2026-12-01 19:46:47.163563
+jensen_system/GICS            2026-12-01 19:46:47.163638
+jensen_system/BTP             2026-12-01 19:46:47.163713
+jensen_system/EURO600         2026-12-01 19:46:47.163790
+jensen_system/RICE            2026-12-01 19:46:47.163865
+jensen_system/SGX             2026-12-01 19:46:47.163943
+jensen_system/SOYOIL          2026-12-01 19:46:47.164017
+jensen_system/CHINAA-CON      2026-12-01 19:46:47.164093
+jensen_system/SP500_micro     2026-12-01 19:46:47.164168
+jensen_system/MXP             2026-12-01 19:46:47.164242
+jensen_system/LIVECOW         2026-12-01 19:46:47.164317
+jensen_system/DJSTX-SMALL     2026-12-01 19:46:47.164392
+jensen_system/MUMMY           2026-12-01 19:46:47.164467
+jensen_system/EU-UTILS        2026-12-01 19:46:47.164544
+jensen_system/SOYBEAN_mini    2026-12-01 19:46:47.164620
+jensen_system/US-DISCRETE     2026-12-01 19:46:47.164696
+jensen_system/SHATZ           2026-12-01 19:46:47.164775
+jensen_system/DX              2026-12-01 19:46:47.164852
+jensen_system/AUD_micro       2026-12-01 19:46:47.164927
+jensen_system/FANG            2026-12-01 19:46:47.165005
+jensen_system/MSCISING        2026-12-01 19:46:47.165080
+jensen_system/GILT            2026-12-01 19:46:47.165155
+jensen_system/FTSECHINAA      2026-12-01 19:46:47.165229
+jensen_system/IG              2026-12-01 19:46:47.165304
+jensen_system/JGB-SGX-mini    2026-12-01 19:46:47.165379
+jensen_system/JPY             2026-12-01 19:46:47.165453
+jensen_system/SOYMEAL         2026-12-01 19:46:47.165528
+jensen_system/EU-HEALTH       2026-12-01 19:46:47.165604
+jensen_system/CZK             2026-12-01 19:46:47.165678
+jensen_system/SGD_mini        2026-12-01 19:46:47.165755
+jensen_system/SUGAR_WHITE     2026-12-01 19:46:47.165831
+jensen_system/MILLWHEAT       2026-12-01 19:46:47.165907
+jensen_system/EUR_micro       2026-12-01 19:46:47.165983
+jensen_system/CNH-onshore     2026-12-01 19:46:47.166061
+jensen_system/US-ENERGY       2026-12-01 19:46:47.166137
+jensen_system/EU-TECH         2026-12-01 19:46:47.166214
+jensen_system/EU-MID          2026-12-01 19:46:47.166292
+jensen_system/ALUMINIUM_LME   2026-12-01 19:46:47.166369
 
 
 ======================
@@ -476,68 +473,64 @@ Index: []
 ===========================================================
 
                           keys  position pos_limit    spare
-0   jensen_system JGB-SGX-mini         3  No limit  9999999
-28          jensen_system CORN        -3  No limit  9999999
-27            jensen_system DX         1  No limit  9999999
-26      jensen_system VIX_mini        -7  No limit  9999999
-25       jensen_system RUSSELL        -1  No limit  9999999
-24      jensen_system REDWHEAT        -1  No limit  9999999
-23           jensen_system CHF        -5  No limit  9999999
-22           jensen_system DAX        -1  No limit  9999999
-21          jensen_system PLAT        -1  No limit  9999999
-20       jensen_system LEANHOG        -3  No limit  9999999
-19      jensen_system HANGTECH        -1  No limit  9999999
-18           jensen_system GBP        -1  No limit  9999999
-17       jensen_system ROBUSTA        -1  No limit  9999999
-16           jensen_system BRE        -1  No limit  9999999
-29       jensen_system COTTON2        -1  No limit  9999999
-15          jensen_system US30        -1  No limit  9999999
-13   jensen_system US-PROPERTY        -1  No limit  9999999
-12         jensen_system WHEAT        -1  No limit  9999999
-11           jensen_system DOW        -1  No limit  9999999
-10        jensen_system RUBBER         2  No limit  9999999
-9         jensen_system YENEUR        -1  No limit  9999999
-8         jensen_system SILVER        -1  No limit  9999999
-7        jensen_system FTSE250         1  No limit  9999999
-6          jensen_system CAD10        -1  No limit  9999999
-5            jensen_system OAT        -1  No limit  9999999
-4            jensen_system NZD        -1  No limit  9999999
-3     jensen_system FTSETAIWAN        -1  No limit  9999999
-2            jensen_system V2X        -9  No limit  9999999
-1         jensen_system PALLAD        -1  No limit  9999999
-14       jensen_system EU-AUTO        -1  No limit  9999999
-30   jensen_system SUGAR_WHITE        -1  No limit  9999999
-0                     REDWHEAT        -1  No limit  9999999
-28                        PLAT        -1  No limit  9999999
-27                     LEANHOG        -3  No limit  9999999
-26                    HANGTECH        -1  No limit  9999999
-25                         GBP        -1  No limit  9999999
-24                     ROBUSTA        -1  No limit  9999999
-23                         BRE        -1  No limit  9999999
-22                        US30        -1  No limit  9999999
-21                     EU-AUTO        -1  No limit  9999999
-20                 US-PROPERTY        -1  No limit  9999999
-19                         DOW        -1  No limit  9999999
-18                      RUBBER         2  No limit  9999999
-17                      SILVER        -1  No limit  9999999
-16                       WHEAT        -1  No limit  9999999
-29                         DAX        -1  No limit  9999999
-15                      YENEUR        -1  No limit  9999999
-13                         OAT        -1  No limit  9999999
-12                       CAD10        -1  No limit  9999999
-11                         NZD        -1  No limit  9999999
-10                  FTSETAIWAN        -1  No limit  9999999
-9                          V2X        -9  No limit  9999999
-8                       PALLAD        -1  No limit  9999999
-7                 JGB-SGX-mini         3  No limit  9999999
-6                  SUGAR_WHITE        -1  No limit  9999999
-5                      COTTON2        -1  No limit  9999999
+0       jensen_system HANGTECH        -1  No limit  9999999
+26        jensen_system RUBBER         3  No limit  9999999
+25        jensen_system YENEUR        -1  No limit  9999999
+24    jensen_system FTSECHINAA         3  No limit  9999999
+23           jensen_system GBP        -2  No limit  9999999
+22           jensen_system NZD        -1  No limit  9999999
+21        jensen_system PALLAD        -1  No limit  9999999
+20       jensen_system EU-AUTO        -1  No limit  9999999
+19          jensen_system PLAT        -1  No limit  9999999
+18         jensen_system CAD10        -1  No limit  9999999
+17          jensen_system BUND         2  No limit  9999999
+16          jensen_system CORN        -3  No limit  9999999
+15      jensen_system REDWHEAT        -1  No limit  9999999
+27       jensen_system COTTON2        -1  No limit  9999999
+14       jensen_system ROBUSTA        -1  No limit  9999999
+12   jensen_system SUGAR_WHITE        -1  No limit  9999999
+11       jensen_system RUSSELL        -1  No limit  9999999
+10         jensen_system US10U        -1  No limit  9999999
+9        jensen_system SOYMEAL         1  No limit  9999999
+8     jensen_system FTSETAIWAN        -1  No limit  9999999
+7          jensen_system WHEAT        -1  No limit  9999999
+6            jensen_system DOW        -2  No limit  9999999
+5        jensen_system LEANHOG        -3  No limit  9999999
+4            jensen_system CAD        -1  No limit  9999999
+3            jensen_system CHF        -4  No limit  9999999
+2        jensen_system FTSE250         1  No limit  9999999
+1       jensen_system VIX_mini        -7  No limit  9999999
+13           jensen_system DAX        -1  No limit  9999999
+28  jensen_system JGB-SGX-mini         1  No limit  9999999
+0                  SUGAR_WHITE        -1  No limit  9999999
+26                     SOYMEAL         1  No limit  9999999
+25                       WHEAT        -1  No limit  9999999
+24                  FTSETAIWAN        -1  No limit  9999999
+23                         DOW        -2  No limit  9999999
+22                     LEANHOG        -3  No limit  9999999
+21                         CAD        -1  No limit  9999999
+20                         CHF        -4  No limit  9999999
+19                     FTSE250         1  No limit  9999999
+18                    VIX_mini        -7  No limit  9999999
+17                    HANGTECH        -1  No limit  9999999
+16                JGB-SGX-mini         1  No limit  9999999
+15                     COTTON2        -1  No limit  9999999
+27                       US10U        -1  No limit  9999999
+14                      RUBBER         3  No limit  9999999
+12                  FTSECHINAA         3  No limit  9999999
+11                         GBP        -2  No limit  9999999
+10                         NZD        -1  No limit  9999999
+9                       PALLAD        -1  No limit  9999999
+8                      EU-AUTO        -1  No limit  9999999
+7                         PLAT        -1  No limit  9999999
+6                        CAD10        -1  No limit  9999999
+5                         BUND         2  No limit  9999999
 4                         CORN        -3  No limit  9999999
-3                     VIX_mini        -7  No limit  9999999
-2                           DX         1  No limit  9999999
-1                      RUSSELL        -1  No limit  9999999
-14                     FTSE250         1  No limit  9999999
-30                         CHF        -5  No limit  9999999
+3                     REDWHEAT        -1  No limit  9999999
+2                      ROBUSTA        -1  No limit  9999999
+1                          DAX        -1  No limit  9999999
+13                      YENEUR        -1  No limit  9999999
+28                     RUSSELL        -1  No limit  9999999
 
 
 ==================================================================
@@ -545,19 +538,16 @@ Index: []
 ==================================================================
 
                                                           override
-COPPER-mini      Override Reduce only because bad_instrument in...
-GASOILINE_micro  Override Reduce only because duplicate_instrum...
 WHEAT_mini       Override Reduce only because duplicate_instrum...
-CORN_mini        Override Reduce only because duplicate_instrum...
-COAL-GEORDIE     Override Reduce only because duplicate_instrum...
 FTSE100                   Override Reduce only because in database
 SPI200                    Override Reduce only because in database
 JGB                       Override Reduce only because in database
-US10                      Override Reduce only because in database
-CAD2             Override Reduce only because bad_instrument in...
 LUMBER-new       Override Reduce only because bad_instrument in...
 IG               Override Reduce only because bad_instrument in...
 HIGHYIELD        Override Reduce only because bad_instrument in...
+SOYBEAN_mini     Override Reduce only because bad_instrument in...
+DX                        Override Reduce only because in database
+OJ                        Override Reduce only because in database
 NIFTY            Override Reduce only because ignore_instrument...
 USIRS10          Override Reduce only because ignore_instrument...
 USIRS2ERIS       Override Reduce only because ignore_instrument...
@@ -576,6 +566,7 @@ BONO             Override Reduce only because bad_instrument in...
 BOVESPA          Override Reduce only because bad_instrument in...
 BTP3             Override Reduce only because bad_instrument in...
 BUTTER           Override Reduce only because bad_instrument in...
+CAD2             Override Reduce only because bad_instrument in...
 CAD5             Override Reduce only because bad_instrument in...
 CAD_micro        Override Reduce only because duplicate_instrum...
 CH10             Override Reduce only because bad_instrument in...
@@ -585,6 +576,9 @@ CHF_micro        Override Reduce only because duplicate_instrum...
 CNH              Override Reduce only because bad_instrument in...
 CNH-onshore      Override Reduce only because bad_instrument in...
 COAL             Override Reduce only because bad_instrument in...
+COAL-GEORDIE     Override Reduce only because duplicate_instrum...
+COPPER-mini      Override Reduce only because bad_instrument in...
+CORN_mini        Override Reduce only because duplicate_instrum...
 CZK              Override Reduce only because bad_instrument in...
 DJSTX-SMALL      Override Reduce only because bad_instrument in...
 EU-CHEM          Override Reduce only because bad_instrument in...
@@ -606,6 +600,7 @@ EUROSTX-LARGE    Override Reduce only because bad_instrument in...
 EUROSTX-SMALL    Override Reduce only because bad_instrument in...
 FED              Override Reduce only because bad_instrument in...
 GAS-PEN          Override Reduce only because duplicate_instrum...
+GASOILINE_micro  Override Reduce only because duplicate_instrum...
 GAS_US_mini      Override Reduce only because bad_instrument in...
 GBPCHF           Override Reduce only because bad_instrument in...
 GBPEUR           Override Reduce only because bad_instrument in...
@@ -633,7 +628,6 @@ SHATZ            Override Reduce only because bad_instrument in...
 SMI-MID          Override Reduce only because bad_instrument in...
 SOFR             Override Reduce only because bad_instrument in...
 SONIA3           Override Reduce only because bad_instrument in...
-SOYBEAN_mini     Override Reduce only because bad_instrument in...
 STEEL            Override Reduce only because bad_instrument in...
 SUGAR16          Override Reduce only because duplicate_instrum...
 SWISSLEAD        Override Reduce only because bad_instrument in...
@@ -695,16 +689,16 @@ run_strategy_order_generator                        True         False          
 ===============================================================================================================
 
                                                          start                  end status     PID      running
-run_backups                                2026-11-25 19:49:10  2026-11-25 19:51:11     GO       0  not running
-run_capital_update                         2026-11-25 01:00:02  2026-11-25 19:00:03     GO       0  not running
-run_cleaners                               2026-11-25 19:48:10  2026-11-25 19:48:11     GO       0  not running
-run_daily_fx_and_contract_updates          2026-11-25 14:30:04  2026-11-25 14:37:02     GO       0  not running
-run_daily_prices_updates                   2026-11-25 15:00:04  2026-11-25 15:52:54     GO       0  not running
-run_daily_update_multiple_adjusted_prices  2026-11-25 15:53:06  2026-11-25 15:53:22     GO       0  not running
-run_reports                                2026-11-25 19:48:09  2026-11-24 20:17:09     GO  121965      running
-run_stack_handler                          2026-11-25 00:10:01  2026-11-25 19:45:00     GO       0  not running
-run_strategy_order_generator               2026-11-25 19:46:13  2026-11-25 19:47:23     GO       0  not running
-run_systems                                2026-11-25 19:30:13  2026-11-25 19:43:09     GO       0  not running
+run_backups                                2026-12-01 19:49:10  2026-12-01 19:51:12     GO       0  not running
+run_capital_update                         2026-12-01 01:00:02  2026-12-01 19:00:03     GO       0  not running
+run_cleaners                               2026-12-01 19:48:10  2026-12-01 19:48:11     GO       0  not running
+run_daily_fx_and_contract_updates          2026-12-01 14:30:04  2026-12-01 14:38:19     GO       0  not running
+run_daily_prices_updates                   2026-12-01 15:00:04  2026-12-01 15:48:19     GO       0  not running
+run_daily_update_multiple_adjusted_prices  2026-12-01 15:49:05  2026-12-01 15:49:22     GO       0  not running
+run_reports                                2026-12-01 19:48:09  2026-11-30 20:18:29     GO  172323      running
+run_stack_handler                          2026-12-01 00:10:02  2026-12-01 19:45:00     GO       0  not running
+run_strategy_order_generator               2026-12-01 19:46:13  2026-12-01 19:47:22     GO       0  not running
+run_systems                                2026-12-01 19:30:13  2026-12-01 19:43:19     GO       0  not running
 
 
 ========================================================================================================================================================
@@ -712,45 +706,45 @@ run_systems                                2026-11-25 19:30:13  2026-11-25 19:43
 ========================================================================================================================================================
 
                                                                           process_name              last_start                last_end currently_running
-liquidity_report                                                           run_reports 2026-11-24 19:54:08.985 2026-11-24 19:55:13.319             False
-instrument_risk_report                                                     run_reports 2026-11-24 19:55:13.321 2026-11-24 19:56:07.995             False
-min_capital                                                                run_reports 2026-11-24 19:56:08.001 2026-11-24 19:57:02.444             False
-duplicate_market                                                           run_reports 2026-11-24 19:57:02.447 2026-11-24 19:59:33.584             False
-remove_markets_report                                                      run_reports 2026-11-24 19:59:33.588 2026-11-24 20:01:43.716             False
-market_monitor_report                                                      run_reports 2026-11-24 20:01:43.718 2026-11-24 20:06:02.281             False
-account_curve_report                                                       run_reports 2026-11-24 20:06:02.285 2026-11-24 20:06:02.552             False
-generate_force_roll_orders                                           run_stack_handler 2026-11-25 00:10:10.517 2026-11-25 00:10:11.209             False
-strategy_allocation                                                 run_capital_update 2026-11-25 01:00:09.353 2026-11-25 01:00:09.396             False
-update_fx_prices                                     run_daily_fx_and_contract_updates 2026-11-25 14:30:04.693 2026-11-25 14:30:35.873             False
-update_sampled_contracts                             run_daily_fx_and_contract_updates 2026-11-25 14:30:35.876 2026-11-25 14:37:02.409             False
-update_historical_prices                                      run_daily_prices_updates 2026-11-25 15:00:04.696 2026-11-25 15:52:54.108             False
-update_multiple_adjusted_prices              run_daily_update_multiple_adjusted_prices 2026-11-25 15:53:06.789 2026-11-25 15:53:22.280             False
-update_total_capital                                                run_capital_update 2026-11-25 19:00:03.808 2026-11-25 19:00:03.969             False
-refresh_additional_sampling_all_instruments                          run_stack_handler 2026-11-25 19:10:37.512 2026-11-25 19:10:57.737             False
-jensen_system                                                              run_systems 2026-11-25 19:30:14.180 2026-11-25 19:43:08.909             False
-spawn_children_from_new_instrument_orders                            run_stack_handler 2026-11-25 19:44:58.184 2026-11-25 19:44:58.188             False
-create_broker_orders_from_contract_orders                            run_stack_handler 2026-11-25 19:44:58.190 2026-11-25 19:44:58.191             False
-process_fills_stack                                                  run_stack_handler 2026-11-25 19:44:58.192 2026-11-25 19:44:58.197             False
-handle_completed_orders                                              run_stack_handler 2026-11-25 19:44:58.199 2026-11-25 19:44:58.200             False
-check_external_position_break                                        run_stack_handler 2026-11-25 19:44:58.709 2026-11-25 19:45:00.539             False
-safe_stack_removal                                                   run_stack_handler 2026-11-25 19:45:00.544 2026-11-25 19:45:00.575             False
-jensen_system                                             run_strategy_order_generator 2026-11-25 19:46:14.170 2026-11-25 19:47:22.919             False
-slippage_report                                                            run_reports 2026-11-25 19:48:10.027 2026-11-25 19:50:00.057             False
-clean_backtest_states                                                     run_cleaners 2026-11-25 19:48:11.399 2026-11-25 19:48:11.407             False
-clean_echo_files                                                          run_cleaners 2026-11-25 19:48:11.410 2026-11-25 19:48:11.412             False
-clean_log_files                                                           run_cleaners 2026-11-25 19:48:11.414 2026-11-25 19:48:11.415             False
-backup_db_to_csv                                                           run_backups 2026-11-25 19:49:10.947 2026-11-25 19:51:07.056             False
-costs_report                                                               run_reports 2026-11-25 19:50:00.065 2026-11-25 19:50:34.530             False
-roll_report                                                                run_reports 2026-11-25 19:50:34.534 2026-11-25 19:50:51.137             False
-daily_pandl_report                                                         run_reports 2026-11-25 19:50:51.138 2026-11-25 19:51:23.418             False
-backup_mongo_data_as_dump                                                  run_backups 2026-11-25 19:51:07.063 2026-11-25 19:51:07.195             False
-backup_files                                                               run_backups 2026-11-25 19:51:07.201 2026-11-25 19:51:10.744             False
-backup_parquet                                                             run_backups 2026-11-25 19:51:10.751 2026-11-25 19:51:11.075             False
-reconcile_report                                                           run_reports 2026-11-25 19:51:23.427 2026-11-25 19:51:34.369             False
-trade_report                                                               run_reports 2026-11-25 19:51:34.372 2026-11-25 19:51:34.678             False
-strategy_report                                                            run_reports 2026-11-25 19:51:34.681 2026-11-25 19:52:15.425             False
-risk_report                                                                run_reports 2026-11-25 19:52:15.434 2026-11-25 19:54:02.945             False
-status_report                                                              run_reports 2026-11-25 19:54:02.952 2026-11-24 19:54:08.981              True
+liquidity_report                                                           run_reports 2026-11-30 19:54:28.839 2026-11-30 19:55:35.038             False
+instrument_risk_report                                                     run_reports 2026-11-30 19:55:35.041 2026-11-30 19:56:29.673             False
+min_capital                                                                run_reports 2026-11-30 19:56:29.681 2026-11-30 19:57:24.422             False
+duplicate_market                                                           run_reports 2026-11-30 19:57:24.424 2026-11-30 19:59:53.132             False
+remove_markets_report                                                      run_reports 2026-11-30 19:59:53.135 2026-11-30 20:02:01.928             False
+market_monitor_report                                                      run_reports 2026-11-30 20:02:01.930 2026-11-30 20:06:16.151             False
+account_curve_report                                                       run_reports 2026-11-30 20:06:16.155 2026-11-30 20:06:16.416             False
+generate_force_roll_orders                                           run_stack_handler 2026-12-01 00:10:10.508 2026-12-01 00:10:11.235             False
+strategy_allocation                                                 run_capital_update 2026-12-01 01:00:09.141 2026-12-01 01:00:09.180             False
+update_fx_prices                                     run_daily_fx_and_contract_updates 2026-12-01 14:30:04.561 2026-12-01 14:30:41.661             False
+update_sampled_contracts                             run_daily_fx_and_contract_updates 2026-12-01 14:30:41.664 2026-12-01 14:38:19.112             False
+update_historical_prices                                      run_daily_prices_updates 2026-12-01 15:00:04.529 2026-12-01 15:48:18.979             False
+update_multiple_adjusted_prices              run_daily_update_multiple_adjusted_prices 2026-12-01 15:49:06.295 2026-12-01 15:49:22.034             False
+update_total_capital                                                run_capital_update 2026-12-01 19:00:03.671 2026-12-01 19:00:03.848             False
+refresh_additional_sampling_all_instruments                          run_stack_handler 2026-12-01 19:10:59.427 2026-12-01 19:11:20.182             False
+jensen_system                                                              run_systems 2026-12-01 19:30:14.340 2026-12-01 19:43:19.283             False
+spawn_children_from_new_instrument_orders                            run_stack_handler 2026-12-01 19:44:58.404 2026-12-01 19:44:58.406             False
+create_broker_orders_from_contract_orders                            run_stack_handler 2026-12-01 19:44:58.408 2026-12-01 19:44:58.414             False
+process_fills_stack                                                  run_stack_handler 2026-12-01 19:44:58.416 2026-12-01 19:44:58.421             False
+handle_completed_orders                                              run_stack_handler 2026-12-01 19:44:58.422 2026-12-01 19:44:58.424             False
+check_external_position_break                                        run_stack_handler 2026-12-01 19:44:58.931 2026-12-01 19:45:00.642             False
+safe_stack_removal                                                   run_stack_handler 2026-12-01 19:45:00.644 2026-12-01 19:45:00.671             False
+jensen_system                                             run_strategy_order_generator 2026-12-01 19:46:14.378 2026-12-01 19:47:21.918             False
+slippage_report                                                            run_reports 2026-12-01 19:48:10.223 2026-12-01 19:50:15.224             False
+clean_backtest_states                                                     run_cleaners 2026-12-01 19:48:11.138 2026-12-01 19:48:11.143             False
+clean_echo_files                                                          run_cleaners 2026-12-01 19:48:11.147 2026-12-01 19:48:11.152             False
+clean_log_files                                                           run_cleaners 2026-12-01 19:48:11.154 2026-12-01 19:48:11.155             False
+backup_db_to_csv                                                           run_backups 2026-12-01 19:49:10.790 2026-12-01 19:51:07.843             False
+costs_report                                                               run_reports 2026-12-01 19:50:15.225 2026-12-01 19:50:49.145             False
+roll_report                                                                run_reports 2026-12-01 19:50:49.146 2026-12-01 19:51:05.055             False
+daily_pandl_report                                                         run_reports 2026-12-01 19:51:05.057 2026-12-01 19:51:37.100             False
+backup_mongo_data_as_dump                                                  run_backups 2026-12-01 19:51:07.846 2026-12-01 19:51:07.946             False
+backup_files                                                               run_backups 2026-12-01 19:51:07.949 2026-12-01 19:51:11.638             False
+backup_parquet                                                             run_backups 2026-12-01 19:51:11.645 2026-12-01 19:51:12.049             False
+reconcile_report                                                           run_reports 2026-12-01 19:51:37.103 2026-12-01 19:51:48.124             False
+trade_report                                                               run_reports 2026-12-01 19:51:48.126 2026-12-01 19:51:48.774             False
+strategy_report                                                            run_reports 2026-12-01 19:51:48.777 2026-12-01 19:52:30.441             False
+risk_report                                                                run_reports 2026-12-01 19:52:30.449 2026-12-01 19:54:10.462             False
+status_report                                                              run_reports 2026-12-01 19:54:10.471 2026-11-30 19:54:28.837              True
 
 
 =========================================================================================================
