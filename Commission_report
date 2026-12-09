@@ -1,6 +1,6 @@
 
 ********************************************************************************
-Commission report produced on 01/12/2026 20:06 from 01/12/2026 20:06 to 01/12/2026 20:06
+Commission report produced on 09/12/2026 20:07 from 09/12/2026 20:07 to 09/12/2026 20:07
 ********************************************************************************
 
 
@@ -12,112 +12,96 @@ Commissions report, columns are commissions from configuration, broker, and rati
 ============================================================
 
                 configured    broker                    diff
-AUDJPY               329.4  341.9721                 12.5721
-CHFJPY               329.4  341.9721                 12.5721
+AUDJPY               329.4  343.8075                 14.4075
+CHFJPY               329.4  343.8075                 14.4075
 COAL-GEORDIE          1.05      9.75                     8.7
 COAL                  1.05      9.75                     8.7
 EUA                    3.0       6.0                     3.0
 CRUDE_ICE              0.0       2.4                     2.4
-FTSE250                0.0       1.7                     1.7
 BRENT_W               1.05       2.4                    1.35
 BOVESPA               0.85      2.12                    1.27
 CHF                    1.5      2.46                    0.96
 COCOA_LDN              1.0       1.7                     0.7
 COPPER-mini           1.87      2.36                    0.49
-EURCAD            3.047854  3.148758                0.100904
+EURCAD            3.047854  3.144572                0.096718
 CRUDE_W_micro         0.77      0.86                    0.09
 CORN                  2.97      3.01                    0.04
 COPPER                2.47      2.51                    0.04
 CORN_mini              1.9      1.92                    0.02
-EU-CONSTRUCTION        2.0       2.0                     0.0
-EUROSTX-LARGE          2.0       2.0                     0.0
-FTSE100                1.7       1.7                     0.0
-EU-CHEM                2.0       2.0                     0.0
-EU-DIV30               2.0       2.0                     0.0
-EU-BASIC               2.0       2.0                     0.0
-EU-DJ-OIL              2.0       2.0                     0.0
-EU-BANKS               2.0       2.0                     0.0
-EU-DJ-TECH             2.0       2.0                     0.0
-EUROSTX-SMALL          2.0       2.0                     0.0
-EU-DJ-TELECOM          2.0       2.0                     0.0
-EURO600                2.0       2.0                     0.0
-EU-MID                 2.0       2.0                     0.0
-EU-UTILS               2.0       2.0                     0.0
-EU-TRAVEL              2.0       2.0                     0.0
-EU-TECH                2.0       2.0                     0.0
-EU-RETAIL              2.0       2.0                     0.0
-EU-REALESTATE          2.0       2.0                     0.0
-EU-OIL                 2.0       2.0                     0.0
-EU-MEDIA               2.0       2.0                     0.0
-EU-DJ-UTIL             2.0       2.0                     0.0
-EU-INSURE              2.0       2.0                     0.0
-EU-HOUSE               2.0       2.0                     0.0
-DJSTX-SMALL            2.0       2.0                     0.0
-EU-HEALTH              2.0       2.0                     0.0
-EUROSTX                2.0       2.0                     0.0
-EU-FOOD                2.0       2.0                     0.0
-EU-AUTO                2.0       2.0                     0.0
-AEX                    2.8       2.8                     0.0
-CNH-onshore            1.8       1.8                     0.0
 BUXL                   2.0       2.0                     0.0
-BUND                   2.0       2.0                     0.0
+EU-DJ-TELECOM          2.0       2.0                     0.0
+EU-AUTO                2.0       2.0                     0.0
+EU-BANKS               2.0       2.0                     0.0
+EU-BASIC               2.0       2.0                     0.0
+EU-CHEM                2.0       2.0                     0.0
+EU-CONSTRUCTION        2.0       2.0                     0.0
+EU-DIV30               2.0       2.0                     0.0
+EU-DJ-OIL              2.0       2.0                     0.0
+EU-DJ-TECH             2.0       2.0                     0.0
+EU-DJ-UTIL             2.0       2.0                     0.0
+DJSTX-SMALL            2.0       2.0                     0.0
+EU-FOOD                2.0       2.0                     0.0
+EU-HEALTH              2.0       2.0                     0.0
+EU-HOUSE               2.0       2.0                     0.0
+EU-INSURE              2.0       2.0                     0.0
+EU-MEDIA               2.0       2.0                     0.0
+EU-MID                 2.0       2.0                     0.0
+EU-OIL                 2.0       2.0                     0.0
+EU-REALESTATE          2.0       2.0                     0.0
+EU-RETAIL              2.0       2.0                     0.0
+EU-TECH                2.0       2.0                     0.0
+EU-TRAVEL              2.0       2.0                     0.0
+EU-UTILS               2.0       2.0                     0.0
+CAC                    2.0       2.0                     0.0
+AEX                    2.8       2.8                     0.0
+DAX                    0.4       0.4                     0.0
+BOBL                   2.0       2.0                     0.0
 CAD2                   2.4       2.4                     0.0
 CAD5                   2.4       2.4                     0.0
 CANOLA                 2.4       2.4                     0.0
-CH10                   4.0       4.0                     0.0
-CHINAA-CON             2.4       2.4                     0.0
-CNH                   11.2      11.2                     0.0
-CAC                    2.0       2.0                     0.0
 BTP3                   2.0       2.0                     0.0
+CNH                   11.2      11.2                     0.0
+CNH-onshore            1.8       1.8                     0.0
 BTP                    2.0       2.0                     0.0
-BOBL                   2.0       2.0                     0.0
-DAX                    0.4       0.4                     0.0
+CHINAA-CON             2.4       2.4                     0.0
 CRUDE_W_mini          2.07      2.06                   -0.01
 DOW_mini              2.25      2.24                   -0.01
-CHF_micro             0.41       0.4                   -0.01
 EUR_micro             0.41       0.4                   -0.01
 AUD_micro             0.41       0.4                   -0.01
+CHF_micro             0.41       0.4                   -0.01
 CAD_micro             0.41       0.4                   -0.01
-EUR_mini              1.37      1.36                   -0.01
-FANG                  0.99      0.98                   -0.01
-FED                   1.83      1.82                   -0.01
 DOW                   0.62      0.61                   -0.01
-BUTTER                2.97      2.96                   -0.01
-CAD                   2.47      2.46                   -0.01
-AUD                   2.47      2.46                   -0.01
-FEEDCOW               2.97      2.96                   -0.01
+EUR_mini              1.37      1.36                   -0.01
 DX                    2.22      2.21                   -0.01
-ALUMINIUM             3.37      3.36                   -0.01
-CRUDE_W               2.37      2.36                   -0.01
-COTTON2               2.97      2.96                   -0.01
-CZK                   2.47      2.46                   -0.01
+EUR                   2.47      2.46                   -0.01
+CAD                   2.47      2.46                   -0.01
 COFFEE                2.97      2.96                   -0.01
 COCOA                 2.97      2.96                   -0.01
 CHEESE                2.97      2.96                   -0.01
-EUR                   2.47      2.46                   -0.01
-EURAUD            3.430058  3.383998                -0.04606
-EURCHF            2.388673  2.304268               -0.084406
+BUTTER                2.97      2.96                   -0.01
+AUD                   2.47      2.46                   -0.01
+COTTON2               2.97      2.96                   -0.01
+BRE                   2.47      2.46                   -0.01
+CRUDE_W               2.37      2.36                   -0.01
+EURAUD            3.430058    3.3972               -0.032858
 BBCOMM                1.87      1.61                   -0.26
 COPPER-micro          1.47      0.96                   -0.51
-OAT                    EUR     Error     One or both missing
-SUGAR_WHITE            USD     Error     One or both missing
-SPI200                 AUD     Error     One or both missing
-SP500_micro            USD     Error     One or both missing
-SP500                  USD     Error     One or both missing
-SP400                  USD     Error     One or both missing
-SOYOIL                 USD     Error     One or both missing
-SOYMEAL                USD     Error     One or both missing
-SOYBEAN_mini           USD     Error     One or both missing
-SOYBEAN                USD     Error     One or both missing
-SONIA3                 GBP     Error     One or both missing
-SOFR                   USD     Error     One or both missing
+NASDAQ_micro           USD     Error     One or both missing
 SMI-MID                CHF     Error     One or both missing
-SMI                    CHF     Error     One or both missing
-SILVER                 USD     Error     One or both missing
-SHATZ                  EUR     Error     One or both missing
-SGX                    SGD     Error     One or both missing
-SGD_mini               SGD     Error     One or both missing
 SEK                    USD     Error     One or both missing
+SGD_mini               SGD     Error     One or both missing
+SGX                    SGD     Error     One or both missing
+SHATZ                  EUR     Error     One or both missing
+SILVER                 USD     Error     One or both missing
+SMI                    CHF     Error     One or both missing
+SOFR                   USD     Error     One or both missing
+SP500_micro            USD     Error     One or both missing
+SONIA3                 GBP     Error     One or both missing
+SOYBEAN                USD     Error     One or both missing
+SOYBEAN_mini           USD     Error     One or both missing
+SOYMEAL                USD     Error     One or both missing
+SOYOIL                 USD     Error     One or both missing
+SP400                  USD     Error     One or both missing
 SARONA                 CHF     Error     One or both missing
 RUSSELL_mini           USD     Error     One or both missing
 RUSSELL                USD     Error     One or both missing
@@ -130,24 +114,29 @@ PLN                    USD     Error     One or both missing
 PLAT                   USD     Error     One or both missing
 PALLAD                 USD     Error     One or both missing
 OMX                    EUR     Error     One or both missing
-STEEL                  USD     Error     One or both missing
-SUGAR16                USD     Error     One or both missing
+OJ                     USD     Error     One or both missing
 OATIES                 USD     Error     One or both missing
-SWISSLEAD              CHF     Error     One or both missing
-YENEUR                 JPY     Error     One or both missing
-WHEY                   USD     Error     One or both missing
-WHEAT_mini             USD     Error     One or both missing
-WHEAT_ICE              GBP     Error     One or both missing
-WHEAT                  USD     Error     One or both missing
-VNKI                   JPY     Error     One or both missing
-VIX_mini               USD     Error     One or both missing
+OAT                    EUR     Error     One or both missing
+NZD                    USD     Error     One or both missing
+NOK                    USD     Error     One or both missing
+SP500                  USD     Error     One or both missing
+SPI200                 AUD     Error     One or both missing
+NIKKEI                 JPY     Error     One or both missing
 VIX                    USD     Error     One or both missing
-V2X                    EUR     Error     One or both missing
-US5                    USD     Error     One or both missing
-US30                   USD     Error     One or both missing
-US3                    USD     Error     One or both missing
-US20                   USD     Error     One or both missing
 US2                    USD     Error     One or both missing
+US20                   USD     Error     One or both missing
+US3                    USD     Error     One or both missing
+US30                   USD     Error     One or both missing
+US5                    USD     Error     One or both missing
+V2X                    EUR     Error     One or both missing
+VIX_mini               USD     Error     One or both missing
+STEEL                  USD     Error     One or both missing
+VNKI                   JPY     Error     One or both missing
+WHEAT                  USD     Error     One or both missing
+WHEAT_ICE              GBP     Error     One or both missing
+WHEAT_mini             USD     Error     One or both missing
+WHEY                   USD     Error     One or both missing
+YENEUR                 JPY     Error     One or both missing
 US10U                  USD     Error     One or both missing
 US10                   USD     Error     One or both missing
 US-UTILS               USD     Error     One or both missing
@@ -162,26 +151,19 @@ US-FINANCE             USD     Error     One or both missing
 US-ENERGY              USD     Error     One or both missing
 US-DISCRETE            USD     Error     One or both missing
 TOPIX                  JPY     Error     One or both missing
-TIN_LME                USD     Error     One or both missing
-OJ                     USD     Error     One or both missing
+SWISSLEAD              CHF     Error     One or both missing
+SUGAR16                USD     Error     One or both missing
+SUGAR_WHITE            USD     Error     One or both missing
+NIKKEI400              JPY     Error     One or both missing
 ZAR                    USD     Error     One or both missing
-IBEX                   EUR     Error     One or both missing
-GBPJPY                 JPY     Error     One or both missing
-HIGHYIELD              USD     Error     One or both missing
-HEATOIL-ICE            USD     Error     One or both missing
-HEATOIL                USD     Error     One or both missing
-HANGENT_mini           HKD     Error     One or both missing
-HANGENT                HKD     Error     One or both missing
-HANGTECH               HKD     Error     One or both missing
-HANG_mini              HKD     Error     One or both missing
-HANG                   HKD     Error     One or both missing
-GOLD-mini              USD     Error     One or both missing
 GOLD_micro             USD     Error     One or both missing
+HANG_mini              HKD     Error     One or both missing
+NASDAQ                 USD     Error     One or both missing
 GOLD                   USD     Error     One or both missing
 GILT                   GBP     Error     One or both missing
 GICS                   USD     Error     One or both missing
+GBPJPY                 JPY     Error     One or both missing
 GBPEUR                 GBP     Error     One or both missing
-NZD                    USD     Error     One or both missing
 GBPCHF                 CHF     Error     One or both missing
 GBP_micro              USD     Error     One or both missing
 GBP                    USD     Error     One or both missing
@@ -195,41 +177,55 @@ GAS_US_mini            USD     Error     One or both missing
 GAS_US                 USD     Error     One or both missing
 FTSETAIWAN             USD     Error     One or both missing
 FTSECHINAA             USD     Error     One or both missing
-HOUSE-US               USD     Error     One or both missing
-IG                     USD     Error     One or both missing
-MILKDRY                USD     Error     One or both missing
-MILKWET                USD     Error     One or both missing
-NOK                    USD     Error     One or both missing
-NIKKEI400              JPY     Error     One or both missing
-NIKKEI                 JPY     Error     One or both missing
-NICKEL_LME             USD     Error     One or both missing
-NASDAQ_micro           USD     Error     One or both missing
-NASDAQ                 USD     Error     One or both missing
+FTSE250                GBP     Error     One or both missing
+FTSE100                GBP     Error     One or both missing
+FEEDCOW                USD     Error     One or both missing
+FED                    USD     Error     One or both missing
+FANG                   USD     Error     One or both missing
+EUROSTX-SMALL          EUR     Error     One or both missing
+EUROSTX-LARGE          EUR     Error     One or both missing
+EUROSTX                EUR     Error     One or both missing
+EURO600                EUR     Error     One or both missing
+EURCHF                 CHF     Error     One or both missing
+GOLD-mini              USD     Error     One or both missing
+HANG                   HKD     Error     One or both missing
+JPY                    USD     Error     One or both missing
+HANGTECH               HKD     Error     One or both missing
 MXP                    USD     Error     One or both missing
 MUMMY                  JPY     Error     One or both missing
 MSCIWORLD              USD     Error     One or both missing
 MSCISING               SGD     Error     One or both missing
-MSCIEMASIA             USD     Error     One or both missing
 MSCIEAFA               USD     Error     One or both missing
 MILLWHEAT              EUR     Error     One or both missing
-COPPER_LME             USD     Error     One or both missing
-INR                    USD     Error     One or both missing
+MILKWET                USD     Error     One or both missing
+MILKDRY                USD     Error     One or both missing
 MILK                   USD     Error     One or both missing
 LUMBER-new             USD     Error     One or both missing
 LIVECOW                USD     Error     One or both missing
 LEANHOG                USD     Error     One or both missing
-LEAD_LME               USD     Error     One or both missing
 KRWUSD                 USD     Error     One or both missing
 JPY_mini               USD     Error     One or both missing
-JPY                    USD     Error     One or both missing
+COPPER_LME             USD     Error     One or both missing
 JP-REALESTATE          JPY     Error     One or both missing
 JGB-SGX-mini           JPY     Error     One or both missing
 JGB                    JPY     Error     One or both missing
 IRS                    USD     Error     One or both missing
 IRON                   USD     Error     One or both missing
+INR                    USD     Error     One or both missing
+IG                     USD     Error     One or both missing
+IBEX                   EUR     Error     One or both missing
+HOUSE-US               USD     Error     One or both missing
+HIGHYIELD              USD     Error     One or both missing
+HEATOIL-ICE            USD     Error     One or both missing
+HEATOIL                USD     Error     One or both missing
+HANGENT_mini           HKD     Error     One or both missing
+HANGENT                HKD     Error     One or both missing
+BUND                   EUR            Currency doesn't match
 CAD10                  CAD            Currency doesn't match
-BRE                    USD            Currency doesn't match
 BONO                   EUR            Currency doesn't match
+CH10                   CHF            Currency doesn't match
+CZK                    USD            Currency doesn't match
+ALUMINIUM              USD            Currency doesn't match
 
 
 ********************************************************************************

@@ -1,10 +1,17 @@
 
 ********************************************************************************
-                   Status report produced on 01/12/2026 19:54                   
+                   Status report produced on 09/12/2026 19:54                   
 ********************************************************************************
 
 
-Delayed methods: No delays
+
+===============================================================================================
+                                        Delayed methods                                        
+===============================================================================================
+
+                 process_name              last_start                last_end currently_running
+clean_log_files  run_cleaners 2026-12-05 19:48:10.473 2026-12-05 19:48:10.475             False
+
 
 =================================
   Delayed adjusted / FX prices   
@@ -17,28 +24,108 @@ ALUMINIUM_LME 2026-11-05 02:00:01
 COPPER_LME    2026-11-05 02:00:01
 LEAD_LME      2026-11-05 02:00:02
 NICKEL_LME    2026-11-05 02:00:02
+VNKI          2026-12-04 23:00:00
+SUGAR16       2026-12-05 23:00:00
 
 Delayed optimal positions: No delays
 Instruments at trade limit: No constraints
-Instruments at position limit: No constraints
 
-======================================================
-       Overrides in database consider deleting        
-======================================================
+===============================================
+         Instruments at position limit         
+===============================================
 
-                                              override
-WHEAT_mini    Override Reduce only because in database
-FTSE100       Override Reduce only because in database
-SPI200        Override Reduce only because in database
-JGB           Override Reduce only because in database
-LUMBER-new    Override Reduce only because in database
-IG            Override Reduce only because in database
-HIGHYIELD     Override Reduce only because in database
-SOYBEAN_mini  Override Reduce only because in database
-DX            Override Reduce only because in database
-OJ            Override Reduce only because in database
+                keys  position pos_limit  spare
+155         JPY_mini         0       0.0    0.0
+130              OMX         0       0.0    0.0
+134              SEK         0       0.0    0.0
+137              CZK         0       0.0    0.0
+138             GICS         0       0.0    0.0
+59                IG         0       0.0    0.0
+58         ALUMINIUM         0       0.0    0.0
+147        GOLD-mini         0       0.0    0.0
+68           SUGAR16         0       0.0    0.0
+56   GASOILINE_micro         0       0.0    0.0
+106              PLN         0       0.0    0.0
+156       EU-DJ-UTIL         0       0.0    0.0
+160              IRS         0       0.0    0.0
+161           EURCAD         0       0.0    0.0
+164          US-TECH         0       0.0    0.0
+167          HEATOIL         0       0.0    0.0
+168           GBPCHF         0       0.0    0.0
+54       CNH-onshore         0       0.0    0.0
+70          EU-MEDIA         0       0.0    0.0
+73          EU-HOUSE         0       0.0    0.0
+128          TIN_LME         0       0.0    0.0
+105         GAS-LAST         0       0.0    0.0
+109            STEEL         0       0.0    0.0
+101        HIGHYIELD         0       0.0    0.0
+100          GAS-PEN         0       0.0    0.0
+99       HEATOIL-ICE         0       0.0    0.0
+98               NOK         0       0.0    0.0
+220    EU-DJ-TELECOM         0       0.0    0.0
+94          SGD_mini         0       0.0    0.0
+118           NASDAQ         0       0.0    0.0
+87              GOLD         0       0.0    0.0
+85              BONO         0       0.0    0.0
+84        COPPER_LME         0       0.0    0.0
+124             COAL         0       0.0    0.0
+82       COPPER-mini         0       0.0    0.0
+126             PLAT        -1       1.0    0.0
+77           MILKWET         0       0.0    0.0
+127             FANG        -1       1.0    0.0
+169           AUDJPY         0       0.0    0.0
+176       EU-DJ-TECH         0       0.0    0.0
+107           CHFJPY         0       0.0    0.0
+178        CHF_micro         0       0.0    0.0
+9           ETHEREUM         0       0.0    0.0
+25           MILKDRY         0       0.0    0.0
+197            SP400         0       0.0    0.0
+210           KRWUSD         0       0.0    0.0
+192             WHEY         0       0.0    0.0
+19            BUTTER         0       0.0    0.0
+190          EU-CHEM         0       0.0    0.0
+189             CH10         0       0.0    0.0
+40          HOUSE-US         0       0.0    0.0
+194           GBPJPY         0       0.0    0.0
+186     COAL-GEORDIE         0       0.0    0.0
+187        EU-DJ-OIL         0       0.0    0.0
+33           BOVESPA         0       0.0    0.0
+34         SWISSLEAD         0       0.0    0.0
+217              INR         0       0.0    0.0
+11            SILVER        -1       1.0    0.0
+199             VNKI         0       0.0    0.0
+182    EUROSTX-LARGE         0       0.0    0.0
+205           EURAUD         0       0.0    0.0
+180              CHF        -4       4.0    0.0
+13             SP500         0       0.0    0.0
+219           PALLAD         0       0.0    0.0
+184       FTSETAIWAN         0       0.0    0.0
+196      US-DISCRETE         0       0.0    0.0
 
-Locked instruments (position mismatch): ['CAD10', 'PALLAD']
+
+=========================================================
+         Overrides in database consider deleting         
+=========================================================
+
+                                                 override
+FTSE100          Override Reduce only because in database
+SPI200           Override Reduce only because in database
+LUMBER-new       Override Reduce only because in database
+SOYBEAN_mini     Override Reduce only because in database
+OJ               Override Reduce only because in database
+JP-REALESTATE    Override Reduce only because in database
+GICS             Override Reduce only because in database
+CH10             Override Reduce only because in database
+GASOILINE_micro  Override Reduce only because in database
+IRS              Override Reduce only because in database
+VIX_mini         Override Reduce only because in database
+BONO             Override Reduce only because in database
+NICKEL_LME       Override Reduce only because in database
+PLN              Override Reduce only because in database
+NIKKEI400        Override Reduce only because in database
+MILKDRY          Override Reduce only because in database
+
+Locked instruments (position mismatch): []
 
 ==============================================
 Status of adjusted price / FX price collection
@@ -51,234 +138,234 @@ ALUMINIUM_LME   2026-11-05 02:00:01
 COPPER_LME      2026-11-05 02:00:01
 LEAD_LME        2026-11-05 02:00:02
 NICKEL_LME      2026-11-05 02:00:02
-BRE             2026-11-28 23:00:00
-IRS             2026-11-30 23:00:00
-EU-TRAVEL       2026-11-30 23:00:00
-EU-UTILS        2026-11-30 23:00:00
-EU-CHEM         2026-11-30 23:00:00
-CZK             2026-11-30 23:00:00
-EUROSTX-LARGE   2026-11-30 23:00:00
-SWISSLEAD       2026-11-30 23:00:00
-COCOA_LDN       2026-11-30 23:00:00
-EUA             2026-11-30 23:00:00
-EU-RETAIL       2026-11-30 23:00:00
-EU-REALESTATE   2026-11-30 23:00:00
-OMX             2026-11-30 23:00:00
-COAL            2026-11-30 23:00:00
-EU-BASIC        2026-11-30 23:00:00
-EU-MEDIA        2026-11-30 23:00:00
-EU-CONSTRUCTION 2026-11-30 23:00:00
-EU-INSURE       2026-11-30 23:00:00
-EU-DJ-OIL       2026-11-30 23:00:00
-EU-DJ-TECH      2026-11-30 23:00:00
-EU-DJ-TELECOM   2026-11-30 23:00:00
-EU-DJ-UTIL      2026-11-30 23:00:00
-EU-FOOD         2026-11-30 23:00:00
-GASOILINE_micro 2026-11-30 23:00:00
-CNH-onshore     2026-11-30 23:00:00
-COAL-GEORDIE    2026-11-30 23:00:00
-EU-HOUSE        2026-11-30 23:00:00
-HOUSE-US        2026-11-30 23:00:00
-WHEAT_mini      2026-11-30 23:00:00
-FTSE250*        2026-11-30 23:00:00
-CH10            2026-11-30 23:00:00
-SMI-MID         2026-11-30 23:00:00
-BOVESPA         2026-11-30 23:00:00
-SGD_mini        2026-11-30 23:00:00
-BONO            2026-11-30 23:00:00
-MSCIWORLD       2026-11-30 23:00:00
-GAS-PEN         2026-11-30 23:00:00
-AUDJPY          2026-11-30 23:00:00
-ALUMINIUM       2026-11-30 23:00:00
-MSCIEMASIA      2026-11-30 23:00:00
-EUROSTX-SMALL   2026-11-30 23:00:00
-EU-AUTO*        2026-12-01 01:00:00
-BUTTER          2026-12-01 01:00:00
-WHEAT_ICE       2026-12-01 01:00:00
-IG              2026-12-01 01:00:00
-STEEL           2026-12-01 01:00:00
-SUGAR16         2026-12-01 01:00:00
-SARONA          2026-12-01 01:00:00
-SUGAR_WHITE*    2026-12-01 01:00:00
-EURAUD          2026-12-01 01:00:00
-EU-HEALTH       2026-12-01 01:00:00
-ROBUSTA*        2026-12-01 01:00:00
-EU-TECH         2026-12-01 02:00:00
-OJ              2026-12-01 02:00:00
-EU-MID          2026-12-01 02:00:00
-COFFEE          2026-12-01 02:00:00
-COCOA           2026-12-01 02:00:00
-LEANHOG*        2026-12-01 03:00:00
-MILKDRY         2026-12-01 03:00:00
-GBPCHF          2026-12-01 03:00:00
-FEEDCOW         2026-12-01 03:00:00
-LIVECOW         2026-12-01 03:00:00
-MILLWHEAT       2026-12-01 03:00:00
-DJSTX-SMALL     2026-12-01 03:00:00
-CORN_mini       2026-12-01 03:00:00
-WHEY            2026-12-01 03:00:00
-SOYBEAN         2026-12-01 03:00:00
-SOYBEAN_mini    2026-12-01 03:00:00
-SOYMEAL*        2026-12-01 03:00:00
-CORN*           2026-12-01 03:00:00
-CHFJPY          2026-12-01 03:00:00
-RICE            2026-12-01 03:00:00
-WHEAT*          2026-12-01 03:00:00
-BBCOMM          2026-12-01 03:00:00
-PLN             2026-12-01 03:00:00
-PALLAD*         2026-12-01 03:00:00
-OATIES          2026-12-01 03:00:00
-SOYOIL          2026-12-01 03:00:00
-REDWHEAT*       2026-12-01 03:00:00
-GAS_US_mini     2026-12-01 04:00:00
-MILKWET         2026-12-01 04:00:00
-US-MATERIAL     2026-12-01 04:00:00
-HIGHYIELD       2026-12-01 04:00:00
-KRWUSD          2026-12-01 04:00:00
-IBEX            2026-12-01 04:00:00
-EU-DIV30        2026-12-01 04:00:00
-COPPER-mini     2026-12-01 04:00:00
-GBPJPY          2026-12-01 04:00:00
-US-ENERGY       2026-12-01 04:00:00
-EURCAD          2026-12-01 04:00:00
-R1000           2026-12-01 04:00:00
-NOK             2026-12-01 04:00:00
-GICS            2026-12-01 04:00:00
-US-PROPERTY     2026-12-01 04:00:00
-JPY             2026-12-01 05:00:00
-JPY_mini        2026-12-01 05:00:00
-INR             2026-12-01 05:00:00
-US10            2026-12-01 05:00:00
-MILK            2026-12-01 05:00:00
-US-DISCRETE     2026-12-01 05:00:00
-MXP             2026-12-01 05:00:00
-NASDAQ          2026-12-01 05:00:00
-NASDAQ_micro    2026-12-01 05:00:00
-NZD*            2026-12-01 05:00:00
-PLAT*           2026-12-01 05:00:00
-RUSSELL*        2026-12-01 05:00:00
-RUSSELL_mini    2026-12-01 05:00:00
-SEK             2026-12-01 05:00:00
-SILVER          2026-12-01 05:00:00
-SOFR            2026-12-01 05:00:00
-SP400           2026-12-01 05:00:00
-LUMBER-new      2026-12-01 05:00:00
-US-FINANCE      2026-12-01 05:00:00
-SP500_micro     2026-12-01 05:00:00
-US-HEALTH       2026-12-01 05:00:00
-US10U*          2026-12-01 05:00:00
-US2             2026-12-01 05:00:00
-EURCHF          2026-12-01 05:00:00
-EUR             2026-12-01 05:00:00
-HEATOIL         2026-12-01 05:00:00
-US20            2026-12-01 05:00:00
-US3             2026-12-01 05:00:00
-ETHEREUM        2026-12-01 05:00:00
-US30            2026-12-01 05:00:00
-DOW_mini        2026-12-01 05:00:00
-DOW*            2026-12-01 05:00:00
-US5             2026-12-01 05:00:00
-CRUDE_W_mini    2026-12-01 05:00:00
-CRUDE_W_micro   2026-12-01 05:00:00
-CRUDE_W         2026-12-01 05:00:00
-VIX_mini*       2026-12-01 05:00:00
-COPPER-micro    2026-12-01 05:00:00
-COPPER          2026-12-01 05:00:00
-VIX             2026-12-01 05:00:00
-CHF_micro       2026-12-01 05:00:00
-CHF*            2026-12-01 05:00:00
-CHEESE          2026-12-01 05:00:00
-EUR_micro       2026-12-01 05:00:00
-CAD*            2026-12-01 05:00:00
-EUR_mini        2026-12-01 05:00:00
-US-INDUSTRY     2026-12-01 05:00:00
-US-REALESTATE   2026-12-01 05:00:00
-GOLD_micro      2026-12-01 05:00:00
-GOLD-mini       2026-12-01 05:00:00
-GOLD            2026-12-01 05:00:00
-AUD             2026-12-01 05:00:00
-AUD_micro       2026-12-01 05:00:00
-GBP_micro       2026-12-01 05:00:00
-BITCOIN         2026-12-01 05:00:00
-ZAR             2026-12-01 05:00:00
-GBP*            2026-12-01 05:00:00
-GBPEUR          2026-12-01 05:00:00
-YENEUR*         2026-12-01 05:00:00
-GASOILINE       2026-12-01 05:00:00
-US-STAPLES      2026-12-01 05:00:00
-GAS-LAST        2026-12-01 05:00:00
-US-TECH         2026-12-01 05:00:00
-US-UTILS        2026-12-01 05:00:00
-SP500           2026-12-01 05:00:00
-FED             2026-12-01 05:00:00
-GAS_US          2026-12-01 05:00:00
-CAD_micro       2026-12-01 05:00:00
-FANG            2026-12-01 10:00:00
-V2X             2026-12-01 11:00:00
-CAD10*          2026-12-01 13:00:00
-SONIA3          2026-12-01 14:00:00
-VNKI            2026-12-01 14:00:00
-NIKKEI400       2026-12-01 14:00:00
-COTTON2*        2026-12-01 14:00:00
-CRUDE_ICE       2026-12-01 14:00:00
-NIKKEI          2026-12-01 14:00:00
-MUMMY           2026-12-01 14:00:00
-TOPIX           2026-12-01 14:00:00
-GASOILINE_ICE   2026-12-01 14:00:00
-JP-REALESTATE   2026-12-01 14:00:00
-JGB-SGX-mini*   2026-12-01 14:00:00
-GILT            2026-12-01 14:00:00
-IRON            2026-12-01 14:00:00
-CANOLA          2026-12-01 14:00:00
-AEX             2026-12-01 15:00:00
-HANGENT_mini    2026-12-01 15:00:00
-SMI             2026-12-01 15:00:00
-EU-OIL          2026-12-01 15:00:00
-EU-BANKS        2026-12-01 15:00:00
-DX              2026-12-01 15:00:00
-SPI200          2026-12-01 15:00:00
-CNH             2026-12-01 15:00:00
-CHINAA-CON      2026-12-01 15:00:00
-CAD5            2026-12-01 15:00:00
-CAD2            2026-12-01 15:00:00
-CAC             2026-12-01 15:00:00
-BUXL            2026-12-01 15:00:00
-BUND*           2026-12-01 15:00:00
-BTP3            2026-12-01 15:00:00
-BTP             2026-12-01 15:00:00
-BRENT_W         2026-12-01 15:00:00
-BOBL            2026-12-01 15:00:00
-EURO600         2026-12-01 15:00:00
-EUROSTX         2026-12-01 15:00:00
-DAX*            2026-12-01 15:00:00
-FTSECHINAA*     2026-12-01 15:00:00
-SHATZ           2026-12-01 15:00:00
-SGX             2026-12-01 15:00:00
-FTSE100         2026-12-01 15:00:00
-OAT             2026-12-01 15:00:00
-MSCISING        2026-12-01 15:00:00
-MSCIEAFA        2026-12-01 15:00:00
-JGB             2026-12-01 15:00:00
-RUBBER*         2026-12-01 15:00:00
-HANG_mini       2026-12-01 15:00:00
-HANGTECH*       2026-12-01 15:00:00
-HANGENT         2026-12-01 15:00:00
-HANG            2026-12-01 15:00:00
-GASOIL          2026-12-01 15:00:00
-FTSETAIWAN*     2026-12-01 15:00:00
-HEATOIL-ICE     2026-12-01 15:00:00
-CADUSD          2026-12-01 23:00:00
-CNHUSD          2026-12-01 23:00:00
-AUDUSD          2026-12-01 23:00:00
-CHFUSD          2026-12-01 23:00:00
-SGDUSD          2026-12-01 23:00:00
-JPYUSD          2026-12-01 23:00:00
-HKDUSD          2026-12-01 23:00:00
-SEKUSD          2026-12-01 23:00:00
-MXPUSD          2026-12-01 23:00:00
-GBPUSD          2026-12-01 23:00:00
-EURUSD          2026-12-01 23:00:00
-KRWUSD          2026-12-01 23:00:00
+VNKI            2026-12-04 23:00:00
+SUGAR16         2026-12-05 23:00:00
+CH10            2026-12-07 23:00:00
+BONO            2026-12-08 01:00:00
+BUND            2026-12-08 15:00:00
+PALLAD          2026-12-08 23:00:00
+EU-RETAIL       2026-12-08 23:00:00
+EU-REALESTATE   2026-12-08 23:00:00
+EU-MID          2026-12-08 23:00:00
+EU-MEDIA        2026-12-08 23:00:00
+EU-HOUSE        2026-12-08 23:00:00
+EU-FOOD         2026-12-08 23:00:00
+EU-DJ-TELECOM   2026-12-08 23:00:00
+EU-TECH         2026-12-08 23:00:00
+EU-DJ-TECH      2026-12-08 23:00:00
+EU-DJ-OIL       2026-12-08 23:00:00
+EU-CONSTRUCTION 2026-12-08 23:00:00
+SGD_mini        2026-12-08 23:00:00
+EU-CHEM         2026-12-08 23:00:00
+EU-BASIC        2026-12-08 23:00:00
+EU-DJ-UTIL      2026-12-08 23:00:00
+EU-TRAVEL       2026-12-08 23:00:00
+EURAUD          2026-12-08 23:00:00
+OMX             2026-12-08 23:00:00
+MSCIWORLD       2026-12-08 23:00:00
+MSCIEMASIA      2026-12-08 23:00:00
+PLN             2026-12-08 23:00:00
+IRS             2026-12-08 23:00:00
+HOUSE-US        2026-12-08 23:00:00
+GILT            2026-12-08 23:00:00
+EUA             2026-12-08 23:00:00
+GICS            2026-12-08 23:00:00
+GAS-PEN         2026-12-08 23:00:00
+FTSE250         2026-12-08 23:00:00
+SWISSLEAD       2026-12-08 23:00:00
+DJSTX-SMALL     2026-12-08 23:00:00
+EUROSTX-SMALL   2026-12-08 23:00:00
+EUROSTX-LARGE   2026-12-08 23:00:00
+GASOILINE_micro 2026-12-08 23:00:00
+CZK             2026-12-08 23:00:00
+SMI-MID         2026-12-08 23:00:00
+ALUMINIUM       2026-12-08 23:00:00
+BOVESPA         2026-12-08 23:00:00
+WHEY            2026-12-08 23:00:00
+CHFJPY          2026-12-08 23:00:00
+AUDJPY          2026-12-08 23:00:00
+CAD10*          2026-12-08 23:00:00
+COCOA_LDN       2026-12-08 23:00:00
+CNH-onshore     2026-12-08 23:00:00
+COAL            2026-12-08 23:00:00
+COAL-GEORDIE    2026-12-08 23:00:00
+EU-AUTO*        2026-12-09 01:00:00
+SUGAR_WHITE*    2026-12-09 01:00:00
+ROBUSTA*        2026-12-09 01:00:00
+WHEAT_ICE       2026-12-09 01:00:00
+EU-HEALTH       2026-12-09 01:00:00
+SARONA          2026-12-09 01:00:00
+INR             2026-12-09 01:00:00
+EU-OIL          2026-12-09 01:00:00
+EU-UTILS        2026-12-09 02:00:00
+COFFEE          2026-12-09 02:00:00
+OJ              2026-12-09 02:00:00
+KRWUSD          2026-12-09 02:00:00
+COCOA           2026-12-09 02:00:00
+MILLWHEAT       2026-12-09 03:00:00
+SOYBEAN_mini    2026-12-09 03:00:00
+GBPJPY          2026-12-09 03:00:00
+MILKDRY         2026-12-09 03:00:00
+WHEAT_mini      2026-12-09 03:00:00
+GAS-LAST        2026-12-09 03:00:00
+LIVECOW         2026-12-09 03:00:00
+LEANHOG*        2026-12-09 03:00:00
+HIGHYIELD       2026-12-09 03:00:00
+FEEDCOW         2026-12-09 03:00:00
+SOYBEAN         2026-12-09 03:00:00
+SOYOIL          2026-12-09 03:00:00
+WHEAT*          2026-12-09 03:00:00
+SOYMEAL*        2026-12-09 03:00:00
+CORN*           2026-12-09 03:00:00
+EURCAD          2026-12-09 03:00:00
+OATIES          2026-12-09 03:00:00
+RICE            2026-12-09 03:00:00
+BBCOMM          2026-12-09 03:00:00
+CORN_mini       2026-12-09 03:00:00
+REDWHEAT*       2026-12-09 03:00:00
+BUTTER          2026-12-09 04:00:00
+US-UTILS        2026-12-09 04:00:00
+US-TECH         2026-12-09 04:00:00
+US-STAPLES      2026-12-09 04:00:00
+US-PROPERTY     2026-12-09 04:00:00
+US-MATERIAL     2026-12-09 04:00:00
+IBEX            2026-12-09 04:00:00
+IG              2026-12-09 04:00:00
+V2X             2026-12-09 04:00:00
+JPY_mini        2026-12-09 04:00:00
+MILKWET         2026-12-09 04:00:00
+US-DISCRETE     2026-12-09 04:00:00
+US-ENERGY       2026-12-09 04:00:00
+EU-DIV30        2026-12-09 04:00:00
+EU-INSURE       2026-12-09 04:00:00
+NOK             2026-12-09 04:00:00
+FANG*           2026-12-09 04:00:00
+R1000           2026-12-09 04:00:00
+GAS_US_mini     2026-12-09 04:00:00
+US-HEALTH       2026-12-09 05:00:00
+JPY             2026-12-09 05:00:00
+NZD*            2026-12-09 05:00:00
+SILVER*         2026-12-09 05:00:00
+AUD_micro       2026-12-09 05:00:00
+SOFR            2026-12-09 05:00:00
+AUD             2026-12-09 05:00:00
+PLAT*           2026-12-09 05:00:00
+ZAR             2026-12-09 05:00:00
+SEK             2026-12-09 05:00:00
+NASDAQ_micro    2026-12-09 05:00:00
+NASDAQ          2026-12-09 05:00:00
+RUSSELL_mini    2026-12-09 05:00:00
+LUMBER-new      2026-12-09 05:00:00
+MILK            2026-12-09 05:00:00
+MXP*            2026-12-09 05:00:00
+RUSSELL*        2026-12-09 05:00:00
+US-FINANCE      2026-12-09 05:00:00
+BRE             2026-12-09 05:00:00
+BITCOIN         2026-12-09 05:00:00
+CRUDE_W_micro*  2026-12-09 05:00:00
+GOLD            2026-12-09 05:00:00
+YENEUR*         2026-12-09 05:00:00
+US3             2026-12-09 05:00:00
+EURCHF          2026-12-09 05:00:00
+CHEESE          2026-12-09 05:00:00
+EUR             2026-12-09 05:00:00
+CHF*            2026-12-09 05:00:00
+CHF_micro       2026-12-09 05:00:00
+VIX_mini*       2026-12-09 05:00:00
+VIX             2026-12-09 05:00:00
+COPPER          2026-12-09 05:00:00
+COPPER-micro*   2026-12-09 05:00:00
+COPPER-mini     2026-12-09 05:00:00
+US30            2026-12-09 05:00:00
+ETHEREUM        2026-12-09 05:00:00
+US5             2026-12-09 05:00:00
+DOW_mini        2026-12-09 05:00:00
+DOW             2026-12-09 05:00:00
+SP500_micro*    2026-12-09 05:00:00
+SP500           2026-12-09 05:00:00
+CRUDE_W_mini    2026-12-09 05:00:00
+US20*           2026-12-09 05:00:00
+US-INDUSTRY     2026-12-09 05:00:00
+CAD_micro       2026-12-09 05:00:00
+GBP*            2026-12-09 05:00:00
+SP400           2026-12-09 05:00:00
+HEATOIL         2026-12-09 05:00:00
+US-REALESTATE   2026-12-09 05:00:00
+GOLD_micro*     2026-12-09 05:00:00
+GOLD-mini       2026-12-09 05:00:00
+CRUDE_W         2026-12-09 05:00:00
+GBP_micro       2026-12-09 05:00:00
+GBPEUR          2026-12-09 05:00:00
+GBPCHF          2026-12-09 05:00:00
+EUR_mini        2026-12-09 05:00:00
+GAS_US          2026-12-09 05:00:00
+GASOILINE       2026-12-09 05:00:00
+US10            2026-12-09 05:00:00
+CAD             2026-12-09 05:00:00
+US10U*          2026-12-09 05:00:00
+STEEL           2026-12-09 05:00:00
+US2             2026-12-09 05:00:00
+FED             2026-12-09 05:00:00
+EUR_micro       2026-12-09 05:00:00
+GASOILINE_ICE   2026-12-09 13:00:00
+SONIA3          2026-12-09 14:00:00
+FTSECHINAA*     2026-12-09 14:00:00
+NIKKEI400       2026-12-09 14:00:00
+NIKKEI          2026-12-09 14:00:00
+MUMMY           2026-12-09 14:00:00
+JP-REALESTATE   2026-12-09 14:00:00
+JGB-SGX-mini*   2026-12-09 14:00:00
+IRON            2026-12-09 14:00:00
+CRUDE_ICE       2026-12-09 14:00:00
+COTTON2         2026-12-09 14:00:00
+CANOLA          2026-12-09 14:00:00
+TOPIX           2026-12-09 14:00:00
+AEX             2026-12-09 15:00:00
+HANGENT_mini    2026-12-09 15:00:00
+SMI             2026-12-09 15:00:00
+BOBL            2026-12-09 15:00:00
+BRENT_W         2026-12-09 15:00:00
+BTP             2026-12-09 15:00:00
+BTP3            2026-12-09 15:00:00
+BUXL            2026-12-09 15:00:00
+CAC*            2026-12-09 15:00:00
+CAD2            2026-12-09 15:00:00
+CAD5            2026-12-09 15:00:00
+CHINAA-CON*     2026-12-09 15:00:00
+CNH             2026-12-09 15:00:00
+SPI200          2026-12-09 15:00:00
+DX              2026-12-09 15:00:00
+EU-BANKS        2026-12-09 15:00:00
+EURO600         2026-12-09 15:00:00
+EUROSTX         2026-12-09 15:00:00
+DAX             2026-12-09 15:00:00
+FTSETAIWAN      2026-12-09 15:00:00
+SHATZ           2026-12-09 15:00:00
+FTSE100         2026-12-09 15:00:00
+RUBBER*         2026-12-09 15:00:00
+OAT             2026-12-09 15:00:00
+MSCISING*       2026-12-09 15:00:00
+MSCIEAFA        2026-12-09 15:00:00
+JGB             2026-12-09 15:00:00
+SGX             2026-12-09 15:00:00
+HANG_mini       2026-12-09 15:00:00
+HANGTECH        2026-12-09 15:00:00
+HANGENT         2026-12-09 15:00:00
+HANG            2026-12-09 15:00:00
+GASOIL          2026-12-09 15:00:00
+HEATOIL-ICE     2026-12-09 15:00:00
+CADUSD          2026-12-09 23:00:00
+CNHUSD          2026-12-09 23:00:00
+AUDUSD          2026-12-09 23:00:00
+CHFUSD          2026-12-09 23:00:00
+SGDUSD          2026-12-09 23:00:00
+JPYUSD          2026-12-09 23:00:00
+HKDUSD          2026-12-09 23:00:00
+SEKUSD          2026-12-09 23:00:00
+MXPUSD          2026-12-09 23:00:00
+GBPUSD          2026-12-09 23:00:00
+EURUSD          2026-12-09 23:00:00
+KRWUSD          2026-12-09 23:00:00
 
 
 ========================================================
@@ -286,251 +373,1110 @@ KRWUSD          2026-12-01 23:00:00
 ========================================================
 
                                              last_update
-jensen_system/CANOLA          2026-12-01 19:46:47.153432
-jensen_system/US-HEALTH       2026-12-01 19:46:47.153522
-jensen_system/BUND            2026-12-01 19:46:47.153602
-jensen_system/MSCIEMASIA      2026-12-01 19:46:47.153680
-jensen_system/EUROSTX         2026-12-01 19:46:47.153760
-jensen_system/US10            2026-12-01 19:46:47.153840
-jensen_system/US3             2026-12-01 19:46:47.153916
-jensen_system/CAD5            2026-12-01 19:46:47.153992
-jensen_system/BOVESPA         2026-12-01 19:46:47.154068
-jensen_system/RUSSELL         2026-12-01 19:46:47.154144
-jensen_system/TIN_LME         2026-12-01 19:46:47.154219
-jensen_system/IBEX            2026-12-01 19:46:47.154296
-jensen_system/EURCHF          2026-12-01 19:46:47.154373
-jensen_system/NIKKEI          2026-12-01 19:46:47.154450
-jensen_system/BONO            2026-12-01 19:46:47.154529
-jensen_system/US-FINANCE      2026-12-01 19:46:47.154605
-jensen_system/SMI-MID         2026-12-01 19:46:47.154681
-jensen_system/COTTON2         2026-12-01 19:46:47.154763
-jensen_system/CRUDE_W_micro   2026-12-01 19:46:47.154839
-jensen_system/EU-OIL          2026-12-01 19:46:47.154914
-jensen_system/CORN            2026-12-01 19:46:47.154989
-jensen_system/WHEY            2026-12-01 19:46:47.155064
-jensen_system/ZINC_LME        2026-12-01 19:46:47.155139
-jensen_system/HANGTECH        2026-12-01 19:46:47.155214
-jensen_system/ROBUSTA         2026-12-01 19:46:47.155289
-jensen_system/US-INDUSTRY     2026-12-01 19:46:47.155364
-jensen_system/TOPIX           2026-12-01 19:46:47.155438
-jensen_system/CAD10           2026-12-01 19:46:47.155512
-jensen_system/US2             2026-12-01 19:46:47.155587
-jensen_system/OATIES          2026-12-01 19:46:47.155662
-jensen_system/EUA             2026-12-01 19:46:47.155737
-jensen_system/GBPCHF          2026-12-01 19:46:47.155818
-jensen_system/CNH             2026-12-01 19:46:47.155894
-jensen_system/ZAR             2026-12-01 19:46:47.155970
-jensen_system/BOBL            2026-12-01 19:46:47.156045
-jensen_system/LEANHOG         2026-12-01 19:46:47.156121
-jensen_system/NOK             2026-12-01 19:46:47.156196
-jensen_system/MILKDRY         2026-12-01 19:46:47.156272
-jensen_system/US30            2026-12-01 19:46:47.156347
-jensen_system/SARONA          2026-12-01 19:46:47.156423
-jensen_system/IRON            2026-12-01 19:46:47.156498
-jensen_system/BITCOIN         2026-12-01 19:46:47.156577
-jensen_system/GAS_US          2026-12-01 19:46:47.156653
-jensen_system/FTSE100         2026-12-01 19:46:47.156729
-jensen_system/RUBBER          2026-12-01 19:46:47.156806
-jensen_system/SEK             2026-12-01 19:46:47.156885
-jensen_system/EU-CONSTRUCTION 2026-12-01 19:46:47.156961
-jensen_system/SMI             2026-12-01 19:46:47.157037
-jensen_system/SONIA3          2026-12-01 19:46:47.157113
-jensen_system/US-TECH         2026-12-01 19:46:47.157188
-jensen_system/YENEUR          2026-12-01 19:46:47.157265
-jensen_system/PLAT            2026-12-01 19:46:47.157340
-jensen_system/DAX             2026-12-01 19:46:47.157416
-jensen_system/EUROSTX-LARGE   2026-12-01 19:46:47.157492
-jensen_system/COFFEE          2026-12-01 19:46:47.157568
-jensen_system/EU-AUTO         2026-12-01 19:46:47.157643
-jensen_system/SILVER          2026-12-01 19:46:47.157720
-jensen_system/FEEDCOW         2026-12-01 19:46:47.157798
-jensen_system/COPPER-micro    2026-12-01 19:46:47.157877
-jensen_system/US5             2026-12-01 19:46:47.157954
-jensen_system/EU-HOUSE        2026-12-01 19:46:47.158032
-jensen_system/EU-DJ-OIL       2026-12-01 19:46:47.158108
-jensen_system/NIKKEI400       2026-12-01 19:46:47.158184
-jensen_system/EU-MEDIA        2026-12-01 19:46:47.158260
-jensen_system/US-UTILS        2026-12-01 19:46:47.158336
-jensen_system/CAD             2026-12-01 19:46:47.158413
-jensen_system/EU-FOOD         2026-12-01 19:46:47.158490
-jensen_system/CHFJPY          2026-12-01 19:46:47.158566
-jensen_system/US-STAPLES      2026-12-01 19:46:47.158644
-jensen_system/US10U           2026-12-01 19:46:47.158720
-jensen_system/EU-DIV30        2026-12-01 19:46:47.158798
-jensen_system/BUXL            2026-12-01 19:46:47.158874
-jensen_system/ETHEREUM        2026-12-01 19:46:47.158949
-jensen_system/GOLD_micro      2026-12-01 19:46:47.159025
-jensen_system/SWISSLEAD       2026-12-01 19:46:47.159100
-jensen_system/FTSETAIWAN      2026-12-01 19:46:47.159175
-jensen_system/CH10            2026-12-01 19:46:47.159251
-jensen_system/LEAD_LME        2026-12-01 19:46:47.159326
-jensen_system/US-MATERIAL     2026-12-01 19:46:47.159401
-jensen_system/CHEESE          2026-12-01 19:46:47.159476
-jensen_system/FTSE250         2026-12-01 19:46:47.159551
-jensen_system/EURCAD          2026-12-01 19:46:47.159626
-jensen_system/MILK            2026-12-01 19:46:47.159703
-jensen_system/VIX_mini        2026-12-01 19:46:47.159782
-jensen_system/AEX             2026-12-01 19:46:47.159857
-jensen_system/GBP             2026-12-01 19:46:47.159932
-jensen_system/EU-REALESTATE   2026-12-01 19:46:47.160007
-jensen_system/HIGHYIELD       2026-12-01 19:46:47.160083
-jensen_system/DOW             2026-12-01 19:46:47.160157
-jensen_system/EU-DJ-TECH      2026-12-01 19:46:47.160232
-jensen_system/NZD             2026-12-01 19:46:47.160307
-jensen_system/LUMBER-new      2026-12-01 19:46:47.160383
-jensen_system/EU-BASIC        2026-12-01 19:46:47.160458
-jensen_system/R1000           2026-12-01 19:46:47.160534
-jensen_system/EURAUD          2026-12-01 19:46:47.160610
-jensen_system/GBPJPY          2026-12-01 19:46:47.160685
-jensen_system/MILKWET         2026-12-01 19:46:47.160764
-jensen_system/EU-INSURE       2026-12-01 19:46:47.160840
-jensen_system/SOFR            2026-12-01 19:46:47.160915
-jensen_system/IRS             2026-12-01 19:46:47.160989
-jensen_system/BTP3            2026-12-01 19:46:47.161064
-jensen_system/AUDJPY          2026-12-01 19:46:47.161140
-jensen_system/PLN             2026-12-01 19:46:47.161216
-jensen_system/PALLAD          2026-12-01 19:46:47.161292
-jensen_system/EUROSTX-SMALL   2026-12-01 19:46:47.161368
-jensen_system/INR             2026-12-01 19:46:47.161443
-jensen_system/CAD2            2026-12-01 19:46:47.161519
-jensen_system/US-PROPERTY     2026-12-01 19:46:47.161594
-jensen_system/EU-CHEM         2026-12-01 19:46:47.161668
-jensen_system/SP400           2026-12-01 19:46:47.161745
-jensen_system/GBPEUR          2026-12-01 19:46:47.161824
-jensen_system/NICKEL_LME      2026-12-01 19:46:47.161899
-jensen_system/OMX             2026-12-01 19:46:47.161975
-jensen_system/US20            2026-12-01 19:46:47.162050
-jensen_system/EU-TRAVEL       2026-12-01 19:46:47.162125
-jensen_system/BBCOMM          2026-12-01 19:46:47.162200
-jensen_system/V2X             2026-12-01 19:46:47.162275
-jensen_system/CHF             2026-12-01 19:46:47.162350
-jensen_system/JP-REALESTATE   2026-12-01 19:46:47.162425
-jensen_system/STEEL           2026-12-01 19:46:47.162501
-jensen_system/OAT             2026-12-01 19:46:47.162577
-jensen_system/EU-RETAIL       2026-12-01 19:46:47.162651
-jensen_system/REDWHEAT        2026-12-01 19:46:47.162726
-jensen_system/FED             2026-12-01 19:46:47.162802
-jensen_system/EU-DJ-UTIL      2026-12-01 19:46:47.162881
-jensen_system/WHEAT           2026-12-01 19:46:47.162956
-jensen_system/CAC             2026-12-01 19:46:47.163031
-jensen_system/SPI200          2026-12-01 19:46:47.163106
-jensen_system/JGB             2026-12-01 19:46:47.163182
-jensen_system/VNKI            2026-12-01 19:46:47.163259
-jensen_system/EU-DJ-TELECOM   2026-12-01 19:46:47.163335
-jensen_system/BRE             2026-12-01 19:46:47.163411
-jensen_system/US-REALESTATE   2026-12-01 19:46:47.163487
-jensen_system/BRENT_W         2026-12-01 19:46:47.163563
-jensen_system/GICS            2026-12-01 19:46:47.163638
-jensen_system/BTP             2026-12-01 19:46:47.163713
-jensen_system/EURO600         2026-12-01 19:46:47.163790
-jensen_system/RICE            2026-12-01 19:46:47.163865
-jensen_system/SGX             2026-12-01 19:46:47.163943
-jensen_system/SOYOIL          2026-12-01 19:46:47.164017
-jensen_system/CHINAA-CON      2026-12-01 19:46:47.164093
-jensen_system/SP500_micro     2026-12-01 19:46:47.164168
-jensen_system/MXP             2026-12-01 19:46:47.164242
-jensen_system/LIVECOW         2026-12-01 19:46:47.164317
-jensen_system/DJSTX-SMALL     2026-12-01 19:46:47.164392
-jensen_system/MUMMY           2026-12-01 19:46:47.164467
-jensen_system/EU-UTILS        2026-12-01 19:46:47.164544
-jensen_system/SOYBEAN_mini    2026-12-01 19:46:47.164620
-jensen_system/US-DISCRETE     2026-12-01 19:46:47.164696
-jensen_system/SHATZ           2026-12-01 19:46:47.164775
-jensen_system/DX              2026-12-01 19:46:47.164852
-jensen_system/AUD_micro       2026-12-01 19:46:47.164927
-jensen_system/FANG            2026-12-01 19:46:47.165005
-jensen_system/MSCISING        2026-12-01 19:46:47.165080
-jensen_system/GILT            2026-12-01 19:46:47.165155
-jensen_system/FTSECHINAA      2026-12-01 19:46:47.165229
-jensen_system/IG              2026-12-01 19:46:47.165304
-jensen_system/JGB-SGX-mini    2026-12-01 19:46:47.165379
-jensen_system/JPY             2026-12-01 19:46:47.165453
-jensen_system/SOYMEAL         2026-12-01 19:46:47.165528
-jensen_system/EU-HEALTH       2026-12-01 19:46:47.165604
-jensen_system/CZK             2026-12-01 19:46:47.165678
-jensen_system/SGD_mini        2026-12-01 19:46:47.165755
-jensen_system/SUGAR_WHITE     2026-12-01 19:46:47.165831
-jensen_system/MILLWHEAT       2026-12-01 19:46:47.165907
-jensen_system/EUR_micro       2026-12-01 19:46:47.165983
-jensen_system/CNH-onshore     2026-12-01 19:46:47.166061
-jensen_system/US-ENERGY       2026-12-01 19:46:47.166137
-jensen_system/EU-TECH         2026-12-01 19:46:47.166214
-jensen_system/EU-MID          2026-12-01 19:46:47.166292
-jensen_system/ALUMINIUM_LME   2026-12-01 19:46:47.166369
+jensen_system/US-STAPLES      2026-12-09 19:46:47.698017
+jensen_system/DOW             2026-12-09 19:46:47.698108
+jensen_system/US-UTILS        2026-12-09 19:46:47.698190
+jensen_system/TOPIX           2026-12-09 19:46:47.698268
+jensen_system/EU-FOOD         2026-12-09 19:46:47.698345
+jensen_system/CHFJPY          2026-12-09 19:46:47.698422
+jensen_system/US10            2026-12-09 19:46:47.698500
+jensen_system/MXP             2026-12-09 19:46:47.698577
+jensen_system/EURAUD          2026-12-09 19:46:47.698653
+jensen_system/EU-DJ-UTIL      2026-12-09 19:46:47.698729
+jensen_system/EUROSTX-SMALL   2026-12-09 19:46:47.698809
+jensen_system/US30            2026-12-09 19:46:47.698885
+jensen_system/FTSECHINAA      2026-12-09 19:46:47.698965
+jensen_system/EU-CHEM         2026-12-09 19:46:47.699041
+jensen_system/CHF             2026-12-09 19:46:47.699117
+jensen_system/COPPER-micro    2026-12-09 19:46:47.699192
+jensen_system/CORN            2026-12-09 19:46:47.699268
+jensen_system/EUR_micro       2026-12-09 19:46:47.699344
+jensen_system/INR             2026-12-09 19:46:47.699420
+jensen_system/RUBBER          2026-12-09 19:46:47.699496
+jensen_system/CAD10           2026-12-09 19:46:47.699571
+jensen_system/BRENT_W         2026-12-09 19:46:47.699646
+jensen_system/PLN             2026-12-09 19:46:47.699722
+jensen_system/US20            2026-12-09 19:46:47.699798
+jensen_system/MILKWET         2026-12-09 19:46:47.699874
+jensen_system/PLAT            2026-12-09 19:46:47.699949
+jensen_system/CAD5            2026-12-09 19:46:47.700026
+jensen_system/NICKEL_LME      2026-12-09 19:46:47.700114
+jensen_system/AUDJPY          2026-12-09 19:46:47.700189
+jensen_system/US-ENERGY       2026-12-09 19:46:47.700265
+jensen_system/V2X             2026-12-09 19:46:47.700341
+jensen_system/CNH             2026-12-09 19:46:47.700416
+jensen_system/EUROSTX         2026-12-09 19:46:47.700491
+jensen_system/AUD_micro       2026-12-09 19:46:47.700567
+jensen_system/JGB-SGX-mini    2026-12-09 19:46:47.700641
+jensen_system/EUA             2026-12-09 19:46:47.700717
+jensen_system/US-MATERIAL     2026-12-09 19:46:47.700794
+jensen_system/SONIA3          2026-12-09 19:46:47.700870
+jensen_system/BITCOIN         2026-12-09 19:46:47.700947
+jensen_system/US-TECH         2026-12-09 19:46:47.701026
+jensen_system/BUND            2026-12-09 19:46:47.701102
+jensen_system/STEEL           2026-12-09 19:46:47.701178
+jensen_system/DAX             2026-12-09 19:46:47.701254
+jensen_system/EU-MEDIA        2026-12-09 19:46:47.701329
+jensen_system/CHEESE          2026-12-09 19:46:47.701405
+jensen_system/DX              2026-12-09 19:46:47.701481
+jensen_system/PALLAD          2026-12-09 19:46:47.701557
+jensen_system/BTP3            2026-12-09 19:46:47.701633
+jensen_system/EU-OIL          2026-12-09 19:46:47.701709
+jensen_system/VIX_mini        2026-12-09 19:46:47.701786
+jensen_system/EUROSTX-LARGE   2026-12-09 19:46:47.701862
+jensen_system/TIN_LME         2026-12-09 19:46:47.701938
+jensen_system/FED             2026-12-09 19:46:47.702013
+jensen_system/BOVESPA         2026-12-09 19:46:47.702092
+jensen_system/NOK             2026-12-09 19:46:47.702168
+jensen_system/US-FINANCE      2026-12-09 19:46:47.702244
+jensen_system/SHATZ           2026-12-09 19:46:47.702320
+jensen_system/ROBUSTA         2026-12-09 19:46:47.702394
+jensen_system/OAT             2026-12-09 19:46:47.702470
+jensen_system/REDWHEAT        2026-12-09 19:46:47.702546
+jensen_system/IRS             2026-12-09 19:46:47.702621
+jensen_system/MILKDRY         2026-12-09 19:46:47.702695
+jensen_system/BOBL            2026-12-09 19:46:47.702772
+jensen_system/EU-DJ-TELECOM   2026-12-09 19:46:47.702847
+jensen_system/GOLD_micro      2026-12-09 19:46:47.702922
+jensen_system/BBCOMM          2026-12-09 19:46:47.702997
+jensen_system/R1000           2026-12-09 19:46:47.703073
+jensen_system/MSCIEMASIA      2026-12-09 19:46:47.703153
+jensen_system/GILT            2026-12-09 19:46:47.703228
+jensen_system/EU-MID          2026-12-09 19:46:47.703304
+jensen_system/SOYOIL          2026-12-09 19:46:47.703379
+jensen_system/FEEDCOW         2026-12-09 19:46:47.703459
+jensen_system/RICE            2026-12-09 19:46:47.703534
+jensen_system/SP400           2026-12-09 19:46:47.703609
+jensen_system/FTSE100         2026-12-09 19:46:47.703684
+jensen_system/SGX             2026-12-09 19:46:47.703760
+jensen_system/IRON            2026-12-09 19:46:47.703836
+jensen_system/CNH-onshore     2026-12-09 19:46:47.703912
+jensen_system/EU-TECH         2026-12-09 19:46:47.703988
+jensen_system/CH10            2026-12-09 19:46:47.704063
+jensen_system/ZAR             2026-12-09 19:46:47.704138
+jensen_system/WHEY            2026-12-09 19:46:47.704217
+jensen_system/SOFR            2026-12-09 19:46:47.704292
+jensen_system/AEX             2026-12-09 19:46:47.704367
+jensen_system/EU-INSURE       2026-12-09 19:46:47.704442
+jensen_system/CAC             2026-12-09 19:46:47.704518
+jensen_system/LEAD_LME        2026-12-09 19:46:47.704593
+jensen_system/OATIES          2026-12-09 19:46:47.704669
+jensen_system/COTTON2         2026-12-09 19:46:47.704745
+jensen_system/NIKKEI          2026-12-09 19:46:47.704820
+jensen_system/US-REALESTATE   2026-12-09 19:46:47.704896
+jensen_system/BTP             2026-12-09 19:46:47.704971
+jensen_system/ZINC_LME        2026-12-09 19:46:47.705047
+jensen_system/JPY             2026-12-09 19:46:47.705122
+jensen_system/CAD2            2026-12-09 19:46:47.705198
+jensen_system/MILK            2026-12-09 19:46:47.705276
+jensen_system/IBEX            2026-12-09 19:46:47.705352
+jensen_system/COFFEE          2026-12-09 19:46:47.705427
+jensen_system/US3             2026-12-09 19:46:47.705502
+jensen_system/SEK             2026-12-09 19:46:47.705577
+jensen_system/EU-DJ-TECH      2026-12-09 19:46:47.705652
+jensen_system/SMI-MID         2026-12-09 19:46:47.705728
+jensen_system/US-PROPERTY     2026-12-09 19:46:47.705806
+jensen_system/GBPJPY          2026-12-09 19:46:47.705881
+jensen_system/DJSTX-SMALL     2026-12-09 19:46:47.705958
+jensen_system/LUMBER-new      2026-12-09 19:46:47.706033
+jensen_system/SOYBEAN_mini    2026-12-09 19:46:47.706108
+jensen_system/BRE             2026-12-09 19:46:47.706183
+jensen_system/IG              2026-12-09 19:46:47.706259
+jensen_system/SPI200          2026-12-09 19:46:47.706337
+jensen_system/US-DISCRETE     2026-12-09 19:46:47.706412
+jensen_system/HIGHYIELD       2026-12-09 19:46:47.706487
+jensen_system/NZD             2026-12-09 19:46:47.706563
+jensen_system/FTSE250         2026-12-09 19:46:47.706637
+jensen_system/EU-RETAIL       2026-12-09 19:46:47.706713
+jensen_system/SP500_micro     2026-12-09 19:46:47.706789
+jensen_system/VNKI            2026-12-09 19:46:47.706864
+jensen_system/GBPEUR          2026-12-09 19:46:47.706939
+jensen_system/ETHEREUM        2026-12-09 19:46:47.707014
+jensen_system/CRUDE_W_micro   2026-12-09 19:46:47.707089
+jensen_system/EURCAD          2026-12-09 19:46:47.707164
+jensen_system/EU-DJ-OIL       2026-12-09 19:46:47.707238
+jensen_system/EU-CONSTRUCTION 2026-12-09 19:46:47.707313
+jensen_system/US-INDUSTRY     2026-12-09 19:46:47.707392
+jensen_system/FANG            2026-12-09 19:46:47.707466
+jensen_system/LIVECOW         2026-12-09 19:46:47.707541
+jensen_system/SUGAR_WHITE     2026-12-09 19:46:47.707616
+jensen_system/JGB             2026-12-09 19:46:47.707691
+jensen_system/SWISSLEAD       2026-12-09 19:46:47.707768
+jensen_system/ALUMINIUM_LME   2026-12-09 19:46:47.707843
+jensen_system/US10U           2026-12-09 19:46:47.707919
+jensen_system/EU-REALESTATE   2026-12-09 19:46:47.707995
+jensen_system/JP-REALESTATE   2026-12-09 19:46:47.708072
+jensen_system/MUMMY           2026-12-09 19:46:47.708147
+jensen_system/EU-HOUSE        2026-12-09 19:46:47.708224
+jensen_system/EU-AUTO         2026-12-09 19:46:47.708299
+jensen_system/YENEUR          2026-12-09 19:46:47.708376
+jensen_system/LEANHOG         2026-12-09 19:46:47.708454
+jensen_system/MILLWHEAT       2026-12-09 19:46:47.708531
+jensen_system/CHINAA-CON      2026-12-09 19:46:47.708607
+jensen_system/CAD             2026-12-09 19:46:47.708682
+jensen_system/BONO            2026-12-09 19:46:47.708759
+jensen_system/FTSETAIWAN      2026-12-09 19:46:47.708834
+jensen_system/EU-TRAVEL       2026-12-09 19:46:47.708909
+jensen_system/US2             2026-12-09 19:46:47.708983
+jensen_system/WHEAT           2026-12-09 19:46:47.709058
+jensen_system/EURCHF          2026-12-09 19:46:47.709133
+jensen_system/GBPCHF          2026-12-09 19:46:47.709209
+jensen_system/SARONA          2026-12-09 19:46:47.709284
+jensen_system/RUSSELL         2026-12-09 19:46:47.709358
+jensen_system/EU-HEALTH       2026-12-09 19:46:47.709437
+jensen_system/EURO600         2026-12-09 19:46:47.709514
+jensen_system/GICS            2026-12-09 19:46:47.709589
+jensen_system/SGD_mini        2026-12-09 19:46:47.709664
+jensen_system/NIKKEI400       2026-12-09 19:46:47.709739
+jensen_system/HANGTECH        2026-12-09 19:46:47.709817
+jensen_system/CZK             2026-12-09 19:46:47.709892
+jensen_system/BUXL            2026-12-09 19:46:47.709968
+jensen_system/US-HEALTH       2026-12-09 19:46:47.710043
+jensen_system/OMX             2026-12-09 19:46:47.710118
+jensen_system/SOYMEAL         2026-12-09 19:46:47.710193
+jensen_system/GBP             2026-12-09 19:46:47.710268
+jensen_system/GAS_US          2026-12-09 19:46:47.710344
+jensen_system/CANOLA          2026-12-09 19:46:47.710420
+jensen_system/US5             2026-12-09 19:46:47.710499
+jensen_system/EU-DIV30        2026-12-09 19:46:47.710575
+jensen_system/EU-BASIC        2026-12-09 19:46:47.710650
+jensen_system/SMI             2026-12-09 19:46:47.710734
+jensen_system/SILVER          2026-12-09 19:46:47.710811
+jensen_system/MSCISING        2026-12-09 19:46:47.710886
+jensen_system/EU-UTILS        2026-12-09 19:46:47.710962
 
 
-======================
-Status of trade limits
-======================
+====================================================================================================================
+                                               Status of trade limits                                               
+====================================================================================================================
 
-Empty DataFrame
-Columns: [period_days, trade_limit, trades_since_last_reset, trade_capacity_remaining, time_since_last_reset]
-Index: []
+                  period_days  trade_limit  trades_since_last_reset  trade_capacity_remaining  time_since_last_reset
+ GOLD_micro                14            5                      3.0                       2.0 7 days 05:50:47.725541
+ CAC                       14            4                      2.0                       2.0 7 days 05:51:14.308335
+ EU-BASIC                  14            4                      2.0                       2.0 7 days 05:51:01.779422
+ YENEUR                    14            4                      1.0                       3.0 7 days 05:50:16.980779
+ SILVER                    14            4                      1.0                       3.0 7 days 05:50:30.580676
+ FANG                      30            4                      1.0                       3.0 7 days 05:47:45.097987
+ FTSETAIWAN                30            4                      1.0                       3.0 7 days 05:47:43.186001
+ FTSETAIWAN                14            4                      1.0                       3.0 7 days 05:50:53.306503
+ FTSE250                   14            4                      1.0                       3.0 7 days 05:50:53.688498
+ FANG                      14            4                      1.0                       3.0 7 days 05:50:55.155490
+ SILVER                    30            4                      1.0                       3.0 7 days 05:47:20.401178
+ BUXL                      14            5                      2.0                       3.0 7 days 05:51:14.596333
+ CHINAA-CON                14            4                      1.0                       3.0 7 days 05:51:10.380361
+ COPPER                    14            4                      0.0                       4.0 7 days 05:51:08.044379
+ OMX                       14            4                      0.0                       4.0 7 days 05:50:35.389641
+ OJ                        14            4                      0.0                       4.0 7 days 05:50:35.662639
+ OATIES                    14            4                      0.0                       4.0 7 days 05:50:36.090636
+ NOK                       14            4                      0.0                       4.0 7 days 05:50:37.034630
+ NIKKEI                    14            4                      0.0                       4.0 7 days 05:50:37.552626
+ NICKEL_LME                14            4                      0.0                       4.0 7 days 05:50:37.808623
+ NASDAQ_micro              14            4                      0.0                       4.0 7 days 05:50:37.965621
+ NASDAQ                    14            4                      0.0                       4.0 7 days 05:50:38.301619
+ MSCIWORLD                 14            4                      0.0                       4.0 7 days 05:50:39.121612
+ MSCIEMASIA                14            4                      0.0                       4.0 7 days 05:50:39.580608
+ MSCIEAFA                  14            4                      0.0                       4.0 7 days 05:50:39.759606
+ MILKWET                   14            4                      0.0                       4.0 7 days 05:50:40.330601
+ MILKDRY                   14            4                      0.0                       4.0 7 days 05:50:40.629599
+ MILK                      14            4                      0.0                       4.0 7 days 05:50:40.902597
+ LIVECOW                   14            4                      0.0                       4.0 7 days 05:50:41.438592
+ KRWUSD                    14            4                      0.0                       4.0 7 days 05:50:42.487585
+ JPY_mini                  14            4                      0.0                       4.0 7 days 05:50:42.655582
+ JP-REALESTATE             14            4                      0.0                       4.0 7 days 05:50:43.421577
+ JGB                       14            4                      0.0                       4.0 7 days 05:50:43.905573
+ IRS                       14            4                      0.0                       4.0 7 days 05:50:44.175571
+ INR                       14            4                      0.0                       4.0 7 days 05:50:44.704567
+ IG                        14            4                      0.0                       4.0 7 days 05:50:44.898565
+ PALLAD                    14            4                      0.0                       4.0 7 days 05:50:34.990643
+ PLAT                      14            4                      0.0                       4.0 7 days 05:50:34.554645
+ PLN                       14            4                      0.0                       4.0 7 days 05:50:34.272647
+ R1000                     14            4                      0.0                       4.0 7 days 05:50:34.051649
+ US-STAPLES                14            4                      0.0                       4.0 7 days 05:50:22.399735
+ US-PROPERTY               14            4                      0.0                       4.0 7 days 05:50:22.843731
+ US-MATERIAL               14            4                      0.0                       4.0 7 days 05:50:23.065729
+ US-INDUSTRY               14            4                      0.0                       4.0 7 days 05:50:23.309727
+ CH10                      14            4                      0.0                       4.0 7 days 05:51:11.911351
+ US-HEALTH                 14            4                      0.0                       4.0 7 days 05:50:23.555725
+ US-FINANCE                14            4                      0.0                       4.0 7 days 05:50:23.837722
+ US-ENERGY                 14            4                      0.0                       4.0 7 days 05:50:24.087720
+ US-DISCRETE               14            4                      0.0                       4.0 7 days 05:50:24.291718
+ TIN_LME                   14            4                      0.0                       4.0 7 days 05:50:24.743714
+ SWISSLEAD                 14            4                      0.0                       4.0 7 days 05:50:24.892712
+ CHFJPY                    14            4                      0.0                       4.0 7 days 05:51:11.037357
+ SUGAR16                   14            4                      0.0                       4.0 7 days 05:50:25.452707
+ SPI200                    14            4                      0.0                       4.0 7 days 05:50:25.993702
+ SP500                     14            4                      0.0                       4.0 7 days 05:50:26.516698
+ SP400                     14            4                      0.0                       4.0 7 days 05:50:26.909696
+ SOYBEAN_mini              14            4                      0.0                       4.0 7 days 05:50:28.184689
+ SMI-MID                   14            4                      0.0                       4.0 7 days 05:50:30.123681
+ SMI                       14            4                      0.0                       4.0 7 days 05:50:30.377678
+ CHEESE                    14            4                      0.0                       4.0 7 days 05:51:11.654353
+ SGD_mini                  14            4                      0.0                       4.0 7 days 05:50:31.588670
+ SEK                       14            4                      0.0                       4.0 7 days 05:50:31.790667
+ RUSSELL_mini              14            4                      0.0                       4.0 7 days 05:50:32.393663
+ RICE                      14            4                      0.0                       4.0 7 days 05:50:33.316654
+ STEEL                     14            4                      0.0                       4.0 7 days 05:50:25.716705
+ IBEX                      14            4                      0.0                       4.0 7 days 05:50:45.075563
+ HOUSE-US                  14            4                      0.0                       4.0 7 days 05:50:45.371561
+ HIGHYIELD                 14            4                      0.0                       4.0 7 days 05:50:45.546558
+ EUA                       14            4                      0.0                       4.0 7 days 05:50:57.677466
+ EU-TRAVEL                 14            4                      0.0                       4.0 7 days 05:50:58.169461
+ EU-TECH                   14            4                      0.0                       4.0 7 days 05:50:58.364459
+ EU-RETAIL                 14            4                      0.0                       4.0 7 days 05:50:58.554457
+ EU-MEDIA                  14            4                      0.0                       4.0 7 days 05:50:59.355449
+ EU-HOUSE                  14            4                      0.0                       4.0 7 days 05:50:59.727444
+ EU-DJ-UTIL                14            4                      0.0                       4.0 7 days 05:51:00.352438
+ EU-DJ-TELECOM             14            4                      0.0                       4.0 7 days 05:51:00.585436
+ EU-DJ-TECH                14            4                      0.0                       4.0 7 days 05:51:00.797433
+ EU-DJ-OIL                 14            4                      0.0                       4.0 7 days 05:51:00.989431
+ EU-CONSTRUCTION           14            4                      0.0                       4.0 7 days 05:51:01.416427
+ EU-CHEM                   14            4                      0.0                       4.0 7 days 05:51:01.619425
+ COCOA                     14            4                      0.0                       4.0 7 days 05:51:08.987372
+ ETHEREUM                  14            4                      0.0                       4.0 7 days 05:51:02.450416
+ COCOA_LDN                 14            4                      0.0                       4.0 7 days 05:51:08.647374
+ DOW_mini                  14            4                      0.0                       4.0 7 days 05:51:02.971411
+ CZK                       14            4                      0.0                       4.0 7 days 05:51:04.004402
+ CRUDE_W_mini              14            4                      0.0                       4.0 7 days 05:51:04.247400
+ CRUDE_W                   14            4                      0.0                       4.0 7 days 05:51:04.973396
+ CRUDE_ICE                 14            4                      0.0                       4.0 7 days 05:51:05.566393
+ CORN_mini                 14            4                      0.0                       4.0 7 days 05:51:06.301389
+ COPPER_LME                14            4                      0.0                       4.0 7 days 05:51:07.275385
+ COPPER-mini               14            4                      0.0                       4.0 7 days 05:51:07.429383
+ EURAUD                    14            4                      0.0                       4.0 7 days 05:50:57.185470
+ EURCAD                    14            4                      0.0                       4.0 7 days 05:50:57.004472
+ EURCHF                    14            4                      0.0                       4.0 7 days 05:50:56.705474
+ EUROSTX                   14            4                      0.0                       4.0 7 days 05:50:56.192479
+ CHF_micro                 14            4                      0.0                       4.0 7 days 05:51:10.576359
+ HEATOIL-ICE               14            4                      0.0                       4.0 7 days 05:50:45.856556
+ HEATOIL                   14            4                      0.0                       4.0 7 days 05:50:46.141554
+ HANG                      14            4                      0.0                       4.0 7 days 05:50:47.376543
+ GOLD-mini                 14            4                      0.0                       4.0 7 days 05:50:48.148539
+ GOLD                      14            4                      0.0                       4.0 7 days 05:50:48.553537
+ GICS                      14            4                      0.0                       4.0 7 days 05:50:49.113533
+ GBPJPY                    14            4                      0.0                       4.0 7 days 05:50:49.781528
+ GBPCHF                    14            4                      0.0                       4.0 7 days 05:50:50.243524
+ GAS_US_mini               14            4                      0.0                       4.0 7 days 05:50:50.797520
+ GAS_US                    14            4                      0.0                       4.0 7 days 05:50:51.144518
+ COFFEE                    14            4                      0.0                       4.0 7 days 05:51:08.393376
+ GASOILINE_micro           14            4                      0.0                       4.0 7 days 05:50:51.479515
+ GASOILINE                 14            4                      0.0                       4.0 7 days 05:50:51.993511
+ GASOIL                    14            4                      0.0                       4.0 7 days 05:50:52.398509
+ GAS-PEN                   14            4                      0.0                       4.0 7 days 05:50:52.794507
+ GAS-LAST                  14            4                      0.0                       4.0 7 days 05:50:53.046505
+ CNH-onshore               14            4                      0.0                       4.0 7 days 05:51:09.962366
+ COAL                      14            4                      0.0                       4.0 7 days 05:51:09.676368
+ FTSE100                   14            4                      0.0                       4.0 7 days 05:50:53.991496
+ FEEDCOW                   14            4                      0.0                       4.0 7 days 05:50:54.359494
+ COAL-GEORDIE              14            4                      0.0                       4.0 7 days 05:51:09.428370
+ EUROSTX-SMALL             14            4                      0.0                       4.0 7 days 05:50:55.754483
+ EUROSTX-LARGE             14            4                      0.0                       4.0 7 days 05:50:55.977481
+ GASOILINE_ICE             14            4                      0.0                       4.0 7 days 05:50:51.816513
+ US-TECH                   14            4                      0.0                       4.0 7 days 05:50:22.182737
+ AEX                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US30                      14            4                      0.0                       4.0 7 days 05:50:20.216756
+ NICKEL_LME                30            4                      0.0                       4.0 7 days 05:47:27.356125
+ NASDAQ_micro              30            4                      0.0                       4.0 7 days 05:47:27.519123
+ NASDAQ                    30            4                      0.0                       4.0 7 days 05:47:27.826120
+ MSCIWORLD                 30            4                      0.0                       4.0 7 days 05:47:28.646113
+ MSCIEMASIA                30            4                      0.0                       4.0 7 days 05:47:29.110109
+ MSCIEAFA                  30            4                      0.0                       4.0 7 days 05:47:29.243107
+ MILKWET                   30            4                      0.0                       4.0 7 days 05:47:29.790102
+ MILKDRY                   30            4                      0.0                       4.0 7 days 05:47:30.078100
+ KRWUSD                    30            4                      0.0                       4.0 7 days 05:47:31.898086
+ JPY_mini                  30            4                      0.0                       4.0 7 days 05:47:32.078083
+ JP-REALESTATE             30            4                      0.0                       4.0 7 days 05:47:32.882079
+ JGB                       30            4                      0.0                       4.0 7 days 05:47:33.361074
+ IRS                       30            4                      0.0                       4.0 7 days 05:47:33.648072
+ INR                       30            4                      0.0                       4.0 7 days 05:47:34.159067
+ IG                        30            4                      0.0                       4.0 7 days 05:47:34.356065
+ IBEX                      30            4                      0.0                       4.0 7 days 05:47:34.505063
+ HOUSE-US                  30            4                      0.0                       4.0 7 days 05:47:34.824061
+ HIGHYIELD                 30            4                      0.0                       4.0 7 days 05:47:35.000058
+ HEATOIL-ICE               30            4                      0.0                       4.0 7 days 05:47:35.278056
+ HEATOIL                   30            4                      0.0                       4.0 7 days 05:47:35.571054
+ HANG                      30            4                      0.0                       4.0 7 days 05:47:36.892043
+ GOLD-mini                 30            4                      0.0                       4.0 7 days 05:47:37.711038
+ GOLD                      30            4                      0.0                       4.0 7 days 05:47:38.112036
+ GICS                      30            4                      0.0                       4.0 7 days 05:47:38.721032
+ GBPJPY                    30            4                      0.0                       4.0 7 days 05:47:39.432027
+ NOK                       30            4                      0.0                       4.0 7 days 05:47:26.619132
+ OATIES                    30            4                      0.0                       4.0 7 days 05:47:25.592138
+ OMX                       30            4                      0.0                       4.0 7 days 05:47:24.935143
+ PALLAD                    30            4                      0.0                       4.0 7 days 05:47:24.515145
+ WHEY                      30            4                      0.0                       4.0 7 days 05:47:07.782276
+ WHEAT_mini                30            4                      0.0                       4.0 7 days 05:47:08.063274
+ WHEAT_ICE                 30            4                      0.0                       4.0 7 days 05:47:08.489271
+ VNKI                      30            4                      0.0                       4.0 7 days 05:47:09.278267
+ US-TECH                   30            4                      0.0                       4.0 7 days 05:47:12.580240
+ US-MATERIAL               30            4                      0.0                       4.0 7 days 05:47:13.418231
+ US-INDUSTRY               30            4                      0.0                       4.0 7 days 05:47:13.645229
+ US-HEALTH                 30            4                      0.0                       4.0 7 days 05:47:13.839226
+ US-FINANCE                30            4                      0.0                       4.0 7 days 05:47:14.033224
+ US-ENERGY                 30            4                      0.0                       4.0 7 days 05:47:14.259222
+ US-DISCRETE               30            4                      0.0                       4.0 7 days 05:47:14.470220
+ TIN_LME                   30            4                      0.0                       4.0 7 days 05:47:14.898215
+ GBPCHF                    30            4                      0.0                       4.0 7 days 05:47:39.928023
+ SWISSLEAD                 30            4                      0.0                       4.0 7 days 05:47:15.059213
+ STEEL                     30            4                      0.0                       4.0 7 days 05:47:15.800206
+ SPI200                    30            4                      0.0                       4.0 7 days 05:47:16.047204
+ SP500                     30            4                      0.0                       4.0 7 days 05:47:16.540200
+ SP400                     30            4                      0.0                       4.0 7 days 05:47:16.884197
+ SMI-MID                   30            4                      0.0                       4.0 7 days 05:47:19.943182
+ SMI                       30            4                      0.0                       4.0 7 days 05:47:20.189180
+ SGD_mini                  30            4                      0.0                       4.0 7 days 05:47:21.349171
+ SEK                       30            4                      0.0                       4.0 7 days 05:47:21.524169
+ RUSSELL_mini              30            4                      0.0                       4.0 7 days 05:47:22.013164
+ R1000                     30            4                      0.0                       4.0 7 days 05:47:23.551151
+ PLN                       30            4                      0.0                       4.0 7 days 05:47:23.793149
+ PLAT                      30            4                      0.0                       4.0 7 days 05:47:24.072147
+ SUGAR16                   30            4                      0.0                       4.0 7 days 05:47:15.558209
+ US20                      14            5                      1.0                       4.0 7 days 05:50:20.648751
+ GASOILINE_micro           30            4                      0.0                       4.0 7 days 05:47:41.255014
+ GASOILINE                 30            4                      0.0                       4.0 7 days 05:47:41.792009
+ COPPER-mini               30            4                      0.0                       4.0 7 days 05:47:57.442877
+ COPPER                    30            4                      0.0                       4.0 7 days 05:47:58.073872
+ COFFEE                    30            4                      0.0                       4.0 7 days 05:47:58.407870
+ COCOA_LDN                 30            4                      0.0                       4.0 7 days 05:47:58.683867
+ COCOA                     30            4                      0.0                       4.0 7 days 05:47:59.032865
+ COAL-GEORDIE              30            4                      0.0                       4.0 7 days 05:47:59.467863
+ COAL                      30            4                      0.0                       4.0 7 days 05:47:59.701860
+ CNH-onshore               30            4                      0.0                       4.0 7 days 05:47:59.964858
+ CHF_micro                 30            4                      0.0                       4.0 7 days 05:48:00.561852
+ CHFJPY                    30            4                      0.0                       4.0 7 days 05:48:00.968849
+ CHEESE                    30            4                      0.0                       4.0 7 days 05:48:01.603845
+ CH10                      30            4                      0.0                       4.0 7 days 05:48:01.880843
+ CAC                       30            6                      2.0                       4.0 7 days 05:48:04.114827
+ BUTTER                    30            4                      0.0                       4.0 7 days 05:48:04.596823
+ BRENT_W                   30            4                      0.0                       4.0 7 days 05:48:05.735813
+ BOVESPA                   30            4                      0.0                       4.0 7 days 05:48:06.441809
+ BONO                      30            4                      0.0                       4.0 7 days 05:48:06.653806
+ AUDJPY                    30            4                      0.0                       4.0 7 days 05:48:07.993795
+ ALUMINIUM                 30            4                      0.0                       4.0 7 days 05:48:08.686788
+ AEX                       30            4                      0.0                       4.0 7 days 05:48:08.881786
+ ZINC_LME                  14            4                      0.0                       4.0 7 days 05:50:16.493784
+ WHEY                      14            4                      0.0                       4.0 7 days 05:50:17.268777
+ WHEAT_mini                14            4                      0.0                       4.0 7 days 05:50:17.565774
+ WHEAT_ICE                 14            4                      0.0                       4.0 7 days 05:50:18.004772
+ VNKI                      14            4                      0.0                       4.0 7 days 05:50:18.819767
+ COPPER_LME                30            4                      0.0                       4.0 7 days 05:47:57.283879
+ CORN_mini                 30            4                      0.0                       4.0 7 days 05:47:56.368884
+ CRUDE_ICE                 30            4                      0.0                       4.0 7 days 05:47:55.624888
+ CRUDE_W                   30            4                      0.0                       4.0 7 days 05:47:55.096890
+ GASOIL                    30            4                      0.0                       4.0 7 days 05:47:42.233007
+ GAS-PEN                   30            4                      0.0                       4.0 7 days 05:47:42.634005
+ GAS-LAST                  30            4                      0.0                       4.0 7 days 05:47:42.888003
+ FTSE250                   30            5                      1.0                       4.0 7 days 05:47:43.650996
+ FTSE100                   30            4                      0.0                       4.0 7 days 05:47:43.949994
+ FEEDCOW                   30            4                      0.0                       4.0 7 days 05:47:44.327992
+ EUROSTX-SMALL             30            4                      0.0                       4.0 7 days 05:47:45.733981
+ EUROSTX-LARGE             30            4                      0.0                       4.0 7 days 05:47:45.940978
+ EURCHF                    30            4                      0.0                       4.0 7 days 05:47:46.761972
+ EURCAD                    30            4                      0.0                       4.0 7 days 05:47:47.058970
+ EURAUD                    30            4                      0.0                       4.0 7 days 05:47:47.202967
+ EUA                       30            4                      0.0                       4.0 7 days 05:47:47.690963
+ GASOILINE_ICE             30            4                      0.0                       4.0 7 days 05:47:41.603012
+ EU-TECH                   30            4                      0.0                       4.0 7 days 05:47:48.347956
+ EU-MEDIA                  30            4                      0.0                       4.0 7 days 05:47:49.306945
+ EU-HOUSE                  30            4                      0.0                       4.0 7 days 05:47:49.651940
+ EU-DJ-UTIL                30            4                      0.0                       4.0 7 days 05:47:50.239933
+ EU-DJ-TELECOM             30            4                      0.0                       4.0 7 days 05:47:50.458931
+ EU-DJ-TECH                30            4                      0.0                       4.0 7 days 05:47:50.684929
+ EU-DJ-OIL                 30            4                      0.0                       4.0 7 days 05:47:50.899927
+ EU-CONSTRUCTION           30            4                      0.0                       4.0 7 days 05:47:51.387922
+ EU-CHEM                   30            4                      0.0                       4.0 7 days 05:47:51.606920
+ EU-BASIC                  30            6                      2.0                       4.0 7 days 05:47:51.807918
+ ETHEREUM                  30            4                      0.0                       4.0 7 days 05:47:52.524911
+ DOW_mini                  30            4                      0.0                       4.0 7 days 05:47:53.075906
+ CZK                       30            4                      0.0                       4.0 7 days 05:47:54.161897
+ EU-RETAIL                 30            4                      0.0                       4.0 7 days 05:47:48.513954
+ VIX                       14            4                      0.0                       4.0 7 days 05:50:19.313763
+ ZINC_LME                  30            4                      0.0                       4.0 7 days 05:47:06.947283
+ BUND                      14           10                      6.0                       4.0 7 days 05:51:15.127329
+ DJSTX-SMALL                1            4                      0.0                       4.0 0 days 00:00:00.000001
+ MILKWET                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ MILKDRY                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ DOW                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ DOW_mini                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ MILK                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ DX                         1            4                      0.0                       4.0 0 days 00:00:00.000001
+ ETHEREUM                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ LUMBER-new                 1            4                      0.0                       4.0 0 days 00:00:00.000001
+ LIVECOW                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-AUTO                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ LEANHOG                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ LEAD_LME                   1            4                      0.0                       4.0        0 days 00:00:00
+ KRWUSD                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-BANKS                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ JPY_mini                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ JPY                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ JP-REALESTATE              1            4                      0.0                       4.0 0 days 00:00:00.000001
+ JGB                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ IRS                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ INR                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ IG                         1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-BASIC                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ IBEX                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ HOUSE-US                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ DAX                        1            4                      0.0                       4.0        0 days 00:00:00
+ EU-CHEM                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ CZK                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ MSCIEMASIA                 1            4                      0.0                       4.0 0 days 00:00:00.000001
+ REDWHEAT                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ R1000                      1            4                      0.0                       4.0 0 days 00:00:00.000001
+ PLN                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ PLAT                       1            4                      0.0                       4.0        0 days 00:00:00
+ PALLAD                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EUR_mini                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ COPPER-mini                1            4                      0.0                       4.0 0 days 00:00:00.000001
+ OJ                         1            4                      0.0                       4.0 0 days 00:00:00.000001
+ OATIES                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ OAT                        1            4                      0.0                       4.0        0 days 00:00:00
+ NZD                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ COPPER_LME                 1            4                      0.0                       4.0 0 days 00:00:00.000001
+ NOK                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ CORN_mini                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ NIKKEI400                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ NIKKEI                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ NICKEL_LME                 1            4                      0.0                       4.0 0 days 00:00:00.000001
+ NASDAQ_micro               1            4                      0.0                       4.0 0 days 00:00:00.000001
+ NASDAQ                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ COTTON2                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ CRUDE_ICE                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ MSCIWORLD                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ CRUDE_W                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ MSCISING                   1            4                      0.0                       4.0 0 days 10:24:43.033100
+ CRUDE_W_mini               1            4                      0.0                       4.0 0 days 00:00:00.000001
+ MSCIEAFA                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-CONSTRUCTION            1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-DIV30                   1            4                      0.0                       4.0        0 days 00:00:00
+ HIGHYIELD                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-TRAVEL                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-UTILS                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EUA                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EUR                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GBP                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GAS_US_mini                1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EURAUD                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GAS_US                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GASOILINE_micro            1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EURCAD                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GASOILINE_ICE              1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GASOILINE                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GASOIL                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GAS-PEN                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GAS-LAST                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ FTSETAIWAN                 1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EURCHF                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ FTSE250                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ FTSE100                    1            4                      0.0                       4.0        0 days 00:00:00
+ EURO600                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ FEEDCOW                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EUROSTX                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ FED                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ FANG                       1            4                      0.0                       4.0 0 days 19:41:50.755958
+ EUROSTX-LARGE              1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-TECH                    1            4                      0.0                       4.0        0 days 00:00:00
+ GBPCHF                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GBPEUR                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-RETAIL                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-DJ-OIL                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ HEATOIL-ICE                1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-DJ-TECH                 1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-DJ-TELECOM              1            4                      0.0                       4.0 0 days 00:00:00.000001
+ HEATOIL                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-DJ-UTIL                 1            4                      0.0                       4.0 0 days 00:00:00.000001
+ HANG_mini                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-FOOD                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ HANGTECH                   1            4                      0.0                       4.0        0 days 00:00:00
+ HANGENT_mini               1            4                      0.0                       4.0 0 days 00:00:00.000001
+ HANGENT                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ HANG                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ RICE                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-HEALTH                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GOLD-mini                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GOLD                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-HOUSE                   1            4                      0.0                       4.0        0 days 00:00:00
+ EU-INSURE                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GILT                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-MEDIA                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ BUTTER                    14            4                      0.0                       4.0 7 days 05:51:14.813331
+ GICS                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GBP_micro                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EU-MID                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GBPJPY                     1            4                      0.0                       4.0        0 days 00:00:00
+ EU-OIL                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ GOLD_micro                 1            4                      0.0                       4.0 0 days 00:00:00.000001
+ COPPER-micro               1            4                      0.0                       4.0 0 days 19:41:46.282828
+ OMX                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ ROBUSTA                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ WHEAT                      1            4                      0.0                       4.0 0 days 00:00:00.000001
+ VNKI                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ CAC                        1            4                      0.0                       4.0 0 days 03:54:33.508774
+ VIX                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US5                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US30                       1            4                      0.0                       4.0        0 days 00:00:00
+ US3                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ CAD10                      1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US20                       1            4                      0.0                       4.0        0 days 00:00:00
+ CAD_micro                  1            4                      0.0                       4.0        0 days 00:00:00
+ US2                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US10U                      1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US10                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ CH10                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ COPPER                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US-UTILS                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ CHEESE                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US-TECH                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US-STAPLES                 1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US-REALESTATE              1            4                      0.0                       4.0 0 days 00:00:00.000001
+ CHF                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US-PROPERTY                1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US-MATERIAL                1            4                      0.0                       4.0 0 days 00:00:00.000001
+ BUXL                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US-INDUSTRY                1            4                      0.0                       4.0 0 days 00:00:00.000001
+ BUTTER                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ BUND                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ ALUMINIUM                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ ALUMINIUM_LME              1            4                      0.0                       4.0 0 days 00:00:00.000001
+ AUD                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ AUDJPY                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ BRENT_W                   14            4                      0.0                       4.0 7 days 05:51:15.912322
+ AUD_micro                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ BOVESPA                   14            4                      0.0                       4.0 7 days 05:51:16.579318
+ BONO                      14            4                      0.0                       4.0 7 days 05:51:16.803315
+ BBCOMM                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ BBCOMM                    14            4                      0.0                       4.0 7 days 05:51:17.521309
+ AUDJPY                    14            4                      0.0                       4.0 7 days 05:51:18.130305
+ BONO                       1            4                      0.0                       4.0        0 days 00:00:00
+ ALUMINIUM                 14            4                      0.0                       4.0 7 days 05:51:18.894298
+ BOVESPA                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ AEX                       14            4                      0.0                       4.0 7 days 05:51:19.133296
+ BRE                        1            4                      0.0                       4.0        0 days 00:00:00
+ ZINC_LME                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ ZAR                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ BRENT_W                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ YENEUR                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ WHEY                       1            4                      0.0                       4.0        0 days 00:00:00
+ BTP                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ WHEAT_mini                 1            4                      0.0                       4.0 0 days 00:00:00.000001
+ WHEAT_ICE                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ CHFJPY                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ EUROSTX-SMALL              1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SARONA                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SP400                      1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SOYOIL                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ COAL-GEORDIE               1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SOYMEAL                    1            4                      0.0                       4.0 0 days 19:41:26.005195
+ SEK                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SGD_mini                   1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SOYBEAN_mini               1            4                      0.0                       4.0 0 days 00:00:00.000001
+ RUSSELL_mini               1            4                      0.0                       4.0        0 days 00:00:00
+ SOYBEAN                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SONIA3                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SOFR                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SILVER                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US-HEALTH                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SMI                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SMI-MID                    1            4                      0.0                       4.0        0 days 00:00:00
+ CNH-onshore                1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SGX                        1            4                      0.0                       4.0 0 days 00:00:00.000001
+ CHINAA-CON                 1            4                      0.0                       4.0 0 days 09:54:44.087804
+ COAL                       1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SP500                      1            4                      0.0                       4.0        0 days 00:00:00
+ CHF_micro                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US-FINANCE                 1            4                      0.0                       4.0        0 days 00:00:00
+ US-ENERGY                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ COFFEE                     1            4                      0.0                       4.0 0 days 00:00:00.000001
+ US-DISCRETE                1            4                      0.0                       4.0 0 days 00:00:00.000001
+ COCOA_LDN                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ TOPIX                      1            4                      0.0                       4.0 0 days 00:00:00.000001
+ TIN_LME                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ COCOA                      1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SUGAR_WHITE                1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SWISSLEAD                  1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SUGAR16                    1            4                      0.0                       4.0 0 days 00:00:00.000001
+ STEEL                      1            4                      0.0                       4.0 0 days 00:00:00.000001
+ SPI200                     1            4                      0.0                       4.0        0 days 00:00:00
+ SP500_micro                1            4                      0.0                       4.0 0 days 00:00:00.000001
+ ALUMINIUM_LME             14            5                      0.0                       5.0 7 days 05:51:18.707300
+ BOBL                       1            5                      0.0                       5.0 0 days 00:00:00.000001
+ BITCOIN                    1            5                      0.0                       5.0 0 days 00:00:00.000001
+ CHINAA-CON                30            6                      1.0                       5.0 7 days 05:48:00.398854
+ LUMBER-new                14            5                      0.0                       5.0 7 days 05:50:41.231594
+ US-PROPERTY               30            5                      0.0                       5.0 7 days 05:47:13.231233
+ EU-TRAVEL                 30            5                      0.0                       5.0 7 days 05:47:48.146958
+ CORN                       1            5                      0.0                       5.0 0 days 00:00:00.000001
+ YENEUR                    30            6                      1.0                       5.0 7 days 05:47:07.462278
+ CHF                       14            5                      0.0                       5.0 7 days 05:51:11.240355
+ EUR_mini                  14            5                      0.0                       5.0 7 days 05:50:55.327487
+ HANGENT                   14            5                      0.0                       5.0 7 days 05:50:47.190546
+ EU-HEALTH                 14            5                      0.0                       5.0 7 days 05:50:59.939442
+ GAS_US_mini               30            5                      0.0                       5.0 7 days 05:47:40.521018
+ JGB-SGX-mini               1            5                      0.0                       5.0 0 days 00:00:00.000001
+ GOLD_micro                30            8                      3.0                       5.0 7 days 05:47:37.282040
+ EU-REALESTATE              1            5                      0.0                       5.0 0 days 00:00:00.000001
+ CRUDE_W_micro              1            5                      0.0                       5.0 0 days 00:00:00.000001
+ CAD                        1            5                      0.0                       5.0 0 days 00:00:00.000001
+ ROBUSTA                   14            5                      0.0                       5.0 7 days 05:50:33.024656
+ US-UTILS                  14            5                      0.0                       5.0 7 days 05:50:21.911740
+ DJSTX-SMALL               14            5                      0.0                       5.0 7 days 05:51:03.523407
+ BBCOMM                    30            5                      0.0                       5.0 7 days 05:48:07.387799
+ MXP                        1            6                      0.0                       6.0 0 days 00:00:00.000001
+ CRUDE_W_mini              30            6                      0.0                       6.0 7 days 05:47:54.415895
+ BUXL                      30            8                      2.0                       6.0 7 days 05:48:04.375825
+ OJ                        30            6                      0.0                       6.0 7 days 05:47:25.196140
+ GAS_US                    30            6                      0.0                       6.0 7 days 05:47:40.891016
+ RUSSELL                    1            6                      0.0                       6.0 0 days 00:00:00.000001
+ VIX                       30            6                      0.0                       6.0 7 days 05:47:09.742262
+ US30                      30            6                      0.0                       6.0 7 days 05:47:10.639255
+ BTP3                       1            6                      0.0                       6.0 0 days 00:00:00.000001
+ FTSECHINAA                 1            7                      1.0                       6.0 0 days 09:54:41.024970
+ NIKKEI                    30            6                      0.0                       6.0 7 days 05:47:27.125127
+ RICE                      30            6                      0.0                       6.0 7 days 05:47:22.886156
+ CAD5                       1            6                      0.0                       6.0 0 days 00:00:00.000001
+ US-STAPLES                30            6                      0.0                       6.0 7 days 05:47:12.801238
+ EUROSTX                   30            6                      0.0                       6.0 7 days 05:47:46.169976
+ EU-FOOD                   14            6                      0.0                       6.0 7 days 05:51:00.137440
+ GBP_micro                 14            6                      0.0                       6.0 7 days 05:50:49.392531
+ LIVECOW                   30            6                      0.0                       6.0 7 days 05:47:30.934093
+ SHATZ                      1            6                      0.0                       6.0 0 days 00:00:00.000001
+ SOYBEAN_mini              30            6                      0.0                       6.0 7 days 05:47:18.025191
+ MILK                      30            6                      0.0                       6.0 7 days 05:47:30.384098
+ HANGTECH                  14            7                      1.0                       6.0 7 days 05:50:46.797550
+ US20                      30            8                      1.0                       7.0 7 days 05:47:11.060251
+ CNH                        1            7                      0.0                       7.0 0 days 00:00:00.000001
+ LUMBER-new                30            7                      0.0                       7.0 7 days 05:47:30.735096
+ GILT                      14            7                      0.0                       7.0 7 days 05:50:48.967535
+ EUR                       14            7                      0.0                       7.0 7 days 05:50:57.375468
+ LEANHOG                   14            9                      2.0                       7.0 7 days 05:50:41.911590
+ EU-MID                    14            7                      0.0                       7.0 7 days 05:50:59.143451
+ FED                       14            7                      0.0                       7.0 7 days 05:50:54.743492
+ EU-INSURE                 14            7                      0.0                       7.0 7 days 05:50:59.547446
+ SP500_micro               14            8                      1.0                       7.0 7 days 05:50:26.165700
+ CAD_micro                 14            7                      0.0                       7.0 7 days 05:51:12.688346
+ SOYMEAL                   14            9                      2.0                       7.0 7 days 05:50:27.726692
+ COTTON2                   14            8                      1.0                       7.0 7 days 05:51:05.854391
+ RUBBER                     1            7                      0.0                       7.0 0 days 00:00:00.000001
+ MSCISING                  14            9                      2.0                       7.0 7 days 05:50:39.296610
+ US-UTILS                  30            8                      0.0                       8.0 7 days 05:47:12.336242
+ EUR_mini                  30            8                      0.0                       8.0 7 days 05:47:45.277985
+ ALUMINIUM_LME             30            8                      0.0                       8.0 7 days 05:48:08.533790
+ ROBUSTA                   30            8                      0.0                       8.0 7 days 05:47:22.638158
+ US10U                     14            8                      0.0                       8.0 7 days 05:50:21.330746
+ DJSTX-SMALL               30            8                      0.0                       8.0 7 days 05:47:53.617902
+ AUD_micro                 14            8                      0.0                       8.0 7 days 05:51:17.779307
+ REDWHEAT                  14            8                      0.0                       8.0 7 days 05:50:33.702652
+ SOYOIL                    14            8                      0.0                       8.0 7 days 05:50:27.238694
+ OAT                       14            8                      0.0                       8.0 7 days 05:50:36.515634
+ SOYBEAN                   14            8                      0.0                       8.0 7 days 05:50:28.590687
+ HANGENT                   30            8                      0.0                       8.0 7 days 05:47:36.687045
+ EU-HEALTH                 30            8                      0.0                       8.0 7 days 05:47:49.840938
+ EU-FOOD                   30            8                      0.0                       8.0 7 days 05:47:50.061936
+ CHF                       30            8                      0.0                       8.0 7 days 05:48:01.157847
+ SARONA                    14            8                      0.0                       8.0 7 days 05:50:32.104665
+ MUMMY                      1            8                      0.0                       8.0 0 days 00:00:00.000001
+ SONIA3                    14            8                      0.0                       8.0 7 days 05:50:29.087685
+ GBP_micro                 30            9                      0.0                       9.0 7 days 05:47:39.026029
+ COPPER-micro              14           11                      2.0                       9.0 7 days 05:51:07.721381
+ BTP                       14            9                      0.0                       9.0 7 days 05:51:15.662324
+ SUGAR_WHITE               14            9                      0.0                       9.0 7 days 05:50:25.083709
+ HANGTECH                  30           10                      1.0                       9.0 7 days 05:47:36.292049
+ MILLWHEAT                  1            9                      0.0                       9.0 0 days 00:00:00.000001
+ DAX                       14           10                      1.0                       9.0 7 days 05:51:03.731405
+ EU-OIL                    14            9                      0.0                       9.0 7 days 05:50:58.949453
+ VIX_mini                   1            9                      0.0                       9.0 0 days 19:41:47.876274
+ CAD2                       1            9                      0.0                       9.0 0 days 00:00:00.000001
+ BUND                      30           15                      6.0                       9.0 7 days 05:48:04.900820
+ CANOLA                     1           10                      0.0                      10.0 0 days 00:00:00.000001
+ DX                        14           10                      0.0                      10.0 7 days 05:51:02.626414
+ EU-AUTO                   14           10                      0.0                      10.0 7 days 05:51:02.215418
+ SP500_micro               30           11                      1.0                      10.0 7 days 05:47:16.201202
+ AUD                       14           10                      0.0                      10.0 7 days 05:51:18.322303
+ COTTON2                   30           11                      1.0                      10.0 7 days 05:47:55.908886
+ HANG_mini                 14           10                      0.0                      10.0 7 days 05:50:46.531552
+ CAD_micro                 30           10                      0.0                      10.0 7 days 05:48:02.566838
+ EU-INSURE                 30           10                      0.0                      10.0 7 days 05:47:49.487943
+ EU-MID                    30           10                      0.0                      10.0 7 days 05:47:49.103947
+ GILT                      30           10                      0.0                      10.0 7 days 05:47:38.543034
+ EURO600                   14           10                      0.0                      10.0 7 days 05:50:56.430476
+ SOFR                      14           10                      0.0                      10.0 7 days 05:50:29.464683
+ LEAD_LME                  14           10                      0.0                      10.0 7 days 05:50:42.337587
+ FED                       30           10                      0.0                      10.0 7 days 05:47:44.719990
+ US10                      14           10                      0.0                      10.0 7 days 05:50:21.542744
+ EUR                       30           10                      0.0                      10.0 7 days 05:47:47.355965
+ WHEAT                     14           10                      0.0                      10.0 7 days 05:50:18.327770
+ TOPIX                     14           10                      0.0                      10.0 7 days 05:50:24.496716
+ SOYOIL                    30           11                      0.0                      11.0 7 days 05:47:17.168195
+ US10U                     30           11                      0.0                      11.0 7 days 05:47:11.739247
+ REDWHEAT                  30           11                      0.0                      11.0 7 days 05:47:23.202154
+ OAT                       30           11                      0.0                      11.0 7 days 05:47:26.042136
+ SOYMEAL                   30           13                      2.0                      11.0 7 days 05:47:17.595193
+ LEANHOG                   30           13                      2.0                      11.0 7 days 05:47:31.359091
+ SOYBEAN                   30           11                      0.0                      11.0 7 days 05:47:18.396189
+ SONIA3                    30           11                      0.0                      11.0 7 days 05:47:18.869187
+ SARONA                    30           11                      0.0                      11.0 7 days 05:47:21.789167
+ MSCISING                  30           13                      2.0                      11.0 7 days 05:47:28.854111
+ NIKKEI400                 14           12                      0.0                      12.0 7 days 05:50:37.313628
+ DOW                       14           14                      2.0                      12.0 7 days 05:51:03.244409
+ JPY                       14           12                      0.0                      12.0 7 days 05:50:43.029580
+ IRON                       1           12                      0.0                      12.0 0 days 00:00:00.000001
+ GBP                       14           12                      0.0                      12.0 7 days 05:50:50.402522
+ US3                       14           12                      0.0                      12.0 7 days 05:50:20.458753
+ AUD_micro                 30           12                      0.0                      12.0 7 days 05:48:07.619797
+ US2                       14           12                      0.0                      12.0 7 days 05:50:21.030749
+ US-REALESTATE             14           12                      0.0                      12.0 7 days 05:50:22.633733
+ SUGAR_WHITE               30           13                      0.0                      13.0 7 days 05:47:15.216211
+ BTP                       30           13                      0.0                      13.0 7 days 05:48:05.489816
+ CAD10                     14           14                      1.0                      13.0 7 days 05:51:13.562339
+ EU-OIL                    30           13                      0.0                      13.0 7 days 05:47:48.906949
+ V2X                        1           13                      0.0                      13.0 0 days 00:00:00.000001
+ COPPER-micro              30           15                      2.0                      13.0 7 days 05:47:57.738874
+ EU-UTILS                  14           14                      0.0                      14.0 7 days 05:50:57.931464
+ GBPEUR                    14           14                      0.0                      14.0 7 days 05:50:49.956526
+ EU-BANKS                  14           14                      0.0                      14.0 7 days 05:51:01.954420
+ EU-DIV30                  14           14                      0.0                      14.0 7 days 05:51:01.177429
+ HANGENT_mini              14           14                      0.0                      14.0 7 days 05:50:47.011548
+ SGX                       14           14                      0.0                      14.0 7 days 05:50:31.275672
+ ZAR                       14           14                      0.0                      14.0 7 days 05:50:16.652781
+ DAX                       30           15                      1.0                      14.0 7 days 05:47:53.852900
+ NZD                       14           14                      0.0                      14.0 7 days 05:50:36.751632
+ BRE                       14           14                      0.0                      14.0 7 days 05:51:16.260320
+ AUD                       30           15                      0.0                      15.0 7 days 05:48:08.169793
+ US5                       14           15                      0.0                      15.0 7 days 05:50:19.866758
+ TOPIX                     30           15                      0.0                      15.0 7 days 05:47:14.690217
+ EURO600                   30           15                      0.0                      15.0 7 days 05:47:46.453974
+ HANG_mini                 30           15                      0.0                      15.0 7 days 05:47:36.002051
+ SOFR                      30           15                      0.0                      15.0 7 days 05:47:19.271184
+ WHEAT                     30           15                      0.0                      15.0 7 days 05:47:08.804269
+ EU-AUTO                   30           15                      0.0                      15.0 7 days 05:47:52.303913
+ DX                        30           15                      0.0                      15.0 7 days 05:47:52.710909
+ LEAD_LME                  30           15                      0.0                      15.0 7 days 05:47:31.765088
+ US10                      30           15                      0.0                      15.0 7 days 05:47:11.944244
+ CAD                       14           17                      1.0                      16.0 7 days 05:51:13.886337
+ CRUDE_W_micro             14           19                      3.0                      16.0 7 days 05:51:04.615398
+ RUSSELL                   14           20                      4.0                      16.0 7 days 05:50:32.646661
+ CORN                      14           17                      1.0                      16.0 7 days 05:51:06.782387
+ US3                       30           17                      0.0                      17.0 7 days 05:47:10.881253
+ EUR_micro                  1           17                      0.0                      17.0 0 days 00:00:00.000001
+ EU-REALESTATE             14           17                      0.0                      17.0 7 days 05:50:58.738455
+ BOBL                      14           17                      0.0                      17.0 7 days 05:51:17.028313
+ GBP                       30           17                      0.0                      17.0 7 days 05:47:40.116021
+ JPY                       30           17                      0.0                      17.0 7 days 05:47:32.479081
+ US-REALESTATE             30           17                      0.0                      17.0 7 days 05:47:13.006236
+ NIKKEI400                 30           17                      0.0                      17.0 7 days 05:47:26.910129
+ US2                       30           17                      0.0                      17.0 7 days 05:47:11.448249
+ MXP                       14           20                      2.0                      18.0 7 days 05:50:38.617617
+ JGB-SGX-mini              14           18                      0.0                      18.0 7 days 05:50:43.613575
+ DOW                       30           20                      2.0                      18.0 7 days 05:47:53.354904
+ BITCOIN                   14           19                      0.0                      19.0 7 days 05:51:17.302311
+ CAD10                     30           20                      1.0                      19.0 7 days 05:48:03.412831
+ NZD                       30           20                      0.0                      20.0 7 days 05:47:26.294134
+ GBPEUR                    30           20                      0.0                      20.0 7 days 05:47:39.630025
+ HANGENT_mini              30           20                      0.0                      20.0 7 days 05:47:36.495047
+ EU-BANKS                  30           20                      0.0                      20.0 7 days 05:47:52.029916
+ ZAR                       30           20                      0.0                      20.0 7 days 05:47:07.120280
+ EU-DIV30                  30           20                      0.0                      20.0 7 days 05:47:51.139925
+ BRE                       30           20                      0.0                      20.0 7 days 05:48:06.134811
+ EU-UTILS                  30           20                      0.0                      20.0 7 days 05:47:47.933961
+ SGX                       30           21                      0.0                      21.0 7 days 05:47:21.080173
+ BTP3                      14           21                      0.0                      21.0 7 days 05:51:15.435327
+ SHATZ                     14           21                      0.0                      21.0 7 days 05:50:31.002674
+ US5                       30           22                      0.0                      22.0 7 days 05:47:10.304258
+ FTSECHINAA                14           24                      2.0                      22.0 7 days 05:50:53.465500
+ CORN                      30           24                      1.0                      23.0 7 days 05:47:56.788881
+ CAD                       30           24                      1.0                      23.0 7 days 05:48:03.692829
+ CAD5                      14           23                      0.0                      23.0 7 days 05:51:13.099344
+ BOBL                      30           24                      0.0                      24.0 7 days 05:48:06.873804
+ RUBBER                    14           24                      0.0                      24.0 7 days 05:50:32.849659
+ RUSSELL                   30           29                      4.0                      25.0 7 days 05:47:22.247162
+ CRUDE_W_micro             30           28                      3.0                      25.0 7 days 05:47:54.762893
+ EU-REALESTATE             30           25                      0.0                      25.0 7 days 05:47:48.698952
+ CNH                       14           25                      0.0                      25.0 7 days 05:51:10.152364
+ JGB-SGX-mini              30           26                      0.0                      26.0 7 days 05:47:33.097076
+ CANOLA                    14           35                      8.0                      27.0 7 days 05:51:12.209348
+ MXP                       30           29                      2.0                      27.0 7 days 05:47:28.118118
+ BITCOIN                   30           28                      0.0                      28.0 7 days 05:48:07.164802
+ VIX_mini                  14           31                      2.0                      29.0 7 days 05:50:19.010765
+ MUMMY                     14           29                      0.0                      29.0 7 days 05:50:38.935615
+ MILLWHEAT                 14           31                      0.0                      31.0 7 days 05:50:40.028603
+ SHATZ                     30           31                      0.0                      31.0 7 days 05:47:20.832176
+ BTP3                      30           31                      0.0                      31.0 7 days 05:48:05.223818
+ CAD5                      30           33                      0.0                      33.0 7 days 05:48:02.996836
+ FTSECHINAA                30           35                      2.0                      33.0 7 days 05:47:43.384999
+ CAD2                      14           34                      0.0                      34.0 7 days 05:51:13.355342
+ RUBBER                    30           35                      0.0                      35.0 7 days 05:47:22.477160
+ CNH                       30           37                      0.0                      37.0 7 days 05:48:00.153856
+ MUMMY                     30           42                      0.0                      42.0 7 days 05:47:28.446116
+ VIX_mini                  30           45                      2.0                      43.0 7 days 05:47:09.457265
+ CANOLA                    30           51                      8.0                      43.0 7 days 05:48:02.146840
+ IRON                      14           44                      0.0                      44.0 7 days 05:50:44.430569
+ MILLWHEAT                 30           46                      0.0                      46.0 7 days 05:47:29.498105
+ V2X                       14           49                      0.0                      49.0 7 days 05:50:19.609761
+ CAD2                      30           49                      0.0                      49.0 7 days 05:48:03.242834
+ EUR_micro                 14           63                      0.0                      63.0 7 days 05:50:55.470485
+ IRON                      30           64                      0.0                      64.0 7 days 05:47:33.905070
+ V2X                       30           71                      0.0                      71.0 7 days 05:47:10.041260
+ EUR_micro                 30           91                      0.0                      91.0 7 days 05:47:45.427983
 
 
-===========================================================
-                 Status of position limits                 
-===========================================================
+===============================================================
+                   Status of position limits                   
+===============================================================
 
-                          keys  position pos_limit    spare
-0       jensen_system HANGTECH        -1  No limit  9999999
-26        jensen_system RUBBER         3  No limit  9999999
-25        jensen_system YENEUR        -1  No limit  9999999
-24    jensen_system FTSECHINAA         3  No limit  9999999
-23           jensen_system GBP        -2  No limit  9999999
-22           jensen_system NZD        -1  No limit  9999999
-21        jensen_system PALLAD        -1  No limit  9999999
-20       jensen_system EU-AUTO        -1  No limit  9999999
-19          jensen_system PLAT        -1  No limit  9999999
-18         jensen_system CAD10        -1  No limit  9999999
-17          jensen_system BUND         2  No limit  9999999
-16          jensen_system CORN        -3  No limit  9999999
-15      jensen_system REDWHEAT        -1  No limit  9999999
-27       jensen_system COTTON2        -1  No limit  9999999
-14       jensen_system ROBUSTA        -1  No limit  9999999
-12   jensen_system SUGAR_WHITE        -1  No limit  9999999
-11       jensen_system RUSSELL        -1  No limit  9999999
-10         jensen_system US10U        -1  No limit  9999999
-9        jensen_system SOYMEAL         1  No limit  9999999
-8     jensen_system FTSETAIWAN        -1  No limit  9999999
-7          jensen_system WHEAT        -1  No limit  9999999
-6            jensen_system DOW        -2  No limit  9999999
-5        jensen_system LEANHOG        -3  No limit  9999999
-4            jensen_system CAD        -1  No limit  9999999
-3            jensen_system CHF        -4  No limit  9999999
-2        jensen_system FTSE250         1  No limit  9999999
-1       jensen_system VIX_mini        -7  No limit  9999999
-13           jensen_system DAX        -1  No limit  9999999
-28  jensen_system JGB-SGX-mini         1  No limit  9999999
-0                  SUGAR_WHITE        -1  No limit  9999999
-26                     SOYMEAL         1  No limit  9999999
-25                       WHEAT        -1  No limit  9999999
-24                  FTSETAIWAN        -1  No limit  9999999
-23                         DOW        -2  No limit  9999999
-22                     LEANHOG        -3  No limit  9999999
-21                         CAD        -1  No limit  9999999
-20                         CHF        -4  No limit  9999999
-19                     FTSE250         1  No limit  9999999
-18                    VIX_mini        -7  No limit  9999999
-17                    HANGTECH        -1  No limit  9999999
-16                JGB-SGX-mini         1  No limit  9999999
-15                     COTTON2        -1  No limit  9999999
-27                       US10U        -1  No limit  9999999
-14                      RUBBER         3  No limit  9999999
-12                  FTSECHINAA         3  No limit  9999999
-11                         GBP        -2  No limit  9999999
-10                         NZD        -1  No limit  9999999
-9                       PALLAD        -1  No limit  9999999
-8                      EU-AUTO        -1  No limit  9999999
-7                         PLAT        -1  No limit  9999999
-6                        CAD10        -1  No limit  9999999
-5                         BUND         2  No limit  9999999
-4                         CORN        -3  No limit  9999999
-3                     REDWHEAT        -1  No limit  9999999
-2                      ROBUSTA        -1  No limit  9999999
-1                          DAX        -1  No limit  9999999
-13                      YENEUR        -1  No limit  9999999
-28                     RUSSELL        -1  No limit  9999999
+                            keys  position pos_limit      spare
+0             jensen_system PLAT        -1  No limit  9999999.0
+28          jensen_system SILVER        -1  No limit  9999999.0
+27      jensen_system FTSECHINAA         1  No limit  9999999.0
+26           jensen_system CAD10        -1  No limit  9999999.0
+25             jensen_system MXP        -2  No limit  9999999.0
+24        jensen_system VIX_mini        -5  No limit  9999999.0
+23         jensen_system RUSSELL        -1  No limit  9999999.0
+22      jensen_system CHINAA-CON        -1  No limit  9999999.0
+21            jensen_system CORN        -4  No limit  9999999.0
+20            jensen_system US20        -1  No limit  9999999.0
+19          jensen_system YENEUR        -2  No limit  9999999.0
+18     jensen_system SP500_micro        -1  No limit  9999999.0
+17         jensen_system SOYMEAL         1  No limit  9999999.0
+16           jensen_system US10U        -1  No limit  9999999.0
+29         jensen_system LEANHOG        -1  No limit  9999999.0
+15        jensen_system MSCISING        -2  No limit  9999999.0
+13         jensen_system EU-AUTO        -1  No limit  9999999.0
+12             jensen_system GBP        -2  No limit  9999999.0
+11          jensen_system RUBBER         3  No limit  9999999.0
+10           jensen_system WHEAT        -1  No limit  9999999.0
+9      jensen_system SUGAR_WHITE        -1  No limit  9999999.0
+8         jensen_system REDWHEAT        -1  No limit  9999999.0
+7    jensen_system CRUDE_W_micro         1  No limit  9999999.0
+6     jensen_system JGB-SGX-mini         1  No limit  9999999.0
+5     jensen_system COPPER-micro        -2  No limit  9999999.0
+4          jensen_system ROBUSTA        -1  No limit  9999999.0
+3              jensen_system CAC         2  No limit  9999999.0
+2             jensen_system FANG        -1  No limit  9999999.0
+1       jensen_system GOLD_micro        -1  No limit  9999999.0
+14             jensen_system NZD        -1  No limit  9999999.0
+30             jensen_system CHF        -4  No limit  9999999.0
+155                     JPY_mini         0       0.0        0.0
+130                          OMX         0       0.0        0.0
+134                          SEK         0       0.0        0.0
+137                          CZK         0       0.0        0.0
+138                         GICS         0       0.0        0.0
+59                            IG         0       0.0        0.0
+58                     ALUMINIUM         0       0.0        0.0
+147                    GOLD-mini         0       0.0        0.0
+68                       SUGAR16         0       0.0        0.0
+56               GASOILINE_micro         0       0.0        0.0
+106                          PLN         0       0.0        0.0
+156                   EU-DJ-UTIL         0       0.0        0.0
+160                          IRS         0       0.0        0.0
+161                       EURCAD         0       0.0        0.0
+164                      US-TECH         0       0.0        0.0
+167                      HEATOIL         0       0.0        0.0
+168                       GBPCHF         0       0.0        0.0
+54                   CNH-onshore         0       0.0        0.0
+70                      EU-MEDIA         0       0.0        0.0
+73                      EU-HOUSE         0       0.0        0.0
+128                      TIN_LME         0       0.0        0.0
+105                     GAS-LAST         0       0.0        0.0
+109                        STEEL         0       0.0        0.0
+101                    HIGHYIELD         0       0.0        0.0
+100                      GAS-PEN         0       0.0        0.0
+99                   HEATOIL-ICE         0       0.0        0.0
+98                           NOK         0       0.0        0.0
+220                EU-DJ-TELECOM         0       0.0        0.0
+94                      SGD_mini         0       0.0        0.0
+118                       NASDAQ         0       0.0        0.0
+87                          GOLD         0       0.0        0.0
+85                          BONO         0       0.0        0.0
+84                    COPPER_LME         0       0.0        0.0
+124                         COAL         0       0.0        0.0
+82                   COPPER-mini         0       0.0        0.0
+126                         PLAT        -1       1.0        0.0
+77                       MILKWET         0       0.0        0.0
+127                         FANG        -1       1.0        0.0
+169                       AUDJPY         0       0.0        0.0
+176                   EU-DJ-TECH         0       0.0        0.0
+107                       CHFJPY         0       0.0        0.0
+178                    CHF_micro         0       0.0        0.0
+9                       ETHEREUM         0       0.0        0.0
+25                       MILKDRY         0       0.0        0.0
+197                        SP400         0       0.0        0.0
+210                       KRWUSD         0       0.0        0.0
+192                         WHEY         0       0.0        0.0
+19                        BUTTER         0       0.0        0.0
+190                      EU-CHEM         0       0.0        0.0
+189                         CH10         0       0.0        0.0
+40                      HOUSE-US         0       0.0        0.0
+194                       GBPJPY         0       0.0        0.0
+186                 COAL-GEORDIE         0       0.0        0.0
+187                    EU-DJ-OIL         0       0.0        0.0
+33                       BOVESPA         0       0.0        0.0
+34                     SWISSLEAD         0       0.0        0.0
+217                          INR         0       0.0        0.0
+11                        SILVER        -1       1.0        0.0
+199                         VNKI         0       0.0        0.0
+182                EUROSTX-LARGE         0       0.0        0.0
+205                       EURAUD         0       0.0        0.0
+180                          CHF        -4       4.0        0.0
+13                         SP500         0       0.0        0.0
+219                       PALLAD         0       0.0        0.0
+184                   FTSETAIWAN         0       0.0        0.0
+196                  US-DISCRETE         0       0.0        0.0
+123                          JGB         0       1.0        1.0
+207                        R1000         0       1.0        1.0
+122                       OATIES         0       1.0        1.0
+97                   US-INDUSTRY         0       1.0        1.0
+111                    CRUDE_ICE         0       1.0        1.0
+96                     US-HEALTH         0       1.0        1.0
+204                      BRENT_W         0       1.0        1.0
+214                GASOILINE_ICE         0       1.0        1.0
+5                       DOW_mini         0       1.0        1.0
+3                           HANG         0       1.0        1.0
+102                   MSCIEMASIA         0       1.0        1.0
+2                         YENEUR        -2       3.0        1.0
+104                    GASOILINE         0       1.0        1.0
+121                    MSCIWORLD         0       1.0        1.0
+81                 JP-REALESTATE         0       1.0        1.0
+74                        EURCHF         0       1.0        1.0
+79                       SMI-MID         0       1.0        1.0
+172                       COFFEE         0       1.0        1.0
+170                    WHEAT_ICE         0       1.0        1.0
+37                     US-ENERGY         0       1.0        1.0
+183                      FEEDCOW         0       1.0        1.0
+163                       COPPER         0       1.0        1.0
+49               EU-CONSTRUCTION         0       1.0        1.0
+61                           AEX         0       1.0        1.0
+142                   WHEAT_mini         0       1.0        1.0
+203                       GASOIL         0       1.0        1.0
+141                 RUSSELL_mini         0       1.0        1.0
+110                    CORN_mini         0       1.0        1.0
+24                      MSCIEAFA         0       1.0        1.0
+23                    US-FINANCE         0       1.0        1.0
+69                         COCOA         0       1.0        1.0
+71                     EU-RETAIL         0       1.0        1.0
+72                           CAC         2       3.0        1.0
+198                          EUA         0       1.0        1.0
+201                         IBEX         0       1.0        1.0
+78                        CHEESE         0       1.0        1.0
+116                      FTSE250         0       2.0        2.0
+143                       SPI200         0       2.0        2.0
+191                  GAS_US_mini         0       2.0        2.0
+152                  US-PROPERTY         0       2.0        2.0
+114                         RICE         0       2.0        2.0
+209                     ZINC_LME         0       2.0        2.0
+0                      EU-TRAVEL         0       2.0        2.0
+221                      CRUDE_W         0       2.0        2.0
+46                 EUROSTX-SMALL         0       2.0        2.0
+44                  NASDAQ_micro         0       2.0        2.0
+35                           SMI         0       2.0        2.0
+32                    NICKEL_LME         0       2.0        2.0
+28                       EU-TECH         0       2.0        2.0
+80                          MILK         0       2.0        2.0
+15                       FTSE100         0       2.0        2.0
+88                     COCOA_LDN         0       2.0        2.0
+55                    CHINAA-CON        -1       3.0        2.0
+91                   US-MATERIAL         0       2.0        2.0
+92                        BBCOMM         0       2.0        2.0
+208                 CRUDE_W_mini         0       3.0        3.0
+95                            OJ         0       3.0        3.0
+148                         US30         0       3.0        3.0
+43                           VIX         0       3.0        3.0
+173                         US20        -1       4.0        3.0
+63                    US-STAPLES         0       3.0        3.0
+64                       LIVECOW         0       3.0        3.0
+113                 SOYBEAN_mini         0       3.0        3.0
+7                         GAS_US         0       3.0        3.0
+193                       NIKKEI         0       3.0        3.0
+67                      EU-BASIC         0       3.0        3.0
+17                       EUROSTX         0       3.0        3.0
+12                    LUMBER-new         0       3.0        3.0
+125                   GOLD_micro        -1       4.0        3.0
+131                      ROBUSTA        -1       4.0        3.0
+117                     EUR_mini         0       3.0        3.0
+62                 ALUMINIUM_LME         0       4.0        4.0
+133                      HANGENT         0       4.0        4.0
+129                  DJSTX-SMALL         0       4.0        4.0
+20                       EU-FOOD         0       4.0        4.0
+211                    GBP_micro         0       4.0        4.0
+215                         BUXL         0       4.0        4.0
+146                     US-UTILS         0       4.0        4.0
+202                    EU-HEALTH         0       4.0        4.0
+206                     HANGTECH         0       5.0        5.0
+21                          GILT         0       5.0        5.0
+38                      MSCISING        -2       7.0        5.0
+181                          FED         0       5.0        5.0
+213                          EUR         0       5.0        5.0
+53                   SP500_micro        -1       6.0        5.0
+41                         US10U        -1       6.0        5.0
+27                      REDWHEAT        -1       6.0        5.0
+103                    CAD_micro         0       5.0        5.0
+57                        EU-MID         0       5.0        5.0
+65                     EU-INSURE         0       5.0        5.0
+47                        SONIA3         0       6.0        6.0
+42                       COTTON2         0       6.0        6.0
+177                      LEANHOG        -1       7.0        6.0
+132                 COPPER-micro        -2       8.0        6.0
+166                      SOYMEAL         1       7.0        6.0
+48                       SOYBEAN         0       6.0        6.0
+144                          OAT         0       6.0        6.0
+139                    AUD_micro         0       6.0        6.0
+185                       SARONA         0       6.0        6.0
+135                  SUGAR_WHITE        -1       7.0        6.0
+1                         SOYOIL         0       6.0        6.0
+200                      EU-AUTO        -1       8.0        7.0
+108                       EU-OIL         0       7.0        7.0
+188                        WHEAT        -1       8.0        7.0
+145                          GBP        -2       9.0        7.0
+136                          BTP         0       7.0        7.0
+66                            DX         0       8.0        8.0
+75                      LEAD_LME         0       8.0        8.0
+31                           DAX         0       8.0        8.0
+22                     HANG_mini         0       8.0        8.0
+165                          AUD         0       8.0        8.0
+8                          TOPIX         0       8.0        8.0
+162                         US10         0       8.0        8.0
+218                         BUND         0       8.0        8.0
+158                         SOFR         0       8.0        8.0
+18                       EURO600         0       8.0        8.0
+119                US-REALESTATE         0       9.0        9.0
+179                    NIKKEI400         0       9.0        9.0
+115                         CORN        -4      13.0        9.0
+157                          US2         0       9.0        9.0
+52                           US3         0       9.0        9.0
+83                           JPY         0       9.0        9.0
+120                        CAD10        -1      11.0       10.0
+212                          ZAR         0      10.0       10.0
+154                 HANGENT_mini         0      10.0       10.0
+36                           NZD        -1      11.0       10.0
+174                          BRE         0      11.0       11.0
+10                      EU-BANKS         0      11.0       11.0
+151                     EU-UTILS         0      11.0       11.0
+171                          DOW         0      11.0       11.0
+175                          SGX         0      11.0       11.0
+90                        GBPEUR         0      11.0       11.0
+140                     EU-DIV30         0      11.0       11.0
+93                           US5         0      12.0       12.0
+76                  JGB-SGX-mini         1      14.0       13.0
+51                           CAD         0      13.0       13.0
+45                          BOBL         0      13.0       13.0
+30                 EU-REALESTATE         0      13.0       13.0
+60                           MXP        -2      16.0       14.0
+26                 CRUDE_W_micro         1      15.0       14.0
+16                       BITCOIN         0      15.0       15.0
+6                        RUSSELL        -1      16.0       15.0
+195                       RUBBER         3      19.0       16.0
+159                        SHATZ         0      17.0       17.0
+29                          BTP3         0      17.0       17.0
+14                    FTSECHINAA         1      19.0       18.0
+150                         CAD5         0      18.0       18.0
+4                       VIX_mini        -5      24.0       19.0
+39                           CNH         0      20.0       20.0
+112                        MUMMY         0      22.0       22.0
+50                     MILLWHEAT         0      25.0       25.0
+86                          CAD2         0      27.0       27.0
+149                       CANOLA         0      28.0       28.0
+216                         IRON         0      35.0       35.0
+153                          V2X         0      39.0       39.0
+89                     EUR_micro         0      50.0       50.0
 
 
 ==================================================================
@@ -538,16 +1484,22 @@ Index: []
 ==================================================================
 
                                                           override
-WHEAT_mini       Override Reduce only because duplicate_instrum...
 FTSE100                   Override Reduce only because in database
 SPI200                    Override Reduce only because in database
-JGB                       Override Reduce only because in database
 LUMBER-new       Override Reduce only because bad_instrument in...
-IG               Override Reduce only because bad_instrument in...
-HIGHYIELD        Override Reduce only because bad_instrument in...
 SOYBEAN_mini     Override Reduce only because bad_instrument in...
-DX                        Override Reduce only because in database
 OJ                        Override Reduce only because in database
+JP-REALESTATE    Override Reduce only because bad_instrument in...
+GICS             Override Reduce only because bad_instrument in...
+CH10             Override Reduce only because bad_instrument in...
+GASOILINE_micro  Override Reduce only because duplicate_instrum...
+IRS              Override Reduce only because bad_instrument in...
+VIX_mini                  Override Reduce only because in database
+BONO             Override Reduce only because bad_instrument in...
+NICKEL_LME       Override No trading because trading_restrictio...
+PLN              Override Reduce only because bad_instrument in...
+NIKKEI400                 Override Reduce only because in database
+MILKDRY          Override Reduce only because bad_instrument in...
 NIFTY            Override Reduce only because ignore_instrument...
 USIRS10          Override Reduce only because ignore_instrument...
 USIRS2ERIS       Override Reduce only because ignore_instrument...
@@ -557,19 +1509,20 @@ ZINC_LME         Override No trading because trading_restrictio...
 BITCOIN          Override No trading because trading_restrictio...
 ETHEREUM         Override No trading because trading_restrictio...
 ALUMINIUM_LME    Override No trading because trading_restrictio...
+LEAD_LME         Override Reduce only because bad_instrument in...
+TIN_LME          Override No trading because trading_restrictio...
+MSCIEMASIA       Override No trading because trading_restrictio...
 ALUMINIUM        Override Reduce only because duplicate_instrum...
 AUDJPY           Override Reduce only because bad_instrument in...
 AUD_micro        Override Reduce only because bad_instrument in...
 BBCOMM           Override Reduce only because bad_instrument in...
 BOBL             Override Reduce only because bad_instrument in...
-BONO             Override Reduce only because bad_instrument in...
 BOVESPA          Override Reduce only because bad_instrument in...
 BTP3             Override Reduce only because bad_instrument in...
 BUTTER           Override Reduce only because bad_instrument in...
 CAD2             Override Reduce only because bad_instrument in...
 CAD5             Override Reduce only because bad_instrument in...
 CAD_micro        Override Reduce only because duplicate_instrum...
-CH10             Override Reduce only because bad_instrument in...
 CHEESE           Override Reduce only because bad_instrument in...
 CHFJPY           Override Reduce only because bad_instrument in...
 CHF_micro        Override Reduce only because duplicate_instrum...
@@ -600,27 +1553,22 @@ EUROSTX-LARGE    Override Reduce only because bad_instrument in...
 EUROSTX-SMALL    Override Reduce only because bad_instrument in...
 FED              Override Reduce only because bad_instrument in...
 GAS-PEN          Override Reduce only because duplicate_instrum...
-GASOILINE_micro  Override Reduce only because duplicate_instrum...
 GAS_US_mini      Override Reduce only because bad_instrument in...
 GBPCHF           Override Reduce only because bad_instrument in...
 GBPEUR           Override Reduce only because bad_instrument in...
 GBPJPY           Override Reduce only because bad_instrument in...
 GBP_micro        Override Reduce only because duplicate_instrum...
-GICS             Override Reduce only because bad_instrument in...
+HIGHYIELD        Override Reduce only because bad_instrument in...
 HOUSE-US         Override Reduce only because bad_instrument in...
+IG               Override Reduce only because bad_instrument in...
 INR              Override Reduce only because bad_instrument in...
-IRS              Override Reduce only because bad_instrument in...
-JP-REALESTATE    Override Reduce only because bad_instrument in...
 JPY_mini         Override Reduce only because duplicate_instrum...
 KRWUSD           Override Reduce only because bad_instrument in...
-LEAD_LME         Override Reduce only because bad_instrument in...
-MILKDRY          Override Reduce only because bad_instrument in...
 MILKWET          Override Reduce only because bad_instrument in...
 MUMMY            Override Reduce only because bad_instrument in...
 NOK              Override Reduce only because bad_instrument in...
 OATIES           Override Reduce only because bad_instrument in...
 OMX              Override Reduce only because bad_instrument in...
-PLN              Override Reduce only because bad_instrument in...
 SARONA           Override Reduce only because bad_instrument in...
 SEK              Override Reduce only because bad_instrument in...
 SGD_mini         Override Reduce only because bad_instrument in...
@@ -639,6 +1587,7 @@ US3              Override Reduce only because bad_instrument in...
 US5              Override Reduce only because bad_instrument in...
 VNKI             Override Reduce only because bad_instrument in...
 WHEAT_ICE        Override Reduce only because duplicate_instrum...
+WHEAT_mini       Override Reduce only because duplicate_instrum...
 WHEY             Override Reduce only because bad_instrument in...
 SOYBEAN          Override Reduce only because duplicate_instrum...
 COCOA            Override Reduce only because duplicate_instrum...
@@ -678,27 +1627,27 @@ run_daily_fx_and_contract_updates                   True         False          
 run_daily_update_multiple_adjusted_prices           True         False          True
 run_stack_handler                                  False          True          True
 run_reports                                         True         False          True
-run_backups                                         True         False          True
+run_backups                                         True         False         False
 run_cleaners                                        True         False          True
 run_systems                                         True         False          True
 run_strategy_order_generator                        True         False          True
 
 
-===============================================================================================================
-                                           Status of process control                                           
-===============================================================================================================
+================================================================================================================
+                                           Status of process control                                            
+================================================================================================================
 
-                                                         start                  end status     PID      running
-run_backups                                2026-12-01 19:49:10  2026-12-01 19:51:12     GO       0  not running
-run_capital_update                         2026-12-01 01:00:02  2026-12-01 19:00:03     GO       0  not running
-run_cleaners                               2026-12-01 19:48:10  2026-12-01 19:48:11     GO       0  not running
-run_daily_fx_and_contract_updates          2026-12-01 14:30:04  2026-12-01 14:38:19     GO       0  not running
-run_daily_prices_updates                   2026-12-01 15:00:04  2026-12-01 15:48:19     GO       0  not running
-run_daily_update_multiple_adjusted_prices  2026-12-01 15:49:05  2026-12-01 15:49:22     GO       0  not running
-run_reports                                2026-12-01 19:48:09  2026-11-30 20:18:29     GO  172323      running
-run_stack_handler                          2026-12-01 00:10:02  2026-12-01 19:45:00     GO       0  not running
-run_strategy_order_generator               2026-12-01 19:46:13  2026-12-01 19:47:22     GO       0  not running
-run_systems                                2026-12-01 19:30:13  2026-12-01 19:43:19     GO       0  not running
+                                                         start                  end status      PID      running
+run_backups                                2026-12-07 21:38:15  2026-12-07 21:40:53     GO        0  not running
+run_capital_update                         2026-12-09 01:00:03  2026-12-09 19:00:04     GO        0  not running
+run_cleaners                               2026-12-09 19:48:10  2026-12-09 14:23:10     GO  2681739      running
+run_daily_fx_and_contract_updates          2026-12-09 14:30:03  2026-12-09 14:38:46     GO        0  not running
+run_daily_prices_updates                   2026-12-09 15:00:03  2026-12-09 15:55:22     GO        0  not running
+run_daily_update_multiple_adjusted_prices  2026-12-09 15:56:05  2026-12-09 15:56:22     GO        0  not running
+run_reports                                2026-12-09 19:48:09  2026-12-08 20:19:34     GO  2694892      running
+run_stack_handler                          2026-12-09 00:10:02  2026-12-09 19:45:00     GO        0  not running
+run_strategy_order_generator               2026-12-09 19:46:14  2026-12-09 19:47:23     GO        0  not running
+run_systems                                2026-12-09 19:30:13  2026-12-09 19:43:35     GO        0  not running
 
 
 ========================================================================================================================================================
@@ -706,45 +1655,45 @@ run_systems                                2026-12-01 19:30:13  2026-12-01 19:43
 ========================================================================================================================================================
 
                                                                           process_name              last_start                last_end currently_running
-liquidity_report                                                           run_reports 2026-11-30 19:54:28.839 2026-11-30 19:55:35.038             False
-instrument_risk_report                                                     run_reports 2026-11-30 19:55:35.041 2026-11-30 19:56:29.673             False
-min_capital                                                                run_reports 2026-11-30 19:56:29.681 2026-11-30 19:57:24.422             False
-duplicate_market                                                           run_reports 2026-11-30 19:57:24.424 2026-11-30 19:59:53.132             False
-remove_markets_report                                                      run_reports 2026-11-30 19:59:53.135 2026-11-30 20:02:01.928             False
-market_monitor_report                                                      run_reports 2026-11-30 20:02:01.930 2026-11-30 20:06:16.151             False
-account_curve_report                                                       run_reports 2026-11-30 20:06:16.155 2026-11-30 20:06:16.416             False
-generate_force_roll_orders                                           run_stack_handler 2026-12-01 00:10:10.508 2026-12-01 00:10:11.235             False
-strategy_allocation                                                 run_capital_update 2026-12-01 01:00:09.141 2026-12-01 01:00:09.180             False
-update_fx_prices                                     run_daily_fx_and_contract_updates 2026-12-01 14:30:04.561 2026-12-01 14:30:41.661             False
-update_sampled_contracts                             run_daily_fx_and_contract_updates 2026-12-01 14:30:41.664 2026-12-01 14:38:19.112             False
-update_historical_prices                                      run_daily_prices_updates 2026-12-01 15:00:04.529 2026-12-01 15:48:18.979             False
-update_multiple_adjusted_prices              run_daily_update_multiple_adjusted_prices 2026-12-01 15:49:06.295 2026-12-01 15:49:22.034             False
-update_total_capital                                                run_capital_update 2026-12-01 19:00:03.671 2026-12-01 19:00:03.848             False
-refresh_additional_sampling_all_instruments                          run_stack_handler 2026-12-01 19:10:59.427 2026-12-01 19:11:20.182             False
-jensen_system                                                              run_systems 2026-12-01 19:30:14.340 2026-12-01 19:43:19.283             False
-spawn_children_from_new_instrument_orders                            run_stack_handler 2026-12-01 19:44:58.404 2026-12-01 19:44:58.406             False
-create_broker_orders_from_contract_orders                            run_stack_handler 2026-12-01 19:44:58.408 2026-12-01 19:44:58.414             False
-process_fills_stack                                                  run_stack_handler 2026-12-01 19:44:58.416 2026-12-01 19:44:58.421             False
-handle_completed_orders                                              run_stack_handler 2026-12-01 19:44:58.422 2026-12-01 19:44:58.424             False
-check_external_position_break                                        run_stack_handler 2026-12-01 19:44:58.931 2026-12-01 19:45:00.642             False
-safe_stack_removal                                                   run_stack_handler 2026-12-01 19:45:00.644 2026-12-01 19:45:00.671             False
-jensen_system                                             run_strategy_order_generator 2026-12-01 19:46:14.378 2026-12-01 19:47:21.918             False
-slippage_report                                                            run_reports 2026-12-01 19:48:10.223 2026-12-01 19:50:15.224             False
-clean_backtest_states                                                     run_cleaners 2026-12-01 19:48:11.138 2026-12-01 19:48:11.143             False
-clean_echo_files                                                          run_cleaners 2026-12-01 19:48:11.147 2026-12-01 19:48:11.152             False
-clean_log_files                                                           run_cleaners 2026-12-01 19:48:11.154 2026-12-01 19:48:11.155             False
-backup_db_to_csv                                                           run_backups 2026-12-01 19:49:10.790 2026-12-01 19:51:07.843             False
-costs_report                                                               run_reports 2026-12-01 19:50:15.225 2026-12-01 19:50:49.145             False
-roll_report                                                                run_reports 2026-12-01 19:50:49.146 2026-12-01 19:51:05.055             False
-daily_pandl_report                                                         run_reports 2026-12-01 19:51:05.057 2026-12-01 19:51:37.100             False
-backup_mongo_data_as_dump                                                  run_backups 2026-12-01 19:51:07.846 2026-12-01 19:51:07.946             False
-backup_files                                                               run_backups 2026-12-01 19:51:07.949 2026-12-01 19:51:11.638             False
-backup_parquet                                                             run_backups 2026-12-01 19:51:11.645 2026-12-01 19:51:12.049             False
-reconcile_report                                                           run_reports 2026-12-01 19:51:37.103 2026-12-01 19:51:48.124             False
-trade_report                                                               run_reports 2026-12-01 19:51:48.126 2026-12-01 19:51:48.774             False
-strategy_report                                                            run_reports 2026-12-01 19:51:48.777 2026-12-01 19:52:30.441             False
-risk_report                                                                run_reports 2026-12-01 19:52:30.449 2026-12-01 19:54:10.462             False
-status_report                                                              run_reports 2026-12-01 19:54:10.471 2026-11-30 19:54:28.837              True
+clean_log_files                                                           run_cleaners 2026-12-05 19:48:10.473 2026-12-05 19:48:10.475             False
+backup_db_to_csv                                                           run_backups 2026-12-07 21:38:16.337 2026-12-07 21:40:10.857             False
+backup_mongo_data_as_dump                                                  run_backups 2026-12-07 21:40:10.863 2026-12-07 21:40:10.987             False
+backup_files                                                               run_backups 2026-12-07 21:40:10.994 2026-12-07 21:40:52.426             False
+backup_parquet                                                             run_backups 2026-12-07 21:40:52.433 2026-12-07 21:40:52.779             False
+liquidity_report                                                           run_reports 2026-12-08 19:55:07.338 2026-12-08 19:56:16.126             False
+instrument_risk_report                                                     run_reports 2026-12-08 19:56:16.129 2026-12-08 19:57:15.840             False
+min_capital                                                                run_reports 2026-12-08 19:57:15.849 2026-12-08 19:58:13.938             False
+duplicate_market                                                           run_reports 2026-12-08 19:58:13.942 2026-12-08 20:00:48.873             False
+remove_markets_report                                                      run_reports 2026-12-08 20:00:48.881 2026-12-08 20:03:04.530             False
+market_monitor_report                                                      run_reports 2026-12-08 20:03:04.533 2026-12-08 20:07:16.384             False
+account_curve_report                                                       run_reports 2026-12-08 20:07:16.393 2026-12-08 20:07:16.664             False
+generate_force_roll_orders                                           run_stack_handler 2026-12-09 00:10:10.843 2026-12-09 00:10:11.577             False
+strategy_allocation                                                 run_capital_update 2026-12-09 01:00:09.725 2026-12-09 01:00:09.764             False
+update_fx_prices                                     run_daily_fx_and_contract_updates 2026-12-09 14:30:04.111 2026-12-09 14:30:34.916             False
+update_sampled_contracts                             run_daily_fx_and_contract_updates 2026-12-09 14:30:34.918 2026-12-09 14:38:46.175             False
+update_historical_prices                                      run_daily_prices_updates 2026-12-09 15:00:04.043 2026-12-09 15:55:22.383             False
+update_multiple_adjusted_prices              run_daily_update_multiple_adjusted_prices 2026-12-09 15:56:06.326 2026-12-09 15:56:21.812             False
+update_total_capital                                                run_capital_update 2026-12-09 19:00:04.177 2026-12-09 19:00:04.331             False
+refresh_additional_sampling_all_instruments                          run_stack_handler 2026-12-09 19:10:40.614 2026-12-09 19:11:00.170             False
+jensen_system                                                              run_systems 2026-12-09 19:30:14.370 2026-12-09 19:43:35.076             False
+spawn_children_from_new_instrument_orders                            run_stack_handler 2026-12-09 19:44:57.945 2026-12-09 19:44:57.951             False
+create_broker_orders_from_contract_orders                            run_stack_handler 2026-12-09 19:44:57.952 2026-12-09 19:44:57.955             False
+process_fills_stack                                                  run_stack_handler 2026-12-09 19:44:57.956 2026-12-09 19:44:57.961             False
+handle_completed_orders                                              run_stack_handler 2026-12-09 19:44:57.962 2026-12-09 19:44:57.964             False
+check_external_position_break                                        run_stack_handler 2026-12-09 19:44:58.473 2026-12-09 19:45:00.330             False
+safe_stack_removal                                                   run_stack_handler 2026-12-09 19:45:00.337 2026-12-09 19:45:00.375             False
+jensen_system                                             run_strategy_order_generator 2026-12-09 19:46:14.814 2026-12-09 19:47:23.305             False
+slippage_report                                                            run_reports 2026-12-09 19:48:10.448 2026-12-09 19:50:13.293             False
+clean_backtest_states                                                     run_cleaners 2026-12-09 19:48:11.282 2026-12-09 19:48:11.352             False
+clean_echo_files                                                          run_cleaners 2026-12-09 19:48:11.354 2026-12-05 19:48:10.472              True
+costs_report                                                               run_reports 2026-12-09 19:50:13.301 2026-12-09 19:50:46.828             False
+roll_report                                                                run_reports 2026-12-09 19:50:46.831 2026-12-09 19:51:02.573             False
+daily_pandl_report                                                         run_reports 2026-12-09 19:51:02.574 2026-12-09 19:51:34.590             False
+reconcile_report                                                           run_reports 2026-12-09 19:51:34.593 2026-12-09 19:51:46.078             False
+trade_report                                                               run_reports 2026-12-09 19:51:46.080 2026-12-09 19:51:46.927             False
+strategy_report                                                            run_reports 2026-12-09 19:51:46.929 2026-12-09 19:52:27.382             False
+risk_report                                                                run_reports 2026-12-09 19:52:27.389 2026-12-09 19:54:21.031             False
+status_report                                                              run_reports 2026-12-09 19:54:21.038 2026-12-08 19:55:07.334              True
 
 
 =========================================================================================================
