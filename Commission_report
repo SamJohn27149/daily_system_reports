@@ -1,231 +1,231 @@
 
 ********************************************************************************
-Commission report produced on 11/12/2026 20:07 from 11/12/2026 20:07 to 11/12/2026 20:07
+Commission report produced on 15/12/2026 20:05 from 15/12/2026 20:05 to 15/12/2026 20:05
 ********************************************************************************
 
 
 Commissions report, columns are commissions from configuration, broker, and ratio:
 
 
-============================================================
-  Commissions in base currency, configure and from broker   
-============================================================
+=========================================================
+ Commissions in base currency, configure and from broker 
+=========================================================
 
-                configured    broker                    diff
-CHFJPY               329.4  345.2243                 15.8243
-AUDJPY               329.4  345.2243                 15.8243
-COAL                  1.05      9.75                     8.7
-COAL-GEORDIE          1.05      9.75                     8.7
-EUA                    3.0       6.0                     3.0
-CRUDE_ICE              0.0       2.4                     2.4
-BRENT_W               1.05       2.4                    1.35
-BOVESPA               0.85      2.12                    1.27
-CHF                    1.5      2.46                    0.96
-COCOA_LDN              1.0       1.7                     0.7
-COPPER-mini           1.87      2.36                    0.49
-EURCAD            3.047854    3.1684                0.120546
-CRUDE_W_micro         0.77      0.86                    0.09
-CORN                  2.97      3.01                    0.04
-COPPER                2.47      2.51                    0.04
-CORN_mini              1.9      1.92                    0.02
-EU-BANKS               2.0       2.0                     0.0
-EU-BASIC               2.0       2.0                     0.0
-EU-DJ-TECH             2.0       2.0                     0.0
-EU-CHEM                2.0       2.0                     0.0
-EU-CONSTRUCTION        2.0       2.0                     0.0
-EU-DIV30               2.0       2.0                     0.0
-EU-DJ-OIL              2.0       2.0                     0.0
-AEX                    2.8       2.8                     0.0
-EU-DJ-TELECOM          2.0       2.0                     0.0
-EU-OIL                 2.0       2.0                     0.0
-EURO600                2.0       2.0                     0.0
-EU-UTILS               2.0       2.0                     0.0
-EU-TRAVEL              2.0       2.0                     0.0
-EU-TECH                2.0       2.0                     0.0
-EU-RETAIL              2.0       2.0                     0.0
-EU-REALESTATE          2.0       2.0                     0.0
-EU-MID                 2.0       2.0                     0.0
-EU-DJ-UTIL             2.0       2.0                     0.0
-EU-MEDIA               2.0       2.0                     0.0
-EU-INSURE              2.0       2.0                     0.0
-EU-HOUSE               2.0       2.0                     0.0
-EU-HEALTH              2.0       2.0                     0.0
-EU-FOOD                2.0       2.0                     0.0
-DJSTX-SMALL            2.0       2.0                     0.0
-EU-AUTO                2.0       2.0                     0.0
-EUROSTX                2.0       2.0                     0.0
-DAX                    0.4       0.4                     0.0
-CNH                   11.2      11.2                     0.0
-BOBL                   2.0       2.0                     0.0
-BTP                    2.0       2.0                     0.0
-BTP3                   2.0       2.0                     0.0
-BUXL                   2.0       2.0                     0.0
-CAC                    2.0       2.0                     0.0
-CAD5                   2.4       2.4                     0.0
-CANOLA                 2.4       2.4                     0.0
-CHINAA-CON             2.4       2.4                     0.0
-CAD2                   2.4       2.4                     0.0
-CNH-onshore            1.8       1.8                     0.0
-EURAUD            3.430058  3.425214               -0.004844
-DOW_mini              2.25      2.24                   -0.01
-CRUDE_W_mini          2.07      2.06                   -0.01
-CAD_micro             0.41       0.4                   -0.01
-AUD_micro             0.41       0.4                   -0.01
-CHF_micro             0.41       0.4                   -0.01
-EUR_micro             0.41       0.4                   -0.01
-DOW                   0.62      0.61                   -0.01
-EUR_mini              1.37      1.36                   -0.01
-COFFEE                2.97      2.96                   -0.01
-CHEESE                2.97      2.96                   -0.01
-EUR                   2.47      2.46                   -0.01
-BRE                   2.47      2.46                   -0.01
-DX                    2.22      2.21                   -0.01
-COCOA                 2.97      2.96                   -0.01
-BUTTER                2.97      2.96                   -0.01
-AUD                   2.47      2.46                   -0.01
-COTTON2               2.97      2.96                   -0.01
-CAD                   2.47      2.46                   -0.01
-CRUDE_W               2.37      2.36                   -0.01
-EURCHF            2.388673   2.34323               -0.045444
-BBCOMM                1.87      1.61                   -0.26
-COPPER-micro          1.47      0.96                   -0.51
-NIKKEI                 JPY     Error     One or both missing
-SOFR                   USD     Error     One or both missing
-SGD_mini               SGD     Error     One or both missing
-SGX                    SGD     Error     One or both missing
-SHATZ                  EUR     Error     One or both missing
-SILVER                 USD     Error     One or both missing
-SMI                    CHF     Error     One or both missing
-SMI-MID                CHF     Error     One or both missing
-SONIA3                 GBP     Error     One or both missing
-NIKKEI400              JPY     Error     One or both missing
-SOYBEAN                USD     Error     One or both missing
-SOYBEAN_mini           USD     Error     One or both missing
-SOYMEAL                USD     Error     One or both missing
-SOYOIL                 USD     Error     One or both missing
-SP400                  USD     Error     One or both missing
-SP500                  USD     Error     One or both missing
-SEK                    USD     Error     One or both missing
-SARONA                 CHF     Error     One or both missing
-RUSSELL_mini           USD     Error     One or both missing
-RUSSELL                USD     Error     One or both missing
-RUBBER                 USD     Error     One or both missing
-ROBUSTA                USD     Error     One or both missing
-RICE                   USD     Error     One or both missing
-REDWHEAT               USD     Error     One or both missing
-R1000                  USD     Error     One or both missing
-PLN                    USD     Error     One or both missing
-PLAT                   USD     Error     One or both missing
-PALLAD                 USD     Error     One or both missing
-OMX                    EUR     Error     One or both missing
-OJ                     USD     Error     One or both missing
-OATIES                 USD     Error     One or both missing
-OAT                    EUR     Error     One or both missing
-NZD                    USD     Error     One or both missing
-SP500_micro            USD     Error     One or both missing
-SPI200                 AUD     Error     One or both missing
-STEEL                  USD     Error     One or both missing
-US10U                  USD     Error     One or both missing
-YENEUR                 JPY     Error     One or both missing
-WHEY                   USD     Error     One or both missing
-WHEAT_mini             USD     Error     One or both missing
-WHEAT_ICE              GBP     Error     One or both missing
-WHEAT                  USD     Error     One or both missing
-VNKI                   JPY     Error     One or both missing
-VIX_mini               USD     Error     One or both missing
-VIX                    USD     Error     One or both missing
-V2X                    EUR     Error     One or both missing
-US5                    USD     Error     One or both missing
-US30                   USD     Error     One or both missing
-US3                    USD     Error     One or both missing
-US20                   USD     Error     One or both missing
-US2                    USD     Error     One or both missing
-US10                   USD     Error     One or both missing
-SUGAR_WHITE            USD     Error     One or both missing
-US-UTILS               USD     Error     One or both missing
-US-TECH                USD     Error     One or both missing
-US-STAPLES             USD     Error     One or both missing
-US-REALESTATE          USD     Error     One or both missing
-US-PROPERTY            USD     Error     One or both missing
-US-MATERIAL            USD     Error     One or both missing
-US-INDUSTRY            USD     Error     One or both missing
-US-HEALTH              USD     Error     One or both missing
-US-FINANCE             USD     Error     One or both missing
-US-ENERGY              USD     Error     One or both missing
-US-DISCRETE            USD     Error     One or both missing
-TOPIX                  JPY     Error     One or both missing
-SWISSLEAD              CHF     Error     One or both missing
-SUGAR16                USD     Error     One or both missing
-NOK                    USD     Error     One or both missing
-ZAR                    USD     Error     One or both missing
-BONO                   EUR     Error     One or both missing
-GAS-PEN                USD     Error     One or both missing
-GOLD-mini              USD     Error     One or both missing
-GOLD_micro             USD     Error     One or both missing
-GOLD                   USD     Error     One or both missing
-GILT                   GBP     Error     One or both missing
-GICS                   USD     Error     One or both missing
-GBPJPY                 JPY     Error     One or both missing
-GBPEUR                 GBP     Error     One or both missing
-GBPCHF                 CHF     Error     One or both missing
-GBP_micro              USD     Error     One or both missing
-GBP                    USD     Error     One or both missing
-GASOILINE_micro        USD     Error     One or both missing
-GASOILINE_ICE          USD     Error     One or both missing
-GASOILINE              USD     Error     One or both missing
-GASOIL                 USD     Error     One or both missing
-GAS-LAST               USD     Error     One or both missing
-HANG_mini              HKD     Error     One or both missing
-GAS_US_mini            USD     Error     One or both missing
-GAS_US                 USD     Error     One or both missing
-FTSETAIWAN             USD     Error     One or both missing
-FTSECHINAA             USD     Error     One or both missing
-FTSE250                GBP     Error     One or both missing
-FTSE100                GBP     Error     One or both missing
-FEEDCOW                USD     Error     One or both missing
-FED                    USD     Error     One or both missing
-FANG                   USD     Error     One or both missing
-EUROSTX-SMALL          EUR     Error     One or both missing
-EUROSTX-LARGE          EUR     Error     One or both missing
-COPPER_LME             USD     Error     One or both missing
-CH10                   CHF     Error     One or both missing
-BUND                   EUR     Error     One or both missing
-NASDAQ_micro           USD     Error     One or both missing
-HANG                   HKD     Error     One or both missing
-HANGTECH               HKD     Error     One or both missing
-JPY_mini               USD     Error     One or both missing
-NASDAQ                 USD     Error     One or both missing
-MXP                    USD     Error     One or both missing
-MUMMY                  JPY     Error     One or both missing
-MSCIWORLD              USD     Error     One or both missing
-MSCISING               SGD     Error     One or both missing
-MSCIEAFA               USD     Error     One or both missing
-MILLWHEAT              EUR     Error     One or both missing
-MILKWET                USD     Error     One or both missing
-MILKDRY                USD     Error     One or both missing
-MILK                   USD     Error     One or both missing
-LUMBER-new             USD     Error     One or both missing
-LIVECOW                USD     Error     One or both missing
-LEANHOG                USD     Error     One or both missing
-HANGENT                HKD     Error     One or both missing
-KRWUSD                 USD     Error     One or both missing
-JPY                    USD     Error     One or both missing
-JP-REALESTATE          JPY     Error     One or both missing
-HANGENT_mini           HKD     Error     One or both missing
-HEATOIL                USD     Error     One or both missing
-HEATOIL-ICE            USD     Error     One or both missing
-HIGHYIELD              USD     Error     One or both missing
-HOUSE-US               USD     Error     One or both missing
-IBEX                   EUR     Error     One or both missing
-IG                     USD     Error     One or both missing
-INR                    USD     Error     One or both missing
-IRON                   USD     Error     One or both missing
-IRS                    USD     Error     One or both missing
-JGB                    JPY     Error     One or both missing
-JGB-SGX-mini           JPY     Error     One or both missing
-CZK                    USD            Currency doesn't match
-CAD10                  CAD            Currency doesn't match
-ALUMINIUM              USD            Currency doesn't match
+                configured broker                    diff
+COPPER_LME             USD  Error     One or both missing
+AEX                    EUR         Currency doesn't match
+NOK                    USD         Currency doesn't match
+MILLWHEAT              EUR         Currency doesn't match
+MSCIEAFA               USD         Currency doesn't match
+MSCISING               SGD         Currency doesn't match
+MSCIWORLD              USD         Currency doesn't match
+MUMMY                  JPY         Currency doesn't match
+MXP                    USD         Currency doesn't match
+NASDAQ                 USD         Currency doesn't match
+NASDAQ_micro           USD         Currency doesn't match
+NIKKEI                 JPY         Currency doesn't match
+NIKKEI400              JPY         Currency doesn't match
+NZD                    USD         Currency doesn't match
+RUSSELL                USD         Currency doesn't match
+OAT                    EUR         Currency doesn't match
+OATIES                 USD         Currency doesn't match
+OJ                     USD         Currency doesn't match
+OMX                    EUR         Currency doesn't match
+PALLAD                 USD         Currency doesn't match
+PLAT                   USD         Currency doesn't match
+PLN                    USD         Currency doesn't match
+R1000                  USD         Currency doesn't match
+REDWHEAT               USD         Currency doesn't match
+RICE                   USD         Currency doesn't match
+ROBUSTA                USD         Currency doesn't match
+MILKWET                USD         Currency doesn't match
+MILKDRY                USD         Currency doesn't match
+MILK                   USD         Currency doesn't match
+LUMBER-new             USD         Currency doesn't match
+GOLD-mini              USD         Currency doesn't match
+HANG                   HKD         Currency doesn't match
+HANG_mini              HKD         Currency doesn't match
+HANGTECH               HKD         Currency doesn't match
+HANGENT                HKD         Currency doesn't match
+HANGENT_mini           HKD         Currency doesn't match
+HEATOIL                USD         Currency doesn't match
+HEATOIL-ICE            USD         Currency doesn't match
+HIGHYIELD              USD         Currency doesn't match
+HOUSE-US               USD         Currency doesn't match
+IBEX                   EUR         Currency doesn't match
+IG                     USD         Currency doesn't match
+INR                    USD         Currency doesn't match
+IRON                   USD         Currency doesn't match
+IRS                    USD         Currency doesn't match
+JGB                    JPY         Currency doesn't match
+JGB-SGX-mini           JPY         Currency doesn't match
+JP-REALESTATE          JPY         Currency doesn't match
+JPY                    USD         Currency doesn't match
+JPY_mini               USD         Currency doesn't match
+KRWUSD                 USD         Currency doesn't match
+LEANHOG                USD         Currency doesn't match
+LIVECOW                USD         Currency doesn't match
+RUBBER                 USD         Currency doesn't match
+RUSSELL_mini           USD         Currency doesn't match
+GOLD                   USD         Currency doesn't match
+SARONA                 CHF         Currency doesn't match
+US-INDUSTRY            USD         Currency doesn't match
+US-MATERIAL            USD         Currency doesn't match
+US-PROPERTY            USD         Currency doesn't match
+US-REALESTATE          USD         Currency doesn't match
+US-STAPLES             USD         Currency doesn't match
+US-TECH                USD         Currency doesn't match
+US-UTILS               USD         Currency doesn't match
+US10                   USD         Currency doesn't match
+US10U                  USD         Currency doesn't match
+US2                    USD         Currency doesn't match
+US20                   USD         Currency doesn't match
+US3                    USD         Currency doesn't match
+US30                   USD         Currency doesn't match
+US5                    USD         Currency doesn't match
+V2X                    EUR         Currency doesn't match
+VIX                    USD         Currency doesn't match
+VIX_mini               USD         Currency doesn't match
+VNKI                   JPY         Currency doesn't match
+WHEAT                  USD         Currency doesn't match
+WHEAT_ICE              GBP         Currency doesn't match
+WHEAT_mini             USD         Currency doesn't match
+WHEY                   USD         Currency doesn't match
+YENEUR                 JPY         Currency doesn't match
+US-HEALTH              USD         Currency doesn't match
+US-FINANCE             USD         Currency doesn't match
+US-ENERGY              USD         Currency doesn't match
+SOYBEAN_mini           USD         Currency doesn't match
+SEK                    USD         Currency doesn't match
+SGD_mini               SGD         Currency doesn't match
+SGX                    SGD         Currency doesn't match
+SHATZ                  EUR         Currency doesn't match
+SILVER                 USD         Currency doesn't match
+SMI                    CHF         Currency doesn't match
+SMI-MID                CHF         Currency doesn't match
+SOFR                   USD         Currency doesn't match
+SONIA3                 GBP         Currency doesn't match
+SOYBEAN                USD         Currency doesn't match
+SOYMEAL                USD         Currency doesn't match
+US-DISCRETE            USD         Currency doesn't match
+SOYOIL                 USD         Currency doesn't match
+SP400                  USD         Currency doesn't match
+SP500                  USD         Currency doesn't match
+SP500_micro            USD         Currency doesn't match
+SPI200                 AUD         Currency doesn't match
+STEEL                  USD         Currency doesn't match
+SUGAR_WHITE            USD         Currency doesn't match
+SUGAR16                USD         Currency doesn't match
+SWISSLEAD              CHF         Currency doesn't match
+TOPIX                  JPY         Currency doesn't match
+GOLD_micro             USD         Currency doesn't match
+GILT                   GBP         Currency doesn't match
+ALUMINIUM              USD         Currency doesn't match
+CHFJPY                 JPY         Currency doesn't match
+CNH                    CNH         Currency doesn't match
+CNH-onshore            USD         Currency doesn't match
+COAL                   USD         Currency doesn't match
+COAL-GEORDIE           USD         Currency doesn't match
+COCOA                  USD         Currency doesn't match
+COCOA_LDN              GBP         Currency doesn't match
+COFFEE                 USD         Currency doesn't match
+COPPER                 USD         Currency doesn't match
+COPPER-micro           USD         Currency doesn't match
+COPPER-mini            USD         Currency doesn't match
+CORN                   USD         Currency doesn't match
+CORN_mini              USD         Currency doesn't match
+COTTON2                USD         Currency doesn't match
+CRUDE_ICE              USD         Currency doesn't match
+CRUDE_W                USD         Currency doesn't match
+CRUDE_W_micro          USD         Currency doesn't match
+CRUDE_W_mini           USD         Currency doesn't match
+CZK                    USD         Currency doesn't match
+DAX                    EUR         Currency doesn't match
+DJSTX-SMALL            EUR         Currency doesn't match
+DOW                    USD         Currency doesn't match
+DOW_mini               USD         Currency doesn't match
+DX                     USD         Currency doesn't match
+CHINAA-CON             USD         Currency doesn't match
+CHF_micro              USD         Currency doesn't match
+GICS                   USD         Currency doesn't match
+CHF                    USD         Currency doesn't match
+AUD                    USD         Currency doesn't match
+AUD_micro              USD         Currency doesn't match
+AUDJPY                 JPY         Currency doesn't match
+BBCOMM                 USD         Currency doesn't match
+BOBL                   EUR         Currency doesn't match
+BONO                   EUR         Currency doesn't match
+BOVESPA                USD         Currency doesn't match
+BRE                    USD         Currency doesn't match
+BRENT_W                USD         Currency doesn't match
+BTP                    EUR         Currency doesn't match
+BTP3                   EUR         Currency doesn't match
+BUND                   EUR         Currency doesn't match
+BUTTER                 USD         Currency doesn't match
+BUXL                   EUR         Currency doesn't match
+CAC                    EUR         Currency doesn't match
+CAD                    USD         Currency doesn't match
+CAD_micro              USD         Currency doesn't match
+CAD10                  CAD         Currency doesn't match
+CAD2                   CAD         Currency doesn't match
+CAD5                   CAD         Currency doesn't match
+CANOLA                 CAD         Currency doesn't match
+CH10                   CHF         Currency doesn't match
+CHEESE                 USD         Currency doesn't match
+EU-AUTO                EUR         Currency doesn't match
+EU-BANKS               EUR         Currency doesn't match
+EU-BASIC               EUR         Currency doesn't match
+EU-CHEM                EUR         Currency doesn't match
+EUROSTX                EUR         Currency doesn't match
+EUROSTX-LARGE          EUR         Currency doesn't match
+EUROSTX-SMALL          EUR         Currency doesn't match
+FANG                   USD         Currency doesn't match
+FED                    USD         Currency doesn't match
+FEEDCOW                USD         Currency doesn't match
+FTSE100                GBP         Currency doesn't match
+FTSE250                GBP         Currency doesn't match
+FTSECHINAA             USD         Currency doesn't match
+FTSETAIWAN             USD         Currency doesn't match
+GAS_US                 USD         Currency doesn't match
+GAS_US_mini            USD         Currency doesn't match
+GAS-LAST               USD         Currency doesn't match
+GAS-PEN                USD         Currency doesn't match
+GASOIL                 USD         Currency doesn't match
+GASOILINE              USD         Currency doesn't match
+GASOILINE_ICE          USD         Currency doesn't match
+GASOILINE_micro        USD         Currency doesn't match
+GBP                    USD         Currency doesn't match
+GBP_micro              USD         Currency doesn't match
+GBPCHF                 CHF         Currency doesn't match
+GBPEUR                 GBP         Currency doesn't match
+GBPJPY                 JPY         Currency doesn't match
+EURO600                EUR         Currency doesn't match
+EURCHF                 CHF         Currency doesn't match
+EURCAD                 CAD         Currency doesn't match
+EU-MEDIA               EUR         Currency doesn't match
+EU-CONSTRUCTION        EUR         Currency doesn't match
+EU-DIV30               EUR         Currency doesn't match
+EU-DJ-OIL              EUR         Currency doesn't match
+EU-DJ-TECH             EUR         Currency doesn't match
+EU-DJ-TELECOM          EUR         Currency doesn't match
+EU-DJ-UTIL             EUR         Currency doesn't match
+EU-FOOD                EUR         Currency doesn't match
+EU-HEALTH              EUR         Currency doesn't match
+EU-HOUSE               EUR         Currency doesn't match
+EU-INSURE              EUR         Currency doesn't match
+EU-MID                 EUR         Currency doesn't match
+EURAUD                 AUD         Currency doesn't match
+EU-OIL                 EUR         Currency doesn't match
+EU-REALESTATE          EUR         Currency doesn't match
+EU-RETAIL              EUR         Currency doesn't match
+EU-TECH                EUR         Currency doesn't match
+EU-TRAVEL              EUR         Currency doesn't match
+EU-UTILS               EUR         Currency doesn't match
+EUA                    EUR         Currency doesn't match
+EUR                    USD         Currency doesn't match
+EUR_micro              USD         Currency doesn't match
+EUR_mini               USD         Currency doesn't match
+ZAR                    USD         Currency doesn't match
 
 
 ********************************************************************************
