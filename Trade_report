@@ -1,179 +1,254 @@
 
 ********************************************************************************
-Trades report produced on 15/12/2026 19:50 from 14/12/2026 19:50 to 15/12/2026 19:50
+Trades report produced on 17/12/2026 19:51 from 16/12/2026 19:51 to 17/12/2026 19:51
 ********************************************************************************
 
 
 
-=================================================================================================
-                                          Broker orders                                          
-=================================================================================================
+=====================================================================================================
+                                            Broker orders                                            
+=====================================================================================================
 
-     instrument_code          strategy_name contract_date       fill_datetime  fill  filled_price
-3906             CHF  _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:13:21  [-1]       1.16790
-3899             CHF  _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:10:21  [-1]       1.16740
-3909             CHF  _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:13:26  [-1]       1.16795
-3910             CHF  _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:13:29  [-1]       1.16795
-3908             GBP  _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:13:22  [-1]       1.28730
-3901             GBP  _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:10:28  [-1]       1.28710
-3904         LEANHOG  _ROLL_PSEUDO_STRATEGY    [20270400] 2026-12-15 00:10:48  [-1]      70.95000
-3903         LEANHOG  _ROLL_PSEUDO_STRATEGY    [20270200] 2026-12-15 00:10:47   [1]      61.15000
-3905             MXP          jensen_system    [20270300] 2026-12-15 00:13:20  [-1]       0.05012
-3902             NZD  _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:10:41  [-1]       0.53730
-3898         RUSSELL          jensen_system    [20261200] 2026-12-15 00:10:15   [1]    2655.50000
-3907          YENEUR  _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:13:22  [-1]     173.34000
-3900          YENEUR  _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:10:23  [-1]     173.30000
-
-
-=================================================================================================================================================================
-                                                                             Delays                                                                              
-=================================================================================================================================================================
-
-     instrument_code          strategy_name parent_reference_datetime             submit_datetime        fill_datetime submit_minus_generated filled_minus_submit
-3898         RUSSELL          jensen_system       2026-12-11 00:00:00  2026-12-15 00:10:14.368000  2026-12-15 00:10:15             346214.368               0.632
-3904         LEANHOG  _ROLL_PSEUDO_STRATEGY       2026-12-12 23:00:00  2026-12-15 00:10:48.300000  2026-12-15 00:10:48               177048.3                 NaN
-3903         LEANHOG  _ROLL_PSEUDO_STRATEGY       2026-12-12 23:00:00  2026-12-15 00:10:42.405000  2026-12-15 00:10:47             177042.405               4.595
-3905             MXP          jensen_system       2026-12-11 00:00:00  2026-12-15 00:13:18.847000  2026-12-15 00:13:20             346398.847               1.153
-3906             CHF  _ROLL_PSEUDO_STRATEGY       2026-12-12 23:00:00  2026-12-15 00:13:20.794000  2026-12-15 00:13:21             177200.794               0.206
-3899             CHF  _ROLL_PSEUDO_STRATEGY       2026-12-12 23:00:00  2026-12-15 00:10:16.914000  2026-12-15 00:10:21             177016.914               4.086
-3909             CHF  _ROLL_PSEUDO_STRATEGY       2026-12-12 23:00:00  2026-12-15 00:13:25.805000  2026-12-15 00:13:26             177205.805               0.195
-3910             CHF  _ROLL_PSEUDO_STRATEGY       2026-12-12 23:00:00  2026-12-15 00:13:29.297000  2026-12-15 00:13:29             177209.297                 NaN
-3907          YENEUR  _ROLL_PSEUDO_STRATEGY       2026-12-12 23:00:00  2026-12-15 00:13:21.339000  2026-12-15 00:13:22             177201.339               0.661
-3900          YENEUR  _ROLL_PSEUDO_STRATEGY       2026-12-12 23:00:00  2026-12-15 00:10:23.025000  2026-12-15 00:10:23             177023.025                 NaN
-3908             GBP  _ROLL_PSEUDO_STRATEGY       2026-12-12 23:00:00  2026-12-15 00:13:22.360000  2026-12-15 00:13:22              177202.36                 NaN
-3901             GBP  _ROLL_PSEUDO_STRATEGY       2026-12-12 23:00:00  2026-12-15 00:10:24.493000  2026-12-15 00:10:28             177024.493               3.507
-3902             NZD  _ROLL_PSEUDO_STRATEGY       2026-12-12 23:00:00  2026-12-15 00:10:30.144000  2026-12-15 00:10:41             177030.144              10.856
+     instrument_code          strategy_name contract_date           fill_datetime  fill  filled_price
+3991           CAD10          jensen_system    [20270300] 2026-12-17 00:13:39.000  [-1]       119.690
+3986           CAD10          jensen_system    [20270300] 2026-12-17 00:13:32.000  [-1]       119.690
+3994      CHINAA-CON  _ROLL_PSEUDO_STRATEGY    [20270100] 2026-12-17 10:00:09.000  [-1]      2253.800
+3993      CHINAA-CON  _ROLL_PSEUDO_STRATEGY    [20261200] 2026-12-17 10:00:04.000   [1]      2271.800
+3985              DX          jensen_system    [20270300] 2026-12-17 00:13:31.000   [1]       106.115
+3987          GAS_US          jensen_system    [20270300] 2026-12-17 00:13:33.000   [1]         2.457
+3995        HANGTECH          jensen_system    [20261200] 2026-12-17 10:15:03.000  [-1]      3565.000
+3999            IBEX          jensen_system    [20270100] 2026-12-17 19:45:01.631   [0]           NaN
+3997            IBEX          jensen_system    [20270100] 2026-12-17 19:45:01.557   [0]           NaN
+3996            IBEX          jensen_system    [20270100] 2026-12-17 19:45:01.520   [0]           NaN
+3998            IBEX          jensen_system    [20270100] 2026-12-17 19:45:01.594   [0]           NaN
+3978         LEANHOG          jensen_system    [20270400] 2026-12-17 00:10:23.000  [-1]        68.625
+3992        MSCISING          jensen_system    [20261200] 2026-12-17 09:30:02.000   [1]       424.450
+3983        REDWHEAT          jensen_system    [20270300] 2026-12-17 00:13:30.000  [-1]       602.500
+3989         RUSSELL  _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-17 00:13:35.000  [-1]      2596.900
+3981         RUSSELL  _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-17 00:10:47.000  [-1]      2595.800
+3980         RUSSELL  _ROLL_PSEUDO_STRATEGY    [20261200] 2026-12-17 00:10:45.000   [1]      2577.600
+3988         RUSSELL  _ROLL_PSEUDO_STRATEGY    [20261200] 2026-12-17 00:13:34.000   [1]      2579.600
+3979         SOYMEAL          jensen_system    [20270300] 2026-12-17 00:10:39.000  [-1]       337.100
+3990          SOYOIL          jensen_system    [20270500] 2026-12-17 00:13:39.000   [1]        56.860
+3984          SOYOIL          jensen_system    [20270500] 2026-12-17 00:13:31.000   [1]        56.850
+3982            US20          jensen_system    [20270300] 2026-12-17 00:13:29.000   [1]       107.875
 
 
-====================================================================================================================================================================================================================================
-                                                                                                      Slippage (ticks per lot)                                                                                                      
-====================================================================================================================================================================================================================================
+========================================================================================================================================================================
+                                                                                 Delays                                                                                 
+========================================================================================================================================================================
 
-     instrument_code          strategy_name trade parent_reference_price parent_limit_price mid_price side_price offside_price limit_price filled_price     delay   bid_ask execution versus_limit versus_parent_limit total_trading
-3898         RUSSELL          jensen_system   [1]                 2673.3               None    2655.4     2655.6        2655.2      2655.2       2655.5      17.9      -0.2       0.1         -0.3                 NaN          -0.1
-3904         LEANHOG  _ROLL_PSEUDO_STRATEGY  [-1]                 69.925               None   70.9375     70.925         70.95       70.95        70.95    1.0125   -0.0125     0.025         -0.0                 NaN        0.0125
-3903         LEANHOG  _ROLL_PSEUDO_STRATEGY   [1]                  60.25               None   61.1375      61.15        61.125      61.125        61.15   -0.8875   -0.0125       0.0       -0.025                 NaN       -0.0125
-3905             MXP          jensen_system  [-1]                0.05013               None   0.05012    0.05011       0.05013     0.05013      0.05012  -0.00001  -0.00001   0.00001     -0.00001                 NaN           0.0
-3906             CHF  _ROLL_PSEUDO_STRATEGY  [-1]                1.17415               None  1.167425     1.1674       1.16745     1.16745       1.1679 -0.006725 -0.000025    0.0005      0.00045                 NaN      0.000475
-3899             CHF  _ROLL_PSEUDO_STRATEGY  [-1]                1.17415               None   1.16745     1.1674        1.1675      1.1675       1.1674   -0.0067  -0.00005      -0.0      -0.0001                 NaN      -0.00005
-3909             CHF  _ROLL_PSEUDO_STRATEGY  [-1]                1.17415               None  1.167425     1.1674       1.16745     1.16745      1.16795 -0.006725 -0.000025   0.00055       0.0005                 NaN      0.000525
-3910             CHF  _ROLL_PSEUDO_STRATEGY  [-1]                1.17415               None  1.167425     1.1674       1.16745     1.16745      1.16795 -0.006725 -0.000025   0.00055       0.0005                 NaN      0.000525
-3907          YENEUR  _ROLL_PSEUDO_STRATEGY  [-1]                 173.42               None    173.35     173.34        173.36      173.36       173.34     -0.07     -0.01      -0.0        -0.02                 NaN         -0.01
-3900          YENEUR  _ROLL_PSEUDO_STRATEGY  [-1]                 173.42               None    173.31      173.3        173.32         NaN        173.3     -0.11     -0.01      -0.0          NaN                 NaN         -0.01
-3908             GBP  _ROLL_PSEUDO_STRATEGY  [-1]                 1.2922               None   1.28705      1.287        1.2871      1.2871       1.2873  -0.00515  -0.00005    0.0003       0.0002                 NaN       0.00025
-3901             GBP  _ROLL_PSEUDO_STRATEGY  [-1]                 1.2922               None   1.28705      1.287        1.2871      1.2871       1.2871  -0.00515  -0.00005    0.0001         -0.0                 NaN       0.00005
-3902             NZD  _ROLL_PSEUDO_STRATEGY  [-1]                0.54015               None  0.537275    0.53725        0.5373      0.5373       0.5373 -0.002875 -0.000025   0.00005         -0.0                 NaN      0.000025
-
-
-==================================================================================================================================================================
-                                                       Slippage (normalised by annual vol, BP of annual SR)                                                       
-==================================================================================================================================================================
-
-     instrument_code          strategy_name trade last_annual_vol   delay_vol bid_ask_vol execution_vol versus_limit_vol versus_parent_limit_vol total_trading_vol
-3898         RUSSELL          jensen_system   [1]      543.767229  329.184972   -3.678044      1.839022        -5.517067                     NaN         -1.839022
-3904         LEANHOG  _ROLL_PSEUDO_STRATEGY  [-1]       17.383916  582.434948   -7.190555      14.38111             -0.0                     NaN          7.190555
-3903         LEANHOG  _ROLL_PSEUDO_STRATEGY   [1]       17.383916 -510.529399   -7.190555           0.0        -14.38111                     NaN         -7.190555
-3905             MXP          jensen_system  [-1]        0.005373  -18.609863  -18.609863     18.609863       -18.609863                     NaN               0.0
-3906             CHF  _ROLL_PSEUDO_STRATEGY  [-1]        0.090683 -741.590537   -2.756842     55.136843        49.623159                     NaN         52.380001
-3899             CHF  _ROLL_PSEUDO_STRATEGY  [-1]        0.090683 -738.833695   -5.513684          -0.0       -11.027369                     NaN         -5.513684
-3909             CHF  _ROLL_PSEUDO_STRATEGY  [-1]        0.090683 -741.590537   -2.756842     60.650527        55.136843                     NaN         57.893685
-3910             CHF  _ROLL_PSEUDO_STRATEGY  [-1]        0.090683 -741.590537   -2.756842     60.650527        55.136843                     NaN         57.893685
-3907          YENEUR  _ROLL_PSEUDO_STRATEGY  [-1]       10.349993  -67.632896   -9.661842          -0.0       -19.323684                     NaN         -9.661842
-3900          YENEUR  _ROLL_PSEUDO_STRATEGY  [-1]       10.349993 -106.280265   -9.661842          -0.0              NaN                     NaN         -9.661842
-3908             GBP  _ROLL_PSEUDO_STRATEGY  [-1]        0.081911 -628.729171   -6.104167        36.625        24.416667                     NaN         30.520834
-3901             GBP  _ROLL_PSEUDO_STRATEGY  [-1]        0.081911 -628.729171   -6.104167     12.208333             -0.0                     NaN          6.104167
-3902             NZD  _ROLL_PSEUDO_STRATEGY  [-1]        0.043775 -656.763766   -5.710989     11.421979             -0.0                     NaN          5.710989
+     instrument_code          strategy_name parent_reference_datetime             submit_datetime               fill_datetime submit_minus_generated filled_minus_submit
+3978         LEANHOG          jensen_system       2026-12-16 00:00:00  2026-12-17 00:10:22.897000         2026-12-17 00:10:23              87022.897               0.103
+3979         SOYMEAL          jensen_system       2026-12-16 00:00:00  2026-12-17 00:10:24.575000         2026-12-17 00:10:39              87024.575              14.425
+3982            US20          jensen_system       2026-12-16 00:00:00  2026-12-17 00:13:21.064000         2026-12-17 00:13:29              87201.064               7.936
+3983        REDWHEAT          jensen_system       2026-12-16 00:00:00  2026-12-17 00:13:30.394000         2026-12-17 00:13:30              87210.394                 NaN
+3985              DX          jensen_system       2026-12-16 00:00:00  2026-12-17 00:13:31.662000         2026-12-17 00:13:31              87211.662                 NaN
+3987          GAS_US          jensen_system       2026-12-16 00:00:00  2026-12-17 00:13:33.261000         2026-12-17 00:13:33              87213.261                 NaN
+3988         RUSSELL  _ROLL_PSEUDO_STRATEGY       2026-12-16 05:00:00  2026-12-17 00:13:34.026000         2026-12-17 00:13:34              69214.026                 NaN
+3980         RUSSELL  _ROLL_PSEUDO_STRATEGY       2026-12-16 05:00:00  2026-12-17 00:10:41.639000         2026-12-17 00:10:45              69041.639               3.361
+3981         RUSSELL  _ROLL_PSEUDO_STRATEGY       2026-12-16 05:00:00  2026-12-17 00:10:46.239000         2026-12-17 00:10:47              69046.239               0.761
+3989         RUSSELL  _ROLL_PSEUDO_STRATEGY       2026-12-16 05:00:00  2026-12-17 00:13:35.035000         2026-12-17 00:13:35              69215.035                 NaN
+3984          SOYOIL          jensen_system       2026-12-16 00:00:00  2026-12-17 00:13:31.042000         2026-12-17 00:13:31              87211.042                 NaN
+3990          SOYOIL          jensen_system       2026-12-16 00:00:00  2026-12-17 00:13:39.028000         2026-12-17 00:13:39              87219.028                 NaN
+3986           CAD10          jensen_system       2026-12-16 00:00:00  2026-12-17 00:13:32.484000         2026-12-17 00:13:32              87212.484                 NaN
+3991           CAD10          jensen_system       2026-12-16 00:00:00  2026-12-17 00:13:39.752000         2026-12-17 00:13:39              87219.752                 NaN
+3992        MSCISING          jensen_system       2026-12-16 00:00:00  2026-12-17 09:30:01.905000         2026-12-17 09:30:02             120601.905               0.095
+3993      CHINAA-CON  _ROLL_PSEUDO_STRATEGY       2026-12-16 15:00:00  2026-12-17 10:00:04.321000         2026-12-17 10:00:04              68404.321                 NaN
+3994      CHINAA-CON  _ROLL_PSEUDO_STRATEGY       2026-12-16 15:00:00  2026-12-17 10:00:05.834000         2026-12-17 10:00:09              68405.834               3.166
+3995        HANGTECH          jensen_system       2026-12-16 00:00:00  2026-12-17 10:15:03.125000         2026-12-17 10:15:03             123303.125                 NaN
+3996            IBEX          jensen_system       2026-12-16 00:00:00  2026-12-17 16:00:07.628000  2026-12-17 19:45:01.520000             144007.628           13493.892
+3997            IBEX          jensen_system       2026-12-16 00:00:00  2026-12-17 16:10:28.273000  2026-12-17 19:45:01.557000             144628.273           12873.284
+3998            IBEX          jensen_system       2026-12-16 00:00:00  2026-12-17 16:10:31.930000  2026-12-17 19:45:01.594000              144631.93           12869.664
+3999            IBEX          jensen_system       2026-12-16 00:00:00  2026-12-17 16:10:35.670000  2026-12-17 19:45:01.631000              144635.67           12865.961
 
 
-===========================================================================================================================================================================
-                                                                        Slippage (In base currency)                                                                        
-===========================================================================================================================================================================
+======================================================================================================================================================================================================================================
+                                                                                                       Slippage (ticks per lot)                                                                                                       
+======================================================================================================================================================================================================================================
 
-     instrument_code          strategy_name trade value_of_price_point delay_cash bid_ask_cash execution_cash versus_limit_cash versus_parent_limit_cash total_trading_cash
-3898         RUSSELL          jensen_system   [1]                  5.0       89.5         -1.0            0.5              -1.5                      NaN               -0.5
-3904         LEANHOG  _ROLL_PSEUDO_STRATEGY  [-1]                400.0      405.0         -5.0           10.0              -0.0                      NaN                5.0
-3903         LEANHOG  _ROLL_PSEUDO_STRATEGY   [1]                400.0     -355.0         -5.0            0.0             -10.0                      NaN               -5.0
-3905             MXP          jensen_system  [-1]             500000.0       -5.0         -5.0            5.0              -5.0                      NaN                0.0
-3906             CHF  _ROLL_PSEUDO_STRATEGY  [-1]             125000.0   -840.625       -3.125           62.5             56.25                      NaN             59.375
-3899             CHF  _ROLL_PSEUDO_STRATEGY  [-1]             125000.0     -837.5        -6.25           -0.0             -12.5                      NaN              -6.25
-3909             CHF  _ROLL_PSEUDO_STRATEGY  [-1]             125000.0   -840.625       -3.125          68.75              62.5                      NaN             65.625
-3910             CHF  _ROLL_PSEUDO_STRATEGY  [-1]             125000.0   -840.625       -3.125          68.75              62.5                      NaN             65.625
-3907          YENEUR  _ROLL_PSEUDO_STRATEGY  [-1]           772.114915 -54.048044    -7.721149           -0.0        -15.442298                      NaN          -7.721149
-3900          YENEUR  _ROLL_PSEUDO_STRATEGY  [-1]           772.114915 -84.932641    -7.721149           -0.0               NaN                      NaN          -7.721149
-3908             GBP  _ROLL_PSEUDO_STRATEGY  [-1]              62500.0   -321.875       -3.125          18.75              12.5                      NaN             15.625
-3901             GBP  _ROLL_PSEUDO_STRATEGY  [-1]              62500.0   -321.875       -3.125           6.25              -0.0                      NaN              3.125
-3902             NZD  _ROLL_PSEUDO_STRATEGY  [-1]             100000.0     -287.5         -2.5            5.0              -0.0                      NaN                2.5
+     instrument_code          strategy_name trade parent_reference_price parent_limit_price   mid_price side_price offside_price limit_price filled_price     delay   bid_ask execution versus_limit versus_parent_limit total_trading
+3978         LEANHOG          jensen_system  [-1]                 69.475               None     68.6375     68.625         68.65         NaN       68.625   -0.8375   -0.0125      -0.0          NaN                 NaN       -0.0125
+3979         SOYMEAL          jensen_system  [-1]                  341.8               None      337.15      337.1         337.2       337.2        337.1     -4.65     -0.05      -0.0         -0.1                 NaN         -0.05
+3982            US20          jensen_system   [1]              108.28125               None  107.890625  107.90625       107.875     107.875      107.875  0.390625 -0.015625   0.03125          0.0                 NaN      0.015625
+3983        REDWHEAT          jensen_system  [-1]                 608.25               None     602.375     602.25         602.5       602.5        602.5    -5.875    -0.125      0.25         -0.0                 NaN         0.125
+3985              DX          jensen_system   [1]                 105.68               None    106.1625    106.165        106.16      106.16      106.115   -0.4825   -0.0025      0.05        0.045                 NaN        0.0475
+3987          GAS_US          jensen_system   [1]                  2.471               None      2.4565      2.457         2.456         NaN        2.457    0.0145   -0.0005       0.0          NaN                 NaN       -0.0005
+3988         RUSSELL  _ROLL_PSEUDO_STRATEGY   [1]                 2588.3               None     2578.05     2578.5        2577.6      2577.6       2579.6     10.25     -0.45      -1.1         -2.0                 NaN         -1.55
+3980         RUSSELL  _ROLL_PSEUDO_STRATEGY   [1]                 2588.3               None      2578.1     2578.6        2577.6      2577.6       2577.6      10.2      -0.5       1.0          0.0                 NaN           0.5
+3981         RUSSELL  _ROLL_PSEUDO_STRATEGY  [-1]                 2607.7               None      2596.0     2595.9        2596.1      2596.1       2595.8     -11.7      -0.1      -0.1         -0.3                 NaN          -0.2
+3989         RUSSELL  _ROLL_PSEUDO_STRATEGY  [-1]                 2607.7               None     2595.95     2595.9        2596.0      2596.0       2596.9    -11.75     -0.05       1.0          0.9                 NaN          0.95
+3984          SOYOIL          jensen_system   [1]                  55.61               None      56.875      56.89         56.86       56.86        56.85    -1.265    -0.015      0.04         0.01                 NaN         0.025
+3990          SOYOIL          jensen_system   [1]                  55.61               None      56.875      56.89         56.86       56.86        56.86    -1.265    -0.015      0.03          0.0                 NaN         0.015
+3986           CAD10          jensen_system  [-1]                 119.75               None     119.675     119.67        119.68      119.68       119.69    -0.075    -0.005      0.02         0.01                 NaN         0.015
+3991           CAD10          jensen_system  [-1]                 119.75               None     119.685     119.68        119.69      119.69       119.69    -0.065    -0.005      0.01         -0.0                 NaN         0.005
+3992        MSCISING          jensen_system   [1]                 431.25               None       424.9     424.95        424.85      424.85       424.45      6.35     -0.05       0.5          0.4                 NaN          0.45
+3993      CHINAA-CON  _ROLL_PSEUDO_STRATEGY   [1]                 2261.8               None      2272.3     2272.4        2272.2      2272.2       2271.8     -10.5      -0.1       0.6          0.4                 NaN           0.5
+3994      CHINAA-CON  _ROLL_PSEUDO_STRATEGY  [-1]                 2247.0               None      2253.6     2253.4        2253.8      2253.8       2253.8       6.6      -0.2       0.4         -0.0                 NaN           0.2
+3995        HANGTECH          jensen_system  [-1]                 3559.0               None      3564.5     3564.0        3565.0      3565.0       3565.0       5.5      -0.5       1.0         -0.0                 NaN           0.5
+3996            IBEX          jensen_system  [-1]                18719.0               None     18752.0    18745.0       18759.0     18759.0          NaN      33.0      -7.0       NaN          NaN                 NaN           NaN
+3997            IBEX          jensen_system  [-1]                18719.0               None      9378.5    18757.0           0.0         0.0          NaN   -9340.5    9378.5       NaN          NaN                 NaN           NaN
+3998            IBEX          jensen_system  [-1]                18719.0               None      9378.5    18757.0           0.0         0.0          NaN   -9340.5    9378.5       NaN          NaN                 NaN           NaN
+3999            IBEX          jensen_system  [-1]                18719.0               None      9378.5    18757.0           0.0         0.0          NaN   -9340.5    9378.5       NaN          NaN                 NaN           NaN
+
+
+======================================================================================================================================================================
+                                                         Slippage (normalised by annual vol, BP of annual SR)                                                         
+======================================================================================================================================================================
+
+     instrument_code          strategy_name trade last_annual_vol     delay_vol   bid_ask_vol execution_vol versus_limit_vol versus_parent_limit_vol total_trading_vol
+3978         LEANHOG          jensen_system  [-1]       17.609311   -475.600674     -7.098518          -0.0              NaN                     NaN         -7.098518
+3979         SOYMEAL          jensen_system  [-1]       67.079438   -693.207956     -7.453849          -0.0       -14.907698                     NaN         -7.453849
+3982            US20          jensen_system   [1]       10.353429     377.29047    -15.091619     30.183238              0.0                     NaN         15.091619
+3983        REDWHEAT          jensen_system  [-1]      131.925741   -445.326284     -9.475027     18.950055             -0.0                     NaN          9.475027
+3985              DX          jensen_system   [1]        5.817337   -829.417243     -4.297499     85.949973        77.354976                     NaN         81.652475
+3987          GAS_US          jensen_system   [1]        1.511447      95.93454     -3.308088           0.0              NaN                     NaN         -3.308088
+3988         RUSSELL  _ROLL_PSEUDO_STRATEGY   [1]      524.986982    195.242936     -8.571641      -20.9529       -38.096183                     NaN        -29.524542
+3980         RUSSELL  _ROLL_PSEUDO_STRATEGY   [1]      524.986982    194.290532     -9.524046     19.048091              0.0                     NaN          9.524046
+3981         RUSSELL  _ROLL_PSEUDO_STRATEGY  [-1]      524.986982   -222.862669     -1.904809     -1.904809        -5.714427                     NaN         -3.809618
+3989         RUSSELL  _ROLL_PSEUDO_STRATEGY  [-1]      524.986982   -223.815073     -0.952405     19.048091        17.143282                     NaN         18.095687
+3984          SOYOIL          jensen_system   [1]       14.692975   -860.955669    -10.208961     27.223895         6.805974                     NaN         17.014934
+3990          SOYOIL          jensen_system   [1]       14.692975   -860.955669    -10.208961     20.417921              0.0                     NaN         10.208961
+3986           CAD10          jensen_system  [-1]        6.422304   -116.780526     -7.785368     31.141474        15.570737                     NaN         23.356105
+3991           CAD10          jensen_system  [-1]        6.422304   -101.209789     -7.785368     15.570737             -0.0                     NaN          7.785368
+3992        MSCISING          jensen_system   [1]       81.102784    782.957091     -6.165016     61.650165        49.320132                     NaN         55.485148
+3993      CHINAA-CON  _ROLL_PSEUDO_STRATEGY   [1]      423.914175   -247.691646     -2.358968     14.153808         9.435872                     NaN          11.79484
+3994      CHINAA-CON  _ROLL_PSEUDO_STRATEGY  [-1]      423.914175    155.691892     -4.717936      9.435872             -0.0                     NaN          4.717936
+3995        HANGTECH          jensen_system  [-1]     1238.620784     44.404228     -4.036748      8.073496             -0.0                     NaN          4.036748
+3996            IBEX          jensen_system  [-1]     3267.668313    100.989442    -21.422003           NaN              NaN                     NaN               NaN
+3997            IBEX          jensen_system  [-1]     3267.668313 -28584.602552  28700.893425           NaN              NaN                     NaN               NaN
+3998            IBEX          jensen_system  [-1]     3267.668313 -28584.602552  28700.893425           NaN              NaN                     NaN               NaN
+3999            IBEX          jensen_system  [-1]     3267.668313 -28584.602552  28700.893425           NaN              NaN                     NaN               NaN
+
+
+==============================================================================================================================================================================
+                                                                         Slippage (In base currency)                                                                          
+==============================================================================================================================================================================
+
+     instrument_code          strategy_name trade value_of_price_point   delay_cash  bid_ask_cash execution_cash versus_limit_cash versus_parent_limit_cash total_trading_cash
+3978         LEANHOG          jensen_system  [-1]                400.0       -335.0          -5.0           -0.0               NaN                      NaN               -5.0
+3979         SOYMEAL          jensen_system  [-1]                100.0       -465.0          -5.0           -0.0             -10.0                      NaN               -5.0
+3982            US20          jensen_system   [1]               1000.0      390.625       -15.625          31.25               0.0                      NaN             15.625
+3983        REDWHEAT          jensen_system  [-1]                 50.0      -293.75         -6.25           12.5              -0.0                      NaN               6.25
+3985              DX          jensen_system   [1]               1000.0       -482.5          -2.5           50.0              45.0                      NaN               47.5
+3987          GAS_US          jensen_system   [1]              10000.0        145.0          -5.0            0.0               NaN                      NaN               -5.0
+3988         RUSSELL  _ROLL_PSEUDO_STRATEGY   [1]                  5.0        51.25         -2.25           -5.5             -10.0                      NaN              -7.75
+3980         RUSSELL  _ROLL_PSEUDO_STRATEGY   [1]                  5.0         51.0          -2.5            5.0               0.0                      NaN                2.5
+3981         RUSSELL  _ROLL_PSEUDO_STRATEGY  [-1]                  5.0        -58.5          -0.5           -0.5              -1.5                      NaN               -1.0
+3989         RUSSELL  _ROLL_PSEUDO_STRATEGY  [-1]                  5.0       -58.75         -0.25            5.0               4.5                      NaN               4.75
+3984          SOYOIL          jensen_system   [1]                600.0       -759.0          -9.0           24.0               6.0                      NaN               15.0
+3990          SOYOIL          jensen_system   [1]                600.0       -759.0          -9.0           18.0               0.0                      NaN                9.0
+3986           CAD10          jensen_system  [-1]           691.276096   -51.845707      -3.45638      13.825522          6.912761                      NaN          10.369141
+3991           CAD10          jensen_system  [-1]           691.276096   -44.932946      -3.45638       6.912761              -0.0                      NaN            3.45638
+3992        MSCISING          jensen_system   [1]            76.692998   487.000537      -3.83465      38.346499         30.677199                      NaN          34.511849
+3993      CHINAA-CON  _ROLL_PSEUDO_STRATEGY   [1]                 25.0       -262.5          -2.5           15.0              10.0                      NaN               12.5
+3994      CHINAA-CON  _ROLL_PSEUDO_STRATEGY  [-1]                 25.0        165.0          -5.0           10.0              -0.0                      NaN                5.0
+3995        HANGTECH          jensen_system  [-1]             6.384025    35.112135     -3.192012       6.384025              -0.0                      NaN           3.192012
+3996            IBEX          jensen_system  [-1]              10.6795     352.4235      -74.7565            NaN               NaN                      NaN                NaN
+3997            IBEX          jensen_system  [-1]              10.6795 -99751.86975  100157.69075            NaN               NaN                      NaN                NaN
+3998            IBEX          jensen_system  [-1]              10.6795 -99751.86975  100157.69075            NaN               NaN                      NaN                NaN
+3999            IBEX          jensen_system  [-1]              10.6795 -99751.86975  100157.69075            NaN               NaN                      NaN                NaN
 
 delay_cash Sum
-                                       delay_cash
-strategy_name         instrument_code            
-_ROLL_PSEUDO_STRATEGY CHF               -3359.375
-                      GBP                 -643.75
-                      LEANHOG                50.0
-                      NZD                  -287.5
-                      YENEUR          -138.980685
-jensen_system         MXP                    -5.0
-                      RUSSELL                89.5
+                                         delay_cash
+strategy_name         instrument_code              
+_ROLL_PSEUDO_STRATEGY CHINAA-CON              -97.5
+                      RUSSELL                 -15.0
+jensen_system         CAD10              -96.778653
+                      DX                     -482.5
+                      GAS_US                  145.0
+                      HANGTECH            35.112135
+                      IBEX            -298903.18575
+                      LEANHOG                -335.0
+                      MSCISING           487.000537
+                      REDWHEAT              -293.75
+                      SOYMEAL                -465.0
+                      SOYOIL                -1518.0
+                      US20                  390.625
 delay_cash Total Sum
-                        delay_cash
-strategy_name                     
-_ROLL_PSEUDO_STRATEGY -4379.605685
-jensen_system                 84.5
+                          delay_cash
+strategy_name                       
+_ROLL_PSEUDO_STRATEGY         -112.5
+jensen_system         -301036.476731
 bid_ask_cash Sum
-                                      bid_ask_cash
-strategy_name         instrument_code             
-_ROLL_PSEUDO_STRATEGY CHF                  -15.625
-                      GBP                    -6.25
-                      LEANHOG                -10.0
-                      NZD                     -2.5
-                      YENEUR            -15.442298
-jensen_system         MXP                     -5.0
-                      RUSSELL                 -1.0
+                                       bid_ask_cash
+strategy_name         instrument_code              
+_ROLL_PSEUDO_STRATEGY CHINAA-CON               -7.5
+                      RUSSELL                  -5.5
+jensen_system         CAD10               -6.912761
+                      DX                       -2.5
+                      GAS_US                   -5.0
+                      HANGTECH            -3.192012
+                      IBEX             300398.31575
+                      LEANHOG                  -5.0
+                      MSCISING             -3.83465
+                      REDWHEAT                -6.25
+                      SOYMEAL                  -5.0
+                      SOYOIL                  -18.0
+                      US20                  -15.625
 bid_ask_cash Total Sum
-                      bid_ask_cash
-strategy_name                     
-_ROLL_PSEUDO_STRATEGY   -49.817298
-jensen_system                 -6.0
+                        bid_ask_cash
+strategy_name                       
+_ROLL_PSEUDO_STRATEGY          -13.0
+jensen_system          300327.001327
 execution_cash Sum
                                       execution_cash
 strategy_name         instrument_code               
-_ROLL_PSEUDO_STRATEGY CHF                      200.0
-                      GBP                       25.0
-                      LEANHOG                   10.0
-                      NZD                        5.0
-                      YENEUR                    -0.0
-jensen_system         MXP                        5.0
-                      RUSSELL                    0.5
+_ROLL_PSEUDO_STRATEGY CHINAA-CON                25.0
+                      RUSSELL                    4.0
+jensen_system         CAD10                20.738283
+                      DX                        50.0
+                      GAS_US                     0.0
+                      HANGTECH              6.384025
+                      IBEX                         0
+                      LEANHOG                   -0.0
+                      MSCISING             38.346499
+                      REDWHEAT                  12.5
+                      SOYMEAL                   -0.0
+                      SOYOIL                    42.0
+                      US20                     31.25
 execution_cash Total Sum
                       execution_cash
 strategy_name                       
-_ROLL_PSEUDO_STRATEGY          240.0
-jensen_system                    5.5
+_ROLL_PSEUDO_STRATEGY           29.0
+jensen_system             201.218806
 versus_limit_cash Sum
                                       versus_limit_cash
 strategy_name         instrument_code                  
-_ROLL_PSEUDO_STRATEGY CHF                        168.75
-                      GBP                          12.5
-                      LEANHOG                     -10.0
-                      NZD                          -0.0
-                      YENEUR                 -15.442298
-jensen_system         MXP                          -5.0
-                      RUSSELL                      -1.5
+_ROLL_PSEUDO_STRATEGY CHINAA-CON                   10.0
+                      RUSSELL                      -7.0
+jensen_system         CAD10                    6.912761
+                      DX                           45.0
+                      GAS_US                          0
+                      HANGTECH                     -0.0
+                      IBEX                            0
+                      LEANHOG                         0
+                      MSCISING                30.677199
+                      REDWHEAT                     -0.0
+                      SOYMEAL                     -10.0
+                      SOYOIL                        6.0
+                      US20                          0.0
 versus_limit_cash Total Sum
                       versus_limit_cash
 strategy_name                          
-_ROLL_PSEUDO_STRATEGY        155.807702
-jensen_system                      -6.5
+_ROLL_PSEUDO_STRATEGY               3.0
+jensen_system                  78.58996
 versus_parent_limit_cash Sum
                                       versus_parent_limit_cash
 strategy_name         instrument_code                         
-_ROLL_PSEUDO_STRATEGY CHF                                    0
-                      GBP                                    0
-                      LEANHOG                                0
-                      NZD                                    0
-                      YENEUR                                 0
-jensen_system         MXP                                    0
+_ROLL_PSEUDO_STRATEGY CHINAA-CON                             0
                       RUSSELL                                0
+jensen_system         CAD10                                  0
+                      DX                                     0
+                      GAS_US                                 0
+                      HANGTECH                               0
+                      IBEX                                   0
+                      LEANHOG                                0
+                      MSCISING                               0
+                      REDWHEAT                               0
+                      SOYMEAL                                0
+                      SOYOIL                                 0
+                      US20                                   0
 versus_parent_limit_cash Total Sum
                       versus_parent_limit_cash
 strategy_name                                 
@@ -182,18 +257,24 @@ jensen_system                                0
 total_trading_cash Sum
                                       total_trading_cash
 strategy_name         instrument_code                   
-_ROLL_PSEUDO_STRATEGY CHF                        184.375
-                      GBP                          18.75
-                      LEANHOG                        0.0
-                      NZD                            2.5
-                      YENEUR                  -15.442298
-jensen_system         MXP                            0.0
-                      RUSSELL                       -0.5
+_ROLL_PSEUDO_STRATEGY CHINAA-CON                    17.5
+                      RUSSELL                       -1.5
+jensen_system         CAD10                    13.825522
+                      DX                            47.5
+                      GAS_US                        -5.0
+                      HANGTECH                  3.192012
+                      IBEX                             0
+                      LEANHOG                       -5.0
+                      MSCISING                 34.511849
+                      REDWHEAT                      6.25
+                      SOYMEAL                       -5.0
+                      SOYOIL                        24.0
+                      US20                        15.625
 total_trading_cash Total Sum
                       total_trading_cash
 strategy_name                           
-_ROLL_PSEUDO_STRATEGY         190.182702
-jensen_system                       -0.5
+_ROLL_PSEUDO_STRATEGY               16.0
+jensen_system                 129.904383
 
 ********************************************************************************
                                  END OF REPORT                                  

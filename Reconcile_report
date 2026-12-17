@@ -1,55 +1,57 @@
 
 ********************************************************************************
-                 Reconcile report produced on 15/12/2026 19:50                  
+                 Reconcile report produced on 17/12/2026 19:51                  
 ********************************************************************************
 
 
-Breaks Optimal vs actual ['jensen_system GOLD_micro', 'jensen_system CAD10', 'jensen_system SOYOIL', 'jensen_system EU-OIL', 'jensen_system US20', 'jensen_system JGB', 'jensen_system COPPER-micro', 'jensen_system EUROSTX', 'jensen_system EUA', 'jensen_system JGB-SGX-mini', 'jensen_system RUSSELL', 'jensen_system US10', 'jensen_system LEANHOG', 'jensen_system BUND', 'jensen_system DX']
- Breaks Instrument vs Contract [GBP, CHF, NZD, YENEUR]
- Breaks Broker vs Contract [GBP/20261214, YENEUR/20261214, CHF/20261214, NZD/20261214]
+Breaks Optimal vs actual ['jensen_system US-MATERIAL', 'jensen_system SMI', 'jensen_system FANG', 'jensen_system HANGTECH', 'jensen_system CAD10', 'jensen_system EU-DIV30', 'jensen_system CAC', 'jensen_system RUSSELL', 'jensen_system US10', 'jensen_system REDWHEAT', 'jensen_system IBEX']
+ Breaks Instrument vs Contract []
+ Breaks Broker vs Contract []
 
 ===============================================================
                         Positions in DB                        
 ===============================================================
 
    instrument_code contract_date          expiry_date  position
-18            BUND      20270308  2027-03-08 00:00:00       1.0
-0              CAC      20261218  2026-12-18 00:00:00       2.0
-3            CAD10      20270319  2027-03-19 00:00:00      -1.0
-24             CHF      20270315  2027-03-15 00:00:00      -4.0
-20             CHF      20261214  2026-12-14 00:00:00      -4.0
-19      CHINAA-CON      20261218  2026-12-18 00:00:00      -1.0
-36    COPPER-micro      20270224  2027-02-24 00:00:00      -2.0
+38             CAC      20270115  2027-01-15 00:00:00       2.0
+4            CAD10      20270319  2027-03-19 00:00:00       1.0
+22             CHF      20270315  2027-03-15 00:00:00      -4.0
+18      CHINAA-CON      20270115  2027-01-15 00:00:00      -1.0
+37    COPPER-micro      20270224  2027-02-24 00:00:00      -3.0
 29            CORN      20271214  2027-12-14 00:00:00      -6.0
-34         EU-AUTO      20261218  2026-12-18 00:00:00      -1.0
-35         EUROSTX      20261218  2026-12-18 00:00:00      -1.0
-13            FANG      20261218  2026-12-18 00:00:00      -1.0
+13              DX      20270315  2027-03-15 00:00:00       3.0
+31         EU-AUTO      20270319  2027-03-19 00:00:00      -1.0
+2           EU-OIL      20270319  2027-03-19 00:00:00      -1.0
+35             EUA      20271220  2027-12-20 00:00:00      -1.0
+34            FANG      20270319  2027-03-19 00:00:00      -1.0
+14            FANG      20261218  2026-12-18 00:00:00       1.0
 8           GAS_US      20270127  2027-01-27 00:00:00       1.0
+32          GAS_US      20270224  2027-02-24 00:00:00       1.0
 7              GBP      20270315  2027-03-15 00:00:00      -2.0
-11             GBP      20261214  2026-12-14 00:00:00      -2.0
-4     JGB-SGX-mini      20270312  2027-03-12 00:00:00       1.0
-17         LEANHOG      20270414  2027-04-14 00:00:00      -1.0
+1       GOLD_micro      20270224  2027-02-24 00:00:00      -1.0
+12        HANGTECH      20261230  2026-12-30 00:00:00      -1.0
+23             JGB      20270315  2027-03-15 00:00:00       1.0
 5          LIVECOW      20270226  2027-02-26 00:00:00      -1.0
-15        MSCISING      20261230  2026-12-30 00:00:00      -2.0
+16        MSCISING      20261230  2026-12-30 00:00:00      -1.0
 27             MXP      20270315  2027-03-15 00:00:00      -1.0
-22             NZD      20270315  2027-03-15 00:00:00      -1.0
-21             NZD      20261214  2026-12-14 00:00:00      -1.0
-2              OAT      20270308  2027-03-08 00:00:00       1.0
+20             NZD      20270315  2027-03-15 00:00:00      -1.0
+3              OAT      20270308  2027-03-08 00:00:00       1.0
 9             PLAT      20270127  2027-01-27 00:00:00      -1.0
-25        REDWHEAT      20270312  2027-03-12 00:00:00      -1.0
+11        REDWHEAT      20270514  2027-05-14 00:00:00      -2.0
+24        REDWHEAT      20270312  2027-03-12 00:00:00       1.0
 30         ROBUSTA      20270323  2027-03-23 00:00:00      -1.0
-16          RUBBER      20270129  2027-01-29 00:00:00       3.0
-31         RUSSELL      20261218  2026-12-18 00:00:00      -2.0
-33          SILVER      20270329  2027-03-29 00:00:00      -1.0
-1          SOYMEAL      20270312  2027-03-12 00:00:00       1.0
-12     SP500_micro      20261218  2026-12-18 00:00:00      -1.0
+17          RUBBER      20270129  2027-01-29 00:00:00       3.0
+19         RUSSELL      20270319  2027-03-19 00:00:00      -2.0
+36          SILVER      20270329  2027-03-29 00:00:00      -1.0
+15          SOYOIL      20270514  2027-05-14 00:00:00      -3.0
+26     SP500_micro      20270319  2027-03-19 00:00:00      -1.0
 10     SUGAR_WHITE      20270415  2027-04-15 00:00:00      -1.0
-32     US-MATERIAL      20261218  2026-12-18 00:00:00      -1.0
-26            US20      20270319  2027-03-19 00:00:00      -1.0
-6         VIX_mini      20270120  2027-01-20 00:00:00      -5.0
+33     US-MATERIAL      20261218  2026-12-18 00:00:00       1.0
+6      US-MATERIAL      20270319  2027-03-19 00:00:00      -1.0
+0             US10      20270319  2027-03-19 00:00:00      -1.0
+25        VIX_mini      20270217  2027-02-17 00:00:00      -5.0
 28           WHEAT      20271214  2027-12-14 00:00:00      -1.0
-23          YENEUR      20270315  2027-03-15 00:00:00      -2.0
-14          YENEUR      20261214  2026-12-14 00:00:00      -2.0
+21          YENEUR      20270315  2027-03-15 00:00:00      -2.0
 
 
 ===============================================================
@@ -57,79 +59,103 @@ Breaks Optimal vs actual ['jensen_system GOLD_micro', 'jensen_system CAD10', 'je
 ===============================================================
 
    instrument_code contract_date          expiry_date  position
-31            BUND      20270308  2027-03-08 00:00:00       1.0
-3              CAC      20261218  2026-12-18 00:00:00       2.0
-32           CAD10      20270319  2027-03-19 00:00:00      -1.0
-28             CHF      20270315  2027-03-15 00:00:00      -4.0
-23      CHINAA-CON      20261218  2026-12-18 00:00:00      -1.0
-7     COPPER-micro      20270224  2027-02-24 00:00:00      -2.0
-2             CORN      20271214  2027-12-14 00:00:00      -6.0
-30         EU-AUTO      20261218  2026-12-18 00:00:00      -1.0
-19         EUROSTX      20261218  2026-12-18 00:00:00      -1.0
-26            FANG      20261218  2026-12-18 00:00:00      -1.0
-21          GAS_US      20270127  2027-01-27 00:00:00       1.0
-18             GBP      20270315  2027-03-15 00:00:00      -2.0
-1     JGB-SGX-mini      20270312  2027-03-12 00:00:00       1.0
-22         LEANHOG      20270414  2027-04-14 00:00:00      -1.0
-4          LIVECOW      20270226  2027-02-26 00:00:00      -1.0
-9         MSCISING      20261230  2026-12-30 00:00:00      -2.0
-17             MXP      20270315  2027-03-15 00:00:00      -1.0
-6              NZD      20270315  2027-03-15 00:00:00      -1.0
-12             OAT      20270308  2027-03-08 00:00:00       1.0
-20            PLAT      20270127  2027-01-27 00:00:00      -1.0
-15        REDWHEAT      20270312  2027-03-12 00:00:00      -1.0
+3              CAC      20270115  2027-01-15 00:00:00       2.0
+33           CAD10      20270319  2027-03-19 00:00:00       1.0
+30             CHF      20270315  2027-03-15 00:00:00      -4.0
+16      CHINAA-CON      20270115  2027-01-15 00:00:00      -1.0
+13    COPPER-micro      20270224  2027-02-24 00:00:00      -3.0
+29            CORN      20271214  2027-12-14 00:00:00      -6.0
+9               DX      20270315  2027-03-15 00:00:00       3.0
+23         EU-AUTO      20270319  2027-03-19 00:00:00      -1.0
+21          EU-OIL      20270319  2027-03-19 00:00:00      -1.0
+28             EUA      20271220  2027-12-20 00:00:00      -1.0
+2             FANG      20261218  2026-12-18 00:00:00       1.0
+15            FANG      20270319  2027-03-19 00:00:00      -1.0
+17          GAS_US      20270127  2027-01-27 00:00:00       1.0
+26          GAS_US      20270224  2027-02-24 00:00:00       1.0
+25             GBP      20270315  2027-03-15 00:00:00      -2.0
+22      GOLD_micro      20270224  2027-02-24 00:00:00      -1.0
+8         HANGTECH      20261230  2026-12-30 00:00:00      -1.0
+12             JGB      20270315  2027-03-15 00:00:00       1.0
+20         LIVECOW      20270226  2027-02-26 00:00:00      -1.0
+19        MSCISING      20261230  2026-12-30 00:00:00      -1.0
+11             MXP      20270315  2027-03-15 00:00:00      -1.0
+4              NZD      20270315  2027-03-15 00:00:00      -1.0
+35             OAT      20270308  2027-03-08 00:00:00       1.0
+18            PLAT      20270127  2027-01-27 00:00:00      -1.0
+36        REDWHEAT      20270514  2027-05-14 00:00:00      -2.0
+1         REDWHEAT      20270312  2027-03-12 00:00:00       1.0
 27         ROBUSTA      20270323  2027-03-23 00:00:00      -1.0
-11          RUBBER      20270129  2027-01-29 00:00:00       3.0
-25         RUSSELL      20261218  2026-12-18 00:00:00      -2.0
-13          SILVER      20270329  2027-03-29 00:00:00      -1.0
-24         SOYMEAL      20270312  2027-03-12 00:00:00       1.0
-8      SP500_micro      20261218  2026-12-18 00:00:00      -1.0
-10     SUGAR_WHITE      20270415  2027-04-15 00:00:00      -1.0
-14     US-MATERIAL      20261218  2026-12-18 00:00:00      -1.0
-29            US20      20270319  2027-03-19 00:00:00      -1.0
-16        VIX_mini      20270120  2027-01-20 00:00:00      -5.0
+38          RUBBER      20270129  2027-01-29 00:00:00       3.0
+10         RUSSELL      20270319  2027-03-19 00:00:00      -2.0
+34          SILVER      20270329  2027-03-29 00:00:00      -1.0
+24          SOYOIL      20270514  2027-05-14 00:00:00      -3.0
+14     SP500_micro      20270319  2027-03-19 00:00:00      -1.0
+37     SUGAR_WHITE      20270415  2027-04-15 00:00:00      -1.0
+31     US-MATERIAL      20270319  2027-03-19 00:00:00      -1.0
+6      US-MATERIAL      20261218  2026-12-18 00:00:00       1.0
+32            US10      20270319  2027-03-19 00:00:00      -1.0
+7         VIX_mini      20270217  2027-02-17 00:00:00      -5.0
 0            WHEAT      20271214  2027-12-14 00:00:00      -1.0
 5           YENEUR      20270315  2027-03-15 00:00:00      -2.0
 
 
-====================================================================================
-                                    Trades in DB                                    
-====================================================================================
+===========================================================================================
+                                       Trades in DB                                        
+===========================================================================================
 
-                 strategy_name contract_date       fill_datetime  fill  filled_price
-RUSSELL          jensen_system    [20261200] 2026-12-15 00:10:15   [1]    2655.50000
-LEANHOG  _ROLL_PSEUDO_STRATEGY    [20270400] 2026-12-15 00:10:48  [-1]      70.95000
-LEANHOG  _ROLL_PSEUDO_STRATEGY    [20270200] 2026-12-15 00:10:47   [1]      61.15000
-MXP              jensen_system    [20270300] 2026-12-15 00:13:20  [-1]       0.05012
-CHF      _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:13:21  [-1]       1.16790
-CHF      _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:10:21  [-1]       1.16740
-CHF      _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:13:26  [-1]       1.16795
-CHF      _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:13:29  [-1]       1.16795
-YENEUR   _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:13:22  [-1]     173.34000
-YENEUR   _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:10:23  [-1]     173.30000
-GBP      _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:13:22  [-1]       1.28730
-GBP      _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:10:28  [-1]       1.28710
-NZD      _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-15 00:10:41  [-1]       0.53730
+                    strategy_name contract_date           fill_datetime  fill  filled_price
+LEANHOG             jensen_system    [20270400] 2026-12-17 00:10:23.000  [-1]        68.625
+SOYMEAL             jensen_system    [20270300] 2026-12-17 00:10:39.000  [-1]       337.100
+US20                jensen_system    [20270300] 2026-12-17 00:13:29.000   [1]       107.875
+REDWHEAT            jensen_system    [20270300] 2026-12-17 00:13:30.000  [-1]       602.500
+DX                  jensen_system    [20270300] 2026-12-17 00:13:31.000   [1]       106.115
+GAS_US              jensen_system    [20270300] 2026-12-17 00:13:33.000   [1]         2.457
+RUSSELL     _ROLL_PSEUDO_STRATEGY    [20261200] 2026-12-17 00:13:34.000   [1]      2579.600
+RUSSELL     _ROLL_PSEUDO_STRATEGY    [20261200] 2026-12-17 00:10:45.000   [1]      2577.600
+RUSSELL     _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-17 00:10:47.000  [-1]      2595.800
+RUSSELL     _ROLL_PSEUDO_STRATEGY    [20270300] 2026-12-17 00:13:35.000  [-1]      2596.900
+SOYOIL              jensen_system    [20270500] 2026-12-17 00:13:31.000   [1]        56.850
+SOYOIL              jensen_system    [20270500] 2026-12-17 00:13:39.000   [1]        56.860
+CAD10               jensen_system    [20270300] 2026-12-17 00:13:32.000  [-1]       119.690
+CAD10               jensen_system    [20270300] 2026-12-17 00:13:39.000  [-1]       119.690
+MSCISING            jensen_system    [20261200] 2026-12-17 09:30:02.000   [1]       424.450
+CHINAA-CON  _ROLL_PSEUDO_STRATEGY    [20261200] 2026-12-17 10:00:04.000   [1]      2271.800
+CHINAA-CON  _ROLL_PSEUDO_STRATEGY    [20270100] 2026-12-17 10:00:09.000  [-1]      2253.800
+HANGTECH            jensen_system    [20261200] 2026-12-17 10:15:03.000  [-1]      3565.000
+IBEX                jensen_system    [20270100] 2026-12-17 19:45:01.520   [0]           NaN
+IBEX                jensen_system    [20270100] 2026-12-17 19:45:01.557   [0]           NaN
+IBEX                jensen_system    [20270100] 2026-12-17 19:45:01.594   [0]           NaN
+IBEX                jensen_system    [20270100] 2026-12-17 19:45:01.631   [0]           NaN
 
 
-===========================================================================
-                            Trades from broker                             
-===========================================================================
+==============================================================================
+                              Trades from broker                              
+==============================================================================
 
-        strategy_name contract_date       fill_datetime  fill  filled_price
-GBP                      [20270315] 2026-12-14 16:13:22  [-1]       1.28730
-CHF                      [20270315] 2026-12-14 16:13:26  [-1]       1.16795
-CHF                      [20270315] 2026-12-14 16:13:29  [-1]       1.16795
-RUSSELL                  [20261218] 2026-12-14 16:10:15   [1]    2655.50000
-CHF                      [20270315] 2026-12-14 16:10:21  [-1]       1.16740
-YENEUR                   [20270315] 2026-12-14 16:10:23  [-1]     173.30000
-GBP                      [20270315] 2026-12-14 16:10:28  [-1]       1.28710
-NZD                      [20270315] 2026-12-14 16:10:41  [-1]       0.53730
-LEANHOG                  [20270212] 2026-12-14 16:10:47   [1]      61.15000
-LEANHOG                  [20270414] 2026-12-14 16:10:48  [-1]      70.95000
-MXP                      [20270315] 2026-12-14 16:13:20  [-1]       0.05012
-CHF                      [20270315] 2026-12-14 16:13:21  [-1]       1.16790
-YENEUR                   [20270315] 2026-12-14 16:13:22  [-1]     173.34000
+           strategy_name contract_date       fill_datetime  fill  filled_price
+HANGTECH                    [20261230] 2026-12-17 02:15:03  [-1]      3565.000
+LEANHOG                     [20270414] 2026-12-16 16:10:23  [-1]        68.625
+CHINAA-CON                  [20270115] 2026-12-17 02:00:09  [-1]      2253.800
+SOYMEAL                     [20270312] 2026-12-16 16:10:39  [-1]       337.100
+MSCISING                    [20261230] 2026-12-17 01:30:02   [1]       424.450
+CHINAA-CON                  [20261218] 2026-12-17 02:00:04   [1]      2271.800
+US20                        [20270319] 2026-12-16 16:13:29   [1]       107.875
+REDWHEAT                    [20270312] 2026-12-16 16:13:30  [-1]       602.500
+RUSSELL                     [20261218] 2026-12-16 16:10:45   [1]      2577.600
+RUSSELL                     [20270319] 2026-12-16 16:10:47  [-1]      2595.800
+CAD10                       [20270319] 2026-12-16 16:13:32  [-1]       119.690
+GAS_US                      [20270224] 2026-12-16 16:13:33   [1]         2.457
+SOYOIL                      [20270514] 2026-12-16 16:13:31   [1]        56.850
+DX                          [20270315] 2026-12-16 16:13:31   [1]       106.115
+SOYOIL                      [20270514] 2026-12-16 16:13:39   [1]        56.860
+IBEX                        [20270115]                 NaT   [0]           NaN
+CAD10                       [20270319] 2026-12-16 16:13:39  [-1]       119.690
+IBEX                        [20270115]                 NaT   [0]           NaN
+RUSSELL                     [20261218] 2026-12-16 16:13:34   [1]      2579.600
+RUSSELL                     [20270319] 2026-12-16 16:13:35  [-1]      2596.900
+IBEX                        [20270115]                 NaT   [0]           NaN
+IBEX                        [20270115]                 NaT   [0]           NaN
 
 
 ======================================================
@@ -141,7 +167,7 @@ jensen_system MILKWET                0       0   False
 jensen_system BUXL                   0       0   False
 jensen_system DJSTX-SMALL            0       0   False
 jensen_system EU-DJ-TELECOM          0       0   False
-jensen_system US-MATERIAL           -1      -1   False
+jensen_system US-MATERIAL            0      -1    True
 jensen_system IRON                   0       0   False
 jensen_system RUBBER                 3       3   False
 jensen_system NIKKEI                 0       0   False
@@ -149,7 +175,7 @@ jensen_system EUROSTX-SMALL          0       0   False
 jensen_system BTP3                   0       0   False
 jensen_system MUMMY                  0       0   False
 jensen_system YENEUR                -2      -2   False
-jensen_system SMI                    0       0   False
+jensen_system SMI                    0       1    True
 jensen_system SUGAR_WHITE           -1      -1   False
 jensen_system COTTON2                0       0   False
 jensen_system EU-HOUSE               0       0   False
@@ -162,7 +188,7 @@ jensen_system IRS                    0       0   False
 jensen_system OAT                    1       1   False
 jensen_system TIN_LME                0       0   False
 jensen_system EU-DJ-UTIL             0       0   False
-jensen_system FANG                  -1      -1   False
+jensen_system FANG                   0      -1    True
 jensen_system ROBUSTA               -1      -1   False
 jensen_system CHFJPY                 0       0   False
 jensen_system EUR_micro              0       0   False
@@ -173,9 +199,9 @@ jensen_system V2X                    0       0   False
 jensen_system EU-FOOD                0       0   False
 jensen_system CAD                    0       0   False
 jensen_system US-DISCRETE            0       0   False
-jensen_system GOLD_micro             0      -1    True
+jensen_system GOLD_micro            -1      -1   False
 jensen_system NOK                    0       0   False
-jensen_system MSCISING              -2      -2   False
+jensen_system MSCISING              -1      -1   False
 jensen_system US-TECH                0       0   False
 jensen_system SOYBEAN_mini           0       0   False
 jensen_system CNH-onshore            0       0   False
@@ -191,23 +217,23 @@ jensen_system CANOLA                 0       0   False
 jensen_system OMX                    0       0   False
 jensen_system EU-DJ-TECH             0       0   False
 jensen_system US-ENERGY              0       0   False
-jensen_system HANGTECH               0       0   False
-jensen_system CAD10                 -1       0    True
+jensen_system HANGTECH              -1       0    True
+jensen_system CAD10                  1       0    True
 jensen_system GICS                   0       0   False
 jensen_system STEEL                  0       0   False
 jensen_system DAX                    0       0   False
 jensen_system RICE                   0       0   False
 jensen_system BOVESPA                0       0   False
-jensen_system SOYOIL                 0      -1    True
+jensen_system SOYOIL                -3      -3   False
 jensen_system GBPCHF                 0       0   False
 jensen_system CHF                   -4      -4   False
-jensen_system EU-OIL                 0      -1    True
+jensen_system EU-OIL                -1      -1   False
 jensen_system GBPJPY                 0       0   False
 jensen_system EU-BASIC               0       0   False
 jensen_system GBP                   -2      -2   False
 jensen_system NZD                   -1      -1   False
 jensen_system SGX                    0       0   False
-jensen_system EU-DIV30               0       0   False
+jensen_system EU-DIV30               0       2    True
 jensen_system BONO                   0       0   False
 jensen_system EU-HEALTH              0       0   False
 jensen_system EU-CONSTRUCTION        0       0   False
@@ -215,34 +241,34 @@ jensen_system SGD_mini               0       0   False
 jensen_system CAD5                   0       0   False
 jensen_system CHINAA-CON            -1      -1   False
 jensen_system SMI-MID                0       0   False
-jensen_system US20                  -1       0    True
+jensen_system US20                   0       0   False
 jensen_system SONIA3                 0       0   False
 jensen_system EUROSTX-LARGE          0       0   False
-jensen_system JGB                    0       1    True
+jensen_system JGB                    1       1   False
 jensen_system EURO600                0       0   False
 jensen_system CNH                    0       0   False
 jensen_system EU-DJ-OIL              0       0   False
 jensen_system US10U                  0       0   False
 jensen_system EU-UTILS               0       0   False
 jensen_system FED                    0       0   False
-jensen_system COPPER-micro          -2      -3    True
-jensen_system CAC                    2       2   False
+jensen_system COPPER-micro          -3      -3   False
+jensen_system CAC                    2       0    True
 jensen_system BITCOIN                0       0   False
 jensen_system US5                    0       0   False
 jensen_system HIGHYIELD              0       0   False
 jensen_system EU-TECH                0       0   False
-jensen_system SOYMEAL                1       1   False
+jensen_system SOYMEAL                0       0   False
 jensen_system CH10                   0       0   False
-jensen_system EUROSTX               -1       0    True
+jensen_system EUROSTX                0       0   False
 jensen_system EU-MID                 0       0   False
 jensen_system R1000                  0       0   False
 jensen_system EURCAD                 0       0   False
-jensen_system EUA                    0      -1    True
+jensen_system EUA                   -1      -1   False
 jensen_system VIX_mini              -5      -5   False
 jensen_system SARONA                 0       0   False
 jensen_system FTSECHINAA             0       0   False
 jensen_system EURCHF                 0       0   False
-jensen_system JGB-SGX-mini           1       0    True
+jensen_system JGB-SGX-mini           0       0   False
 jensen_system COFFEE                 0       0   False
 jensen_system MXP                   -1      -1   False
 jensen_system PALLAD                 0       0   False
@@ -253,15 +279,15 @@ jensen_system SP400                  0       0   False
 jensen_system US-FINANCE             0       0   False
 jensen_system GILT                   0       0   False
 jensen_system CORN                  -6      -6   False
-jensen_system RUSSELL               -2      -3    True
-jensen_system US10                   0      -1    True
+jensen_system RUSSELL               -2      -1    True
+jensen_system US10                  -1      -2    True
 jensen_system BRENT_W                0       0   False
 jensen_system PLAT                  -1      -1   False
 jensen_system DOW                    0       0   False
-jensen_system LEANHOG               -1       0    True
+jensen_system LEANHOG                0       0   False
 jensen_system NIKKEI400              0       0   False
 jensen_system US-STAPLES             0       0   False
-jensen_system GAS_US                 1       1   False
+jensen_system GAS_US                 2       2   False
 jensen_system SOFR                   0       0   False
 jensen_system BOBL                   0       0   False
 jensen_system VNKI                   0       0   False
@@ -272,11 +298,11 @@ jensen_system SHATZ                  0       0   False
 jensen_system ZINC_LME               0       0   False
 jensen_system IG                     0       0   False
 jensen_system FTSE250                0       0   False
-jensen_system REDWHEAT              -1      -1   False
+jensen_system REDWHEAT              -1      -2    True
 jensen_system CHEESE                 0       0   False
 jensen_system OATIES                 0       0   False
 jensen_system PLN                    0       0   False
-jensen_system BUND                   1       0    True
+jensen_system BUND                   0       0   False
 jensen_system NICKEL_LME             0       0   False
 jensen_system BRE                    0       0   False
 jensen_system MILLWHEAT              0       0   False
@@ -287,8 +313,8 @@ jensen_system ETHEREUM               0       0   False
 jensen_system AUDJPY                 0       0   False
 jensen_system US-UTILS               0       0   False
 jensen_system US-INDUSTRY            0       0   False
-jensen_system DX                     0       2    True
-jensen_system IBEX                   0       0   False
+jensen_system DX                     3       3   False
+jensen_system IBEX                   0      -1    True
 jensen_system BTP                    0       0   False
 jensen_system EU-REALESTATE          0       0   False
 jensen_system TOPIX                  0       0   False

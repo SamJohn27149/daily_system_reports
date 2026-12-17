@@ -1,97 +1,23 @@
 
 ********************************************************************************
-             Duplicate markets report produced on 15/12/2026 19:56              
+             Duplicate markets report produced on 17/12/2026 19:58              
 ********************************************************************************
 
 
 List of duplicate markets eg mini and micro, or dual listing; recommendations as to which to trade
-** CHANGE **  Replace GAS_US with GAS-LAST Current list of included markets ['GAS_US'], excluded markets ['GAS-LAST', 'GAS-PEN', 'GAS-US-mini'] Best market GAS-LAST, current included market(s) ['GAS_US']
 ** CHANGE **  Replace SOYBEAN_mini with SOYBEAN Current list of included markets ['SOYBEAN_mini'], excluded markets ['SOYBEAN'] Best market SOYBEAN, current included market(s) ['SOYBEAN_mini']
-** CHANGE **  Replace EUR_micro with EUR Current list of included markets ['EUR_micro'], excluded markets ['EUR', 'EUR_mini'] Best market EUR, current included market(s) ['EUR_micro']
-** CHANGE **  Replace AUD_micro with AUD Current list of included markets ['AUD_micro'], excluded markets ['AUD'] Best market AUD, current included market(s) ['AUD_micro']
-
-=============================================================================================================================================================
-No change required Current list of included markets ['COCOA_LDN'], excluded markets ['COCOA'] Best market COCOA_LDN, current included market(s) ['COCOA_LDN']
-=============================================================================================================================================================
-
-            SR_cost  volume_contracts  volume_risk  contract_size
-COCOA      0.001703            7678.0       189.27        24651.0
-COCOA_LDN  0.002005            4645.0        98.18        21137.0
-
-
-============================================================================================================================================================
-No change required Current list of included markets ['HANG_mini'], excluded markets ['HANG'] Best market HANG_mini, current included market(s) ['HANG_mini']
-============================================================================================================================================================
-
-            SR_cost  volume_contracts  volume_risk  contract_size
-HANG_mini  0.000879           32429.0       174.26         5374.0
-HANG       0.000500           42710.0      1145.88        26829.0
-
-
-===========================================================================================================================================================================================================
 ** CHANGE **  Replace GAS_US with GAS-LAST Current list of included markets ['GAS_US'], excluded markets ['GAS-LAST', 'GAS-PEN', 'GAS-US-mini'] Best market GAS-LAST, current included market(s) ['GAS_US']
-===========================================================================================================================================================================================================
-
-              SR_cost  volume_contracts  volume_risk  contract_size
-GAS-LAST     0.001172             151.0         2.25        14906.0
-GAS-PEN      0.000853               1.0         0.02        16961.0
-GAS-US-mini       NaN               NaN          NaN            NaN
-GAS_US       0.000859           36785.0       577.15        15690.0
-
-
-=============================================================================================================================================================
-No change required Current list of included markets ['HEATOIL'], excluded markets ['HEATOIL-ICE'] Best market HEATOIL, current included market(s) ['HEATOIL']
-=============================================================================================================================================================
-
-              SR_cost  volume_contracts  volume_risk  contract_size
-HEATOIL-ICE  0.000439             263.0        17.33        65959.0
-HEATOIL      0.000300            6386.0       354.32        55483.0
-
-
-===================================================================================================================================================================
-No change required Current list of included markets ['WHEAT'], excluded markets ['WHEAT_ICE', 'WHEAT_mini'] Best market WHEAT, current included market(s) ['WHEAT']
-===================================================================================================================================================================
-
-             SR_cost  volume_contracts  volume_risk  contract_size
-WHEAT       0.001995           24773.0       136.21         5498.0
-WHEAT_mini  0.003812             128.0         0.16         1233.0
-WHEAT_ICE   0.030916             102.0         0.30         2907.0
-
-
-=============================================================================================================================================================================
-No change required Current list of included markets ['NASDAQ_micro'], excluded markets ['NASDAQ_micro'] Best market NASDAQ_micro, current included market(s) ['NASDAQ_micro']
-=============================================================================================================================================================================
-
-               SR_cost  volume_contracts  volume_risk  contract_size
-NASDAQ_micro  0.000071         1525797.0     23630.57        15487.0
-
-
-===============================================================================================================================================
-No change required Current list of included markets ['GBP'], excluded markets ['GBP_micro'] Best market GBP, current included market(s) ['GBP']
-===============================================================================================================================================
-
-            SR_cost  volume_contracts  volume_risk  contract_size
-GBP_micro  0.001992              90.0         0.05          501.0
-GBP        0.001227            6165.0        31.56         5119.0
-
+** CHANGE **  Replace AUD_micro with AUD Current list of included markets ['AUD_micro'], excluded markets ['AUD'] Best market AUD, current included market(s) ['AUD_micro']
+** CHANGE **  Replace VIX_mini with VIX Current list of included markets ['VIX_mini'], excluded markets ['VIX'] Best market VIX, current included market(s) ['VIX_mini']
+** CHANGE **  Replace EUR_micro with EUR Current list of included markets ['EUR_micro'], excluded markets ['EUR', 'EUR_mini'] Best market EUR, current included market(s) ['EUR_micro']
 
 ========================================================================================================================================================================
 No change required Current list of included markets ['HANGENT_mini'], excluded markets ['HANGENT'] Best market HANGENT_mini, current included market(s) ['HANGENT_mini']
 ========================================================================================================================================================================
 
                SR_cost  volume_contracts  volume_risk  contract_size
-HANGENT_mini  0.002382            3138.0         5.89         1876.0
-HANGENT       0.000956           54844.0       512.48         9344.0
-
-
-============================================================================================================================================================================
-No change required Current list of included markets ['GOLD_micro'], excluded markets ['GOLD_mini', 'GOLD'] Best market GOLD_micro, current included market(s) ['GOLD_micro']
-============================================================================================================================================================================
-
-             SR_cost  volume_contracts  volume_risk  contract_size
-GOLD_mini        NaN               NaN          NaN            NaN
-GOLD        0.000111           24148.0      2635.07       109121.0
-GOLD_micro  0.000150           49657.0       545.57        10987.0
+HANGENT_mini  0.002453            3512.0         6.40         1822.0
+HANGENT       0.000985           60537.0       549.45         9076.0
 
 
 ==========================================================================================================================================================================================
@@ -99,17 +25,8 @@ No change - no good markets Current list of included markets ['ALUMINIUM_LME'], 
 ==========================================================================================================================================================================================
 
                 SR_cost  volume_contracts  volume_risk  contract_size
-ALUMINIUM      0.001835              27.0         0.45        16819.0
 ALUMINIUM_LME  0.002116               NaN          NaN        12314.0
-
-
-==================================================================================================================================================
-No change required Current list of included markets ['CORN'], excluded markets ['CORN_mini'] Best market CORN, current included market(s) ['CORN']
-==================================================================================================================================================
-
-            SR_cost  volume_contracts  volume_risk  contract_size
-CORN       0.003375           48295.0       156.99         3251.0
-CORN_mini  0.003989             242.0         0.20          827.0
+ALUMINIUM      0.001866              40.0         0.67        16547.0
 
 
 ========================================================================================================================================================================================================
@@ -117,65 +34,10 @@ No change required Current list of included markets ['CRUDE_W_micro'], excluded 
 ========================================================================================================================================================================================================
 
                 SR_cost  volume_contracts  volume_risk  contract_size
-CRUDE_W_mini   0.000880             858.0        13.72        15991.0
-CRUDE_W        0.000756           49049.0       932.16        19005.0
-CRUDE_ICE      0.000280            2025.0        72.21        35654.0
-CRUDE_W_micro  0.000786           22441.0        70.50         3142.0
-
-
-=====================================================================================================================================================================
-No change required Current list of included markets ['SUGAR_WHITE'], excluded markets ['SUGAR16'] Best market SUGAR_WHITE, current included market(s) ['SUGAR_WHITE']
-=====================================================================================================================================================================
-
-              SR_cost  volume_contracts  volume_risk  contract_size
-SUGAR_WHITE  0.001681            4212.0        25.06         5949.0
-SUGAR16      0.081902              84.0         0.66         7831.0
-
-
-===========================================================================================================================================================================
-No change - no good markets Current list of included markets ['COAL'], excluded markets ['COAL-GEORDIE'] Best market <No good markets>, current included market(s) ['COAL']
-===========================================================================================================================================================================
-
-               SR_cost  volume_contracts  volume_risk  contract_size
-COAL          0.024082              29.0         1.05        36170.0
-COAL-GEORDIE  0.092097              24.0         0.76        31500.0
-
-
-================================================================================================================================================================================================
-** CHANGE **  Replace SOYBEAN_mini with SOYBEAN Current list of included markets ['SOYBEAN_mini'], excluded markets ['SOYBEAN'] Best market SOYBEAN, current included market(s) ['SOYBEAN_mini']
-================================================================================================================================================================================================
-
-               SR_cost  volume_contracts  volume_risk  contract_size
-SOYBEAN_mini  0.002774             320.0         0.62         1946.0
-SOYBEAN       0.001715           34892.0       233.35         6688.0
-
-
-========================================================================================================================================================
-No change required Current list of included markets ['VIX_mini'], excluded markets ['VIX'] Best market VIX_mini, current included market(s) ['VIX_mini']
-========================================================================================================================================================
-
-           SR_cost  volume_contracts  volume_risk  contract_size
-VIX       0.002407           50032.0       569.24        11377.0
-VIX_mini  0.002052            2652.0         3.72         1401.0
-
-
-=======================================================================================================================================================================================
-** CHANGE **  Replace EUR_micro with EUR Current list of included markets ['EUR_micro'], excluded markets ['EUR', 'EUR_mini'] Best market EUR, current included market(s) ['EUR_micro']
-=======================================================================================================================================================================================
-
-            SR_cost  volume_contracts  volume_risk  contract_size
-EUR_mini   0.001320             119.0         0.47         3926.0
-EUR        0.000766           15173.0       120.80         7961.0
-EUR_micro  0.001438             779.0         0.62          798.0
-
-
-===============================================================================================================================================
-No change required Current list of included markets ['CHF'], excluded markets ['CHF_micro'] Best market CHF, current included market(s) ['CHF']
-===============================================================================================================================================
-
-            SR_cost  volume_contracts  volume_risk  contract_size
-CHF        0.000772            1518.0        17.20        11335.0
-CHF_micro  0.001487              51.0         0.06         1200.0
+CRUDE_W_micro  0.000769           19872.0        63.81         3211.0
+CRUDE_ICE      0.000280            1491.0        53.28        35727.0
+CRUDE_W_mini   0.000862             799.0        13.05        16329.0
+CRUDE_W        0.000762           54654.0      1031.21        18868.0
 
 
 ==============================================================================================================================================
@@ -183,18 +45,74 @@ No change required Current list of included markets ['JPY'], excluded markets ['
 ==============================================================================================================================================
 
            SR_cost  volume_contracts  volume_risk  contract_size
-JPY       0.001261            6259.0        29.01         4635.0
-JPY_mini  0.003970              16.0         0.04         2234.0
+JPY       0.001297            7387.0        33.30         4508.0
+JPY_mini  0.004066              17.0         0.04         2181.0
 
 
-========================================================================================================================================================================================
-No change required Current list of included markets ['GASOILINE'], excluded markets ['GASOILINE_ICE', 'GASOILINE_micro'] Best market GASOILINE, current included market(s) ['GASOILINE']
-========================================================================================================================================================================================
+================================================================================================================================================================================================
+** CHANGE **  Replace SOYBEAN_mini with SOYBEAN Current list of included markets ['SOYBEAN_mini'], excluded markets ['SOYBEAN'] Best market SOYBEAN, current included market(s) ['SOYBEAN_mini']
+================================================================================================================================================================================================
 
-                  SR_cost  volume_contracts  volume_risk  contract_size
-GASOILINE_ICE    0.000596             135.0         5.05        37327.0
-GASOILINE        0.000406            7463.0       252.19        33791.0
-GASOILINE_micro  0.009645               2.0         0.01         4314.0
+               SR_cost  volume_contracts  volume_risk  contract_size
+SOYBEAN_mini  0.002757             339.0         0.66         1959.0
+SOYBEAN       0.001756           35938.0       234.73         6531.0
+
+
+===================================================================================================================================================================
+No change required Current list of included markets ['WHEAT'], excluded markets ['WHEAT_ICE', 'WHEAT_mini'] Best market WHEAT, current included market(s) ['WHEAT']
+===================================================================================================================================================================
+
+             SR_cost  volume_contracts  volume_risk  contract_size
+WHEAT_ICE   0.031619             103.0         0.29         2827.0
+WHEAT       0.002036           29374.0       158.25         5387.0
+WHEAT_mini  0.003951             153.0         0.18         1190.0
+
+
+===========================================================================================================================================================================================================
+** CHANGE **  Replace GAS_US with GAS-LAST Current list of included markets ['GAS_US'], excluded markets ['GAS-LAST', 'GAS-PEN', 'GAS-US-mini'] Best market GAS-LAST, current included market(s) ['GAS_US']
+===========================================================================================================================================================================================================
+
+              SR_cost  volume_contracts  volume_risk  contract_size
+GAS-PEN      0.000885               6.0         0.10        16351.0
+GAS-LAST     0.001208             234.0         3.38        14465.0
+GAS_US       0.000891           38340.0       579.50        15114.0
+GAS-US-mini       NaN               NaN          NaN            NaN
+
+
+============================================================================================================================================================
+No change required Current list of included markets ['HANG_mini'], excluded markets ['HANG'] Best market HANG_mini, current included market(s) ['HANG_mini']
+============================================================================================================================================================
+
+            SR_cost  volume_contracts  volume_risk  contract_size
+HANG       0.000514           47981.0      1250.88        26070.0
+HANG_mini  0.000906           36174.0       188.67         5216.0
+
+
+===================================================================================================================================================================
+No change required Current list of included markets ['SP500_micro'], excluded markets ['SP500'] Best market SP500_micro, current included market(s) ['SP500_micro']
+===================================================================================================================================================================
+
+              SR_cost  volume_contracts  volume_risk  contract_size
+SP500_micro  0.000177          633638.0      4548.15         7178.0
+SP500        0.000130          894072.0     60123.23        67246.0
+
+
+===============================================================================================================================================
+No change required Current list of included markets ['CAD'], excluded markets ['CAD_micro'] Best market CAD, current included market(s) ['CAD']
+===============================================================================================================================================
+
+            SR_cost  volume_contracts  volume_risk  contract_size
+CAD        0.001522            7330.0        26.35         3595.0
+CAD_micro  0.002598             129.0         0.05          354.0
+
+
+===========================================================================================================================================================================
+No change - no good markets Current list of included markets ['COAL'], excluded markets ['COAL-GEORDIE'] Best market <No good markets>, current included market(s) ['COAL']
+===========================================================================================================================================================================
+
+               SR_cost  volume_contracts  volume_risk  contract_size
+COAL-GEORDIE  0.094413              20.0         0.62        30727.0
+COAL          0.024026              36.0         1.32        36255.0
 
 
 ==============================================================================================================================================
@@ -202,8 +120,81 @@ No change required Current list of included markets ['DOW'], excluded markets ['
 ==============================================================================================================================================
 
            SR_cost  volume_contracts  volume_risk  contract_size
-DOW       0.000290           85015.0       357.87         4209.0
-DOW_mini  0.000144           25571.0      1065.50        41668.0
+DOW_mini  0.000146           24694.0      1012.81        41015.0
+DOW       0.000294           65177.0       270.02         4143.0
+
+
+==================================================================================================================================================
+No change required Current list of included markets ['CORN'], excluded markets ['CORN_mini'] Best market CORN, current included market(s) ['CORN']
+==================================================================================================================================================
+
+            SR_cost  volume_contracts  volume_risk  contract_size
+CORN_mini  0.004110             251.0         0.20          803.0
+CORN       0.003463           49351.0       156.35         3168.0
+
+
+===============================================================================================================================================
+No change required Current list of included markets ['CHF'], excluded markets ['CHF_micro'] Best market CHF, current included market(s) ['CHF']
+===============================================================================================================================================
+
+            SR_cost  volume_contracts  volume_risk  contract_size
+CHF        0.000776            2749.0        30.98        11270.0
+CHF_micro  0.001525              72.0         0.08         1170.0
+
+
+===========================================================================================================================================================================
+** CHANGE **  Replace AUD_micro with AUD Current list of included markets ['AUD_micro'], excluded markets ['AUD'] Best market AUD, current included market(s) ['AUD_micro']
+===========================================================================================================================================================================
+
+            SR_cost  volume_contracts  volume_risk  contract_size
+AUD        0.001033            8839.0        49.35         5583.0
+AUD_micro  0.001854             184.0         0.10          545.0
+
+
+=============================================================================================================================================================================
+No change required Current list of included markets ['NASDAQ_micro'], excluded markets ['NASDAQ_micro'] Best market NASDAQ_micro, current included market(s) ['NASDAQ_micro']
+=============================================================================================================================================================================
+
+               SR_cost  volume_contracts  volume_risk  contract_size
+NASDAQ_micro  0.000074         1397367.0     20736.39        14840.0
+
+
+=====================================================================================================================================================================
+No change required Current list of included markets ['SUGAR_WHITE'], excluded markets ['SUGAR16'] Best market SUGAR_WHITE, current included market(s) ['SUGAR_WHITE']
+=====================================================================================================================================================================
+
+              SR_cost  volume_contracts  volume_risk  contract_size
+SUGAR16      0.081902              84.0         0.66         7831.0
+SUGAR_WHITE  0.001727            3103.0        17.96         5789.0
+
+
+========================================================================================================================================================================================
+No change required Current list of included markets ['GASOILINE'], excluded markets ['GASOILINE_ICE', 'GASOILINE_micro'] Best market GASOILINE, current included market(s) ['GASOILINE']
+========================================================================================================================================================================================
+
+                  SR_cost  volume_contracts  volume_risk  contract_size
+GASOILINE_ICE    0.000574             153.0         5.92        38792.0
+GASOILINE_micro  0.009477               2.0         0.01         4391.0
+GASOILINE        0.000373            7149.0       262.65        36741.0
+
+
+============================================================================================================================================================================
+No change required Current list of included markets ['GOLD_micro'], excluded markets ['GOLD_mini', 'GOLD'] Best market GOLD_micro, current included market(s) ['GOLD_micro']
+============================================================================================================================================================================
+
+             SR_cost  volume_contracts  volume_risk  contract_size
+GOLD        0.000114           21061.0      2238.38       106283.0
+GOLD_micro  0.000154           52831.0       565.10        10696.0
+GOLD_mini        NaN               NaN          NaN            NaN
+
+
+========================================================================================================================================================================
+** CHANGE **  Replace VIX_mini with VIX Current list of included markets ['VIX_mini'], excluded markets ['VIX'] Best market VIX, current included market(s) ['VIX_mini']
+========================================================================================================================================================================
+
+           SR_cost  volume_contracts  volume_risk  contract_size
+VIX       0.002512           22354.0       243.62        10898.0
+VIX_mini  0.002146             680.0         0.91         1340.0
 
 
 =====================================================================================================================================================================================
@@ -212,26 +203,26 @@ No change required Current list of included markets ['COPPER-micro'], excluded m
 
                SR_cost  volume_contracts  volume_risk  contract_size
 COPPER_LME    0.000849               NaN          NaN        58883.0
-COPPER-micro  0.000741            1413.0         6.14         4343.0
-COPPER        0.000320            7245.0       321.76        44410.0
+COPPER-micro  0.000768            1587.0         6.65         4193.0
+COPPER        0.000332            6886.0       295.19        42870.0
 
 
-===================================================================================================================================================================
-No change required Current list of included markets ['SP500_micro'], excluded markets ['SP500'] Best market SP500_micro, current included market(s) ['SP500_micro']
-===================================================================================================================================================================
+=============================================================================================================================================================
+No change required Current list of included markets ['HEATOIL'], excluded markets ['HEATOIL-ICE'] Best market HEATOIL, current included market(s) ['HEATOIL']
+=============================================================================================================================================================
 
               SR_cost  volume_contracts  volume_risk  contract_size
-SP500_micro  0.000183          755523.0      5246.85         6945.0
-SP500        0.000126          966021.0     67281.75        69648.0
+HEATOIL      0.000286            9064.0       527.40        58183.0
+HEATOIL-ICE  0.000434             398.0        26.57        66711.0
 
 
-===========================================================================================================================================================================
-** CHANGE **  Replace AUD_micro with AUD Current list of included markets ['AUD_micro'], excluded markets ['AUD'] Best market AUD, current included market(s) ['AUD_micro']
-===========================================================================================================================================================================
+=============================================================================================================================================================
+No change required Current list of included markets ['COCOA_LDN'], excluded markets ['COCOA'] Best market COCOA_LDN, current included market(s) ['COCOA_LDN']
+=============================================================================================================================================================
 
             SR_cost  volume_contracts  volume_risk  contract_size
-AUD        0.001020            6272.0        35.47         5654.0
-AUD_micro  0.001831             199.0         0.11          552.0
+COCOA_LDN  0.002047            4759.0        97.99        20590.0
+COCOA      0.001751            6875.0       164.78        23969.0
 
 
 ==============================================================================================================================================================
@@ -239,17 +230,27 @@ No change required Current list of included markets ['RUSSELL'], excluded market
 ==============================================================================================================================================================
 
                SR_cost  volume_contracts  volume_risk  contract_size
-RUSSELL       0.000430           49472.0       134.51         2719.0
-RUSSELL_mini  0.000248           82670.0      2298.65        27805.0
+RUSSELL_mini  0.000257           84587.0      2267.42        26806.0
+RUSSELL       0.000446           27618.0        72.50         2625.0
+
+
+=======================================================================================================================================================================================
+** CHANGE **  Replace EUR_micro with EUR Current list of included markets ['EUR_micro'], excluded markets ['EUR', 'EUR_mini'] Best market EUR, current included market(s) ['EUR_micro']
+=======================================================================================================================================================================================
+
+            SR_cost  volume_contracts  volume_risk  contract_size
+EUR        0.000720           14638.0       123.85         8461.0
+EUR_mini   0.001240             103.0         0.43         4180.0
+EUR_micro  0.001354            1229.0         1.04          847.0
 
 
 ===============================================================================================================================================
-No change required Current list of included markets ['CAD'], excluded markets ['CAD_micro'] Best market CAD, current included market(s) ['CAD']
+No change required Current list of included markets ['GBP'], excluded markets ['GBP_micro'] Best market GBP, current included market(s) ['GBP']
 ===============================================================================================================================================
 
             SR_cost  volume_contracts  volume_risk  contract_size
-CAD_micro  0.002603             545.0         0.19          353.0
-CAD        0.001532           26062.0        93.06         3571.0
+GBP        0.001201            5192.0        27.15         5230.0
+GBP_micro  0.001986             171.0         0.09          502.0
 
 
 ===============================================
@@ -257,25 +258,24 @@ CAD        0.001532           26062.0        93.06         3571.0
 ===============================================
 
          included         excluded  correlation
-33        RUSSELL     RUSSELL_mini         0.94
-32      AUD_micro              AUD         0.94
-28            DOW         DOW_mini         0.94
-21       VIX_mini              VIX         0.93
-2          GAS_US         GAS-LAST         0.93
-15  CRUDE_W_micro          CRUDE_W         0.92
-20   SOYBEAN_mini          SOYBEAN         0.91
-0       COCOA_LDN            COCOA         0.91
-5         HEATOIL      HEATOIL-ICE         0.91
-14           CORN        CORN_mini         0.90
-17  CRUDE_W_micro        CRUDE_ICE         0.86
-26      GASOILINE    GASOILINE_ICE         0.84
-3          GAS_US          GAS-PEN         0.83
-19           COAL     COAL-GEORDIE         0.81
-27      GASOILINE  GASOILINE_micro         0.81
-6           WHEAT        WHEAT_ICE         0.78
-13  ALUMINIUM_LME        ALUMINIUM         0.68
-30   COPPER-micro       COPPER_LME         0.68
-18    SUGAR_WHITE          SUGAR16         0.50
+19      AUD_micro              AUD         0.94
+31        RUSSELL     RUSSELL_mini         0.94
+9          GAS_US         GAS-LAST         0.93
+26       VIX_mini              VIX         0.93
+2   CRUDE_W_micro          CRUDE_W         0.92
+29        HEATOIL      HEATOIL-ICE         0.91
+6    SOYBEAN_mini          SOYBEAN         0.90
+17           CORN        CORN_mini         0.90
+30      COCOA_LDN            COCOA         0.90
+4   CRUDE_W_micro        CRUDE_ICE         0.87
+22      GASOILINE    GASOILINE_ICE         0.85
+10         GAS_US          GAS-PEN         0.83
+23      GASOILINE  GASOILINE_micro         0.82
+15           COAL     COAL-GEORDIE         0.81
+7           WHEAT        WHEAT_ICE         0.77
+1   ALUMINIUM_LME        ALUMINIUM         0.68
+28   COPPER-micro       COPPER_LME         0.67
+21    SUGAR_WHITE          SUGAR16         0.50
 
 
 ===========================================
